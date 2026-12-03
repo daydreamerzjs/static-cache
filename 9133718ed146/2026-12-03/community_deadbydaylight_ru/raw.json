@@ -1,0 +1,31 @@
+{
+  "run_at": "2026-12-03T02:54:57.623435+00:00",
+  "community_url": "https://vk.com/deadbydaylight_ru",
+  "derived_from": "/home/runner/work/vk/vk/data/runs/2026-12-03/global/global_run.json",
+  "posts": [
+    {
+      "post_id": "wall-122458500_1408460",
+      "url": "https://vk.com/wall-122458500_1408460",
+      "text": "#news@deadbydaylight_ru \n \nПрисоединяйтесь к матчам вместе со своими друзьями в Discord быстрее, чем когда-либо. \n \nСвяжите свои аккаунты, чтобы видеть, кто онлайн, и приглашать их играть прямо из игры, даже если они не в сети. Связывание аккаунтов также разблокирует эксклюзивный Значок с логотипом Discord и дарит 1 миллион Очков крови.\n \n#DeadbyDaylight #DBD",
+      "author": "Dead by Daylight",
+      "published_at": "2026-12-02 17:00:16+00:00",
+      "collected_at": "2026-12-03 02:37:10.133350+00:00",
+      "source_query": "https://vk.com/deadbydaylight_ru",
+      "author_uid": "-122458500"
+    },
+    {
+      "post_id": "wall-122458500_1408458",
+      "url": "https://vk.com/wall-122458500_1408458",
+      "text": "#video@deadbydaylight_ru \n#lore@deadbydaylight_ru \n \nКак только Дуайт подумал, что праздники уже не могут стать хуже, старый друг вернулся, чтобы вновь преследовать его. \n \nУзнайте больше об истории Дуайта в Торговом центре \"Хартшорн\". \n \n#DeadbyDaylight #DBD",
+      "author": "Dead by Daylight",
+      "published_at": "2026-12-02 16:34:06+00:00",
+      "collected_at": "2026-12-03 02:37:10.133350+00:00",
+      "source_query": "https://vk.com/deadbydaylight_ru",
+      "author_uid": "-122458500"
+    }
+  ],
+  "comments": [],
+  "matched_posts": [],
+  "matched_comments": [],
+  "report_html": "/home/runner/work/vk/vk/reports/2026-12-03/community_deadbydaylight_ru/community_test.html"
+}
