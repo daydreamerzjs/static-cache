@@ -1,0 +1,41 @@
+{
+  "run_at": "2026-12-05T02:53:09.163221+00:00",
+  "community_url": "https://vk.com/deadbydaylight_ru",
+  "derived_from": "/home/runner/work/vk/vk/data/runs/2026-12-05/global/global_run.json",
+  "posts": [
+    {
+      "post_id": "wall-122458500_1408509",
+      "url": "https://vk.com/wall-122458500_1408509",
+      "text": "#memes@deadbydaylight_ru \n \nНу что? Вас устраивают такие условия? 👀\n\nСегодняшний налог на люк, согласны ли вы?\n \n#DeadbyDaylight #DBD",
+      "author": "Dead by Daylight",
+      "published_at": "2026-12-04 19:00:47+00:00",
+      "collected_at": "2026-12-05 02:36:59.893883+00:00",
+      "source_query": "https://vk.com/deadbydaylight_ru",
+      "author_uid": "-122458500"
+    },
+    {
+      "post_id": "wall-122458500_1408507",
+      "url": "https://vk.com/wall-122458500_1408507",
+      "text": "#news@deadbydaylight_ru \n#art@deadbydaylight_ru\n \nПриходите в торговый центр «Хартшорн» и постарайтесь не заблудиться.\n \n#DeadbyDaylight #DBD",
+      "author": "Dead by Daylight",
+      "published_at": "2026-12-04 16:04:03+00:00",
+      "collected_at": "2026-12-05 02:36:59.893883+00:00",
+      "source_query": "https://vk.com/deadbydaylight_ru",
+      "author_uid": "-122458500"
+    },
+    {
+      "post_id": "wall-122458500_1408502",
+      "url": "https://vk.com/wall-122458500_1408502",
+      "text": "#news@deadbydaylight_ru \n \n⚠ Выключатель снова в действии! \n \nМы временно отключили навык \"Уникальная возможность\" из-за ошибки, которая позволяла совершать мгновенные перепрыгивания через препятствия. \n \nМы работаем над исправлением этого бага и вернем навык в игру, как только он будет устранен. Мы будем держать вас в курсе событий. \n \nВаши сообщения на BetaHub сыграли огромную роль в выявлении первопричины проблемы и поиске потенциального решения, поэтому мы выражаем вам огромную благодарность от нашей команды!\n \n#DeadbyDaylight #DBD",
+      "author": "Dead by Daylight",
+      "published_at": "2026-12-04 14:48:53+00:00",
+      "collected_at": "2026-12-05 02:36:59.893883+00:00",
+      "source_query": "https://vk.com/deadbydaylight_ru",
+      "author_uid": "-122458500"
+    }
+  ],
+  "comments": [],
+  "matched_posts": [],
+  "matched_comments": [],
+  "report_html": "/home/runner/work/vk/vk/reports/2026-12-05/community_deadbydaylight_ru/community_test.html"
+}
