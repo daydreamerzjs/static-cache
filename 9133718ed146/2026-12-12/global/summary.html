@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VK 游戏网络故障监控汇报</title>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --line: #e5e7eb;
+      --accent: #0f766e;
+    }
+    body { margin: 0; font-family: "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { max-width: 1200px; margin: 24px auto; padding: 0 16px; }
+    .hero { background: linear-gradient(135deg, #0f766e, #0ea5a4); color: #fff; border-radius: 14px; padding: 20px; }
+    .meta { margin-top: 8px; color: #d1fae5; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin: 16px 0; }
+    .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+    .kpi .v { font-size: 24px; font-weight: 700; }
+    .kpi .k { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px; vertical-align: top; text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
+    h2 { margin: 4px 0 10px; font-size: 18px; }
+    h3 { margin: 16px 0 10px; font-size: 16px; }
+    pre { white-space: pre-wrap; font-size: 12px; color: #334155; }
+    .alert { background: #fef2f2; border: 1px solid #fecaca; border-left: 4px solid #dc2626; border-radius: 10px; padding: 14px 16px; margin: 12px 0; color: #7f1d1d; }
+    .alert-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+    .alert-desc { font-size: 13px; color: #991b1b; margin-bottom: 6px; }
+    .alert ul { margin: 6px 0 0 18px; padding: 0; font-size: 13px; }
+    .alert a { color: #b91c1c; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>VK 游戏网络故障监控汇报</h1>
+      <div class="meta">生成时间：2026-12-12 02:37:08 GMT</div>
+      <div class="meta">报告输出时间：2026-12-12 02:52:01 GMT</div>
+    </div>
+    
+
+    <div class="grid">
+      <div class="kpi"><div class="v">30</div><div class="k">总命中数</div></div>
+      <div class="kpi"><div class="v">9</div><div class="k">命中游戏数</div></div>
+      <div class="kpi"><div class="v">29</div><div class="k">服务器连接失败</div></div>
+      <div class="kpi"><div class="v">1</div><div class="k">匹配失败</div></div>
+    </div>
+
+    <div class="panel">
+      <h2>游戏维度汇总</h2>
+      <table>
+        <thead><tr><th>游戏</th><th>总命中</th><th>登录失败</th><th>匹配失败</th><th>服务器连接失败</th></tr></thead>
+        <tbody><tr><td>STALZONE</td><td>11</td><td>1</td><td>0</td><td>11</td></tr><tr><td>Escape from Tarkov</td><td>7</td><td>0</td><td>0</td><td>7</td></tr><tr><td>FACEIT</td><td>4</td><td>0</td><td>0</td><td>4</td></tr><tr><td>Call of Duty: Warzone</td><td>2</td><td>0</td><td>0</td><td>2</td></tr><tr><td>Dead by Daylight</td><td>2</td><td>2</td><td>1</td><td>1</td></tr><tr><td>Call of Duty</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Dota 2</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Escape from Tarkov: Arena</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>League of Legends</td><td>1</td><td>0</td><td>0</td><td>1</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>按游戏的故障明细（原文+中文）</h2>
+      <h3>STALZONE（11）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-2677092_1161125?reply=1161594' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.99</td><td>Тг не работает</td><td>TG没有用</td></tr><tr><td><a href='https://vk.com/wall-2677092_1161431?reply=1161528' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>у меня у одного после тех работ при обновлении ошибка выскакивает? И я уже выдавал доступ к файлам, и заносил папку как безопасную в антивирусник, и саму папку с лаунчером тоже, ни хрена не работает</td><td>我有这些最新消息吗? 我已经允许查阅文件, 我把文件夹安全地放入了防病毒系统, 发射器文件夹本身也没用。</td></tr><tr><td><a href='https://vk.com/wall-2677092_1161125?reply=1161330' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>Телега не работает</td><td>车坏了</td></tr><tr><td><a href='https://vk.com/wall-2677092_1161605' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>🛠 Хотфикс [11.12.2026] После старта события «Ёлочка» были внесены следующие исправления и изменения: Скорректировано отображение топа игроков Платиновой и Ледяной лиг в интерфейсе рейтинга. Добавлены новогодние треки ...</td><td>热补 [11.12.2026] 活动开始后,作如下更正和修改: 1. 在评级界面中调整了白金和冰盟的顶级玩家的显示. 新年曲目加载. .</td></tr><tr><td><a href='https://vk.com/wall-2677092_1161484?reply=1161513' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.36</td><td>У Арсена сервер упал. Постоял у него минут 5 и теперь войти в игру не могу 💀</td><td>Arsene的服务器坏了 我和他呆了5分钟,</td></tr><tr><td><a href='https://vk.com/wall-2677092_1161143?reply=1161599' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.32</td><td>Опять сломали обновлением регу урона, красный человечек вернулся</td><td>红衣人又被损坏了</td></tr><tr><td><a href='https://vk.com/wall-2677092_1160860?reply=1161316' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>За сценку с ИИ ооочень смешно и грустно :) С такой продуктивностью ИИ многие юзвери решат что можно без прогеров обходиться полностью.</td><td>与AI的场景非常有趣和悲伤: 由于AI的这种生产力,许多用户会决定,没有完全的progers是可能的.</td></tr><tr><td><a href='https://vk.com/wall-2677092_1161143?reply=1161344' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Мое уважение разрабам. Перевод на директ 12 это что с чем- то. Ни статеров, ни фризов на максималка. Вылетов вообще нет. Отдельная история елка и кейсы. Был я недавно в игре где танки ездят. Её еще отжали. Так вот, та...</td><td>向建筑师致敬 转到Direct 12是件好事 没有口吃,没有皱纹在上面。 没有航班。 树与案例的单独历史. 最近我参加了一场坦克驾驶的比赛 被挤出. 那个...</td></tr><tr><td><a href='https://vk.com/wall-2677092_1161431?reply=1161565' target='_blank'>link</a></td><td>login_failure, server_connection_failure</td><td>0.3</td><td>опять в игру не заходит изза анти чита)) сделали тех работы))</td><td>因为抗热,</td></tr><tr><td><a href='https://vk.com/wall-2677092_1161431?reply=1161575' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Ваши техработы ничего не исправили а сделали только хуже. Зайти не могу нормально. Запускает и через 2 минуты вылет с критическими ошибками</td><td>你的工作没有修复任何东西, 它只是使它更糟。 我不能正常地进来 发射和2分钟后有重大出错</td></tr><tr><td><a href='https://vk.com/wall-2677092_1161143?reply=1161287' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Неееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееет</td><td>不,不,没有。 没有,没有。 没有,没有。 没有,没有。 没有,没有。 没有,没有。 没有,没有。 没有,没有。 没有,没有。 出自&quot;后汉书&quot;,出自&quot;后汉书&quot;.</td></tr></tbody></table><h3>Escape from Tarkov（7）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-89771130_1726333?reply=1726447' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.78</td><td>Божее, что с серверами. Постоянное потеря соединения...</td><td>天啊,服务器呢? 永久失去联系.</td></tr><tr><td><a href='https://vk.com/wall-89771130_1726333?reply=1726453' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.76</td><td>У всех такая ошибка вылетает?</td><td>每个人都犯了这个错误吗?</td></tr><tr><td><a href='https://vk.com/wall-89771130_1726504?reply=1726589' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Я уже привык к вылетам аидеодрайвера при входе в убежище по причине загрузки rx9070xt на 100%. Но когда в конце рейда без нагрузки, с рюкзаком, полным лута, ни с того, ни с сего вылетает. Я не могу в это играть, спаси...</td><td>我已经习惯了让一个智者驾驶员飞出避难所的入口 因为Rx9070xt的负载100%。 但当袭击结束时,没有负载, 背包满是掠夺, 无处可去。 我不能玩这个,救我 。 。 。 。</td></tr><tr><td><a href='https://vk.com/wall-89771130_1726493?reply=1726595' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.54</td><td>Постоянно</td><td>常来.</td></tr><tr><td><a href='https://vk.com/wall-89771130_1726493?reply=1726560' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Запустите кампанию по исправлению багов и вылетов из игры</td><td>启动修复游戏错误和离开的运动</td></tr><tr><td><a href='https://vk.com/wall-89771130_1725996?reply=1726487' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Виталий, ну тогда ок) я то думаю почему мне пве не заходит)) надо просто не скучать.</td><td>维塔利,那么,我不知道我为什么不进来) 只是不要感到无聊。</td></tr><tr><td><a href='https://vk.com/wall-89771130_1726504?reply=1726587' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>у всех лагает?</td><td>大家都在叫吗?</td></tr></tbody></table><h3>FACEIT（4）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-70665401_199990?reply=200130' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Вчера в 11 -12 ночи по мск не заходило на фейсит без впн. Это че за дела такие ? При чем через раз. Минут 20-30 без впн не обновлялся сайт. Позже отпустило и так несколько раз</td><td>昨天上午11时至12时 莫斯科时间,我没有去面对它 没有VPN。 这是什么? 一次也没有 20-30分,网站未更新. 后来他多次被释放等.</td></tr><tr><td><a href='https://vk.com/wall-70665401_199990?reply=200153' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>москов сервы пофиксите почему пинг 120 на них</td><td>查清楚为什么120分在他们身上</td></tr><tr><td><a href='https://vk.com/wall-70665401_200145?reply=200151' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Мне до Москвы 200 км с комфортным пингом, но нет, дадим ка ему ЕКБ или лучше сразу Америку с пингом под 200-300. Там более комфортнее. ВПН я не использую</td><td>我离莫斯科有200公里的路程,有一个舒适的接线, 但是不,我们会给他一个欧洲央行 或者更好的美国,一个不到200 -300的接线。 更自在. 我没有用VPN.</td></tr><tr><td><a href='https://vk.com/wall-70665401_200145?reply=200155' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>ПОМОГИТЕ ПОЖАЛУЙСТА!! После 10 сезона я не могу начать подбор и появляется надпись No location of this queue is within reach of the party&#x27;s connection, до обновления в 9 сезоне любые режимы выбора сервера что автомати...</td><td>请帮帮我! 第10季结束后, 我无法开始检索, 在第9季更新任何自动的服务器选择模式之前, . . ..</td></tr></tbody></table><h3>Call of Duty: Warzone（2）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-194535641_200284?reply=200323' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.46</td><td>Иван, провайдер или роутер не даёт использовать прокси</td><td>Ivan, ISP 或路由器不允许使用代理</td></tr><tr><td><a href='https://vk.com/wall-194535641_200284?reply=200322' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Рустем, поменяй прокси в настройках интернета.(Настройки → Сеть → Подключиться к Интернету, выберите нужную сеть (Wi-Fi или LAN) и задайте параметры вручную)</td><td>Rustem, 更改互联网设置中的代理 。 (设置_网络_连接互联网,选择理想的网络(Wi-Fi或LAN)并手动设定参数).</td></tr></tbody></table><h3>Dead by Daylight（2）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-122458500_1408653?reply=1408693' target='_blank'>link</a></td><td>server_connection_failure, login_failure, matchmaking_failure</td><td>0.99</td><td>ееееее</td><td>更多</td></tr><tr><td><a href='https://vk.com/wall-122458500_1408653?reply=1408709' target='_blank'>link</a></td><td>login_failure</td><td>0.3</td><td>Кто может помочь ? В шоке и не знаю что делать, не могу зайти уже который день после выхода обновы :(</td><td>谁能帮忙? 我无法在更新后的一天内去:</td></tr></tbody></table><h3>Call of Duty（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-1171627_8402911?reply=8402950' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Вылеты из DMZ когда пофиксят</td><td>固定后离开DMZ</td></tr></tbody></table><h3>Dota 2（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-15413538_2944994?reply=2945503' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Блять, после обновы с боггом запустил катку, лаги до невозможного были, пришлось ливнуть, так меня в ЛП закинуло с 12К порядой...</td><td>与&quot;bog&quot;的升级后开始了花样滑冰的滑冰场,落后是不可能的,我不得不去洗澡,所以被以12K的订单扔入了LP. . . ..</td></tr></tbody></table><h3>Escape from Tarkov: Arena（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-218983927_56130' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Поправили ботов в CheckPoint и Last Hero Собрали ваши баг-репорты и отзывы после патча 0.6.3. Исправления уже в игре. Стрельба ● Исправили две ошибки, из-за которых боты иногда вообще не стреляли. На ходу бот мог отве...</td><td>CheckPoint和Last Hero在补丁0.6.3后收集了您的错误报告和评论. 修行正显. 固定了两个错误,有时导致bots根本不开火. 移动时,机器人可以回答. 。 。 。 。</td></tr></tbody></table><h3>League of Legends（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-49423435_2963556?reply=2963585' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.68</td><td>Скажите, а у многих зависания оценок и статистики после игры? Это проблема игры, роскомнадзора или провайдера, интересно. У меня дом.ру (пока)</td><td>告诉我,你们有多少人有 分数和统计 比赛结束后? 这是一个游戏的问题,Roskomnadzor 或提供者,有趣的。 我有房子,鲁(再见)</td></tr></tbody></table>
+    </div>
+
+    <div class="panel">
+      <h2>运行日志摘要</h2>
+      <pre># VK 全局游戏网络故障监控日报
+
+- 执行时间: 2026-12-12 02:37:08 GMT
+- 报告输出时间: 2026-12-12 02:52:01 GMT
+- 查询词数量: 185
+- 必查社群数量(配置): 21
+- 必查社群抓取帖子: 55
+- 必查社群抓取评论: 903
+- 全局查询词数量: 185
+- 全局抓取帖子数: 0
+- 合并帖子数: 55
+- 故障命中帖子: 2
+- 全局下钻评论数: 0
+- 合并评论数: 901
+- 故障命中评论: 28
+- 评论采集告警数(显示&gt;0但抓取=0): 0
+
+## 故障命中帖子
+- [https://vk.com/wall-2677092_1161605](https://vk.com/wall-2677092_1161605) | type=server_connection_failure | conf=0.38
+  - 摘要: 🛠 Хотфикс [11.12.2026] После старта события «Ёлочка» были внесены следующие исправления и изменения: Скорректировано отображение топа игроков Платиновой и Ледяной лиг в интерфейсе рейтинга. Добавлены новогодние треки ...
+  - 中文: 热补 [11.12.2026] 活动开始后,作如下更正和修改: 1. 在评级界面中调整了白金和冰盟的顶级玩家的显示. 新年曲目加载. .
+- [https://vk.com/wall-218983927_56130](https://vk.com/wall-218983927_56130) | type=server_connection_failure | conf=0.3
+  - 摘要: Поправили ботов в CheckPoint и Last Hero Собрали ваши баг-репорты и отзывы после патча 0.6.3. Исправления уже в игре. Стрельба ● Исправили две ошибки, из-за которых боты иногда вообще не стреляли. На ходу бот мог отве...
+  - 中文: CheckPoint和Last Hero在补丁0.6.3后收集了您的错误报告和评论. 修行正显. 固定了两个错误,有时导致bots根本不开火. 移动时,机器人可以回答. 。 。 。 。
+
+## 故障命中评论
+- [https://vk.com/wall-122458500_1408653?reply=1408693](https://vk.com/wall-122458500_1408653?reply=1408693) | type=server_connection_failure,login_failure,matchmaking_failure | conf=0.99
+  - 摘要: ееееее
+  - 中文: 更多
+- [https://vk.com/wall-2677092_1161125?reply=1161594](https://vk.com/wall-2677092_1161125?reply=1161594) | type=server_connection_failure | conf=0.99
+  - 摘要: Тг не работает
+  - 中文: TG没有用
+- [https://vk.com/wall-89771130_1726333?reply=1726447](https://vk.com/wall-89771130_1726333?reply=1726447) | type=server_connection_failure | conf=0.78
+  - 摘要: Божее, что с серверами. Постоянное потеря соединения...
+  - 中文: 天啊,服务器呢? 永久失去联系.
+- [https://vk.com/wall-89771130_1726333?reply=1726453](https://vk.com/wall-89771130_1726333?reply=1726453) | type=server_connection_failure | conf=0.76
+  - 摘要: У всех такая ошибка вылетает?
+  - 中文: 每个人都犯了这个错误吗?
+- [https://vk.com/wall-49423435_2963556?reply=2963585](https://vk.com/wall-49423435_2963556?reply=2963585) | type=server_connection_failure | conf=0.68
+  - 摘要: Скажите, а у многих зависания оценок и статистики после игры? Это проблема игры, роскомнадзора или провайдера, интересно. У меня дом.ру (пока)
+  - 中文: 告诉我,你们有多少人有 分数和统计 比赛结束后? 这是一个游戏的问题,Roskomnadzor 或提供者,有趣的。 我有房子,鲁(再见)
+- [https://vk.com/wall-1171627_8402911?reply=8402950](https://vk.com/wall-1171627_8402911?reply=8402950) | type=server_connection_failure | conf=0.6
+  - 摘要: Вылеты из DMZ когда пофиксят
+  - 中文: 固定后离开DMZ
+- [https://vk.com/wall-89771130_1726504?reply=1726589](https://vk.com/wall-89771130_1726504?reply=1726589) | type=server_connection_failure | conf=0.6
+  - 摘要: Я уже привык к вылетам аидеодрайвера при входе в убежище по причине загрузки rx9070xt на 100%. Но когда в конце рейда без нагрузки, с рюкзаком, полным лута, ни с того, ни с сего вылетает. Я не могу в это играть, спаси...
+  - 中文: 我已经习惯了让一个智者驾驶员飞出避难所的入口 因为Rx9070xt的负载100%。 但当袭击结束时,没有负载, 背包满是掠夺, 无处可去。 我不能玩这个,救我 。 。 。 。
+- [https://vk.com/wall-89771130_1726493?reply=1726595](https://vk.com/wall-89771130_1726493?reply=1726595) | type=server_connection_failure | conf=0.54
+  - 摘要: Постоянно
+  - 中文: 常来.
+- [https://vk.com/wall-2677092_1161431?reply=1161528](https://vk.com/wall-2677092_1161431?reply=1161528) | type=server_connection_failure | conf=0.5
+  - 摘要: у меня у одного после тех работ при обновлении ошибка выскакивает? И я уже выдавал доступ к файлам, и заносил папку как безопасную в антивирусник, и саму папку с лаунчером тоже, ни хрена не работает
+  - 中文: 我有这些最新消息吗? 我已经允许查阅文件, 我把文件夹安全地放入了防病毒系统, 发射器文件夹本身也没用。
+- [https://vk.com/wall-194535641_200284?reply=200323](https://vk.com/wall-194535641_200284?reply=200323) | type=server_connection_failure | conf=0.46
+  - 摘要: Иван, провайдер или роутер не даёт использовать прокси
+  - 中文: Ivan, ISP 或路由器不允许使用代理
+- [https://vk.com/wall-2677092_1161125?reply=1161330](https://vk.com/wall-2677092_1161125?reply=1161330) | type=server_connection_failure | conf=0.42
+  - 摘要: Телега не работает
+  - 中文: 车坏了
+- [https://vk.com/wall-194535641_200284?reply=200322](https://vk.com/wall-194535641_200284?reply=200322) | type=server_connection_failure | conf=0.38
+  - 摘要: Рустем, поменяй прокси в настройках интернета.(Настройки → Сеть → Подключиться к Интернету, выберите нужную сеть (Wi-Fi или LAN) и задайте параметры вручную)
+  - 中文: Rustem, 更改互联网设置中的代理 。 (设置_网络_连接互联网,选择理想的网络(Wi-Fi或LAN)并手动设定参数).
+- [https://vk.com/wall-70665401_199990?reply=200130](https://vk.com/wall-70665401_199990?reply=200130) | type=server_connection_failure | conf=0.38
+  - 摘要: Вчера в 11 -12 ночи по мск не заходило на фейсит без впн. Это че за дела такие ? При чем через раз. Минут 20-30 без впн не обновлялся сайт. Позже отпустило и так несколько раз
+  - 中文: 昨天上午11时至12时 莫斯科时间,我没有去面对它 没有VPN。 这是什么? 一次也没有 20-30分,网站未更新. 后来他多次被释放等.
+- [https://vk.com/wall-70665401_199990?reply=200153](https://vk.com/wall-70665401_199990?reply=200153) | type=server_connection_failure | conf=0.38
+  - 摘要: москов сервы пофиксите почему пинг 120 на них
+  - 中文: 查清楚为什么120分在他们身上
+- [https://vk.com/wall-70665401_200145?reply=200151](https://vk.com/wall-70665401_200145?reply=200151) | type=server_connection_failure | conf=0.38
+  - 摘要: Мне до Москвы 200 км с комфортным пингом, но нет, дадим ка ему ЕКБ или лучше сразу Америку с пингом под 200-300. Там более комфортнее. ВПН я не использую
+  - 中文: 我离莫斯科有200公里的路程,有一个舒适的接线, 但是不,我们会给他一个欧洲央行 或者更好的美国,一个不到200 -300的接线。 更自在. 我没有用VPN.
+- [https://vk.com/wall-70665401_200145?reply=200155](https://vk.com/wall-70665401_200145?reply=200155) | type=server_connection_failure | conf=0.38
+  - 摘要: ПОМОГИТЕ ПОЖАЛУЙСТА!! После 10 сезона я не могу начать подбор и появляется надпись No location of this queue is within reach of the party's connection, до обновления в 9 сезоне любые режимы выбора сервера что автомати...
+  - 中文: 请帮帮我! 第10季结束后, 我无法开始检索, 在第9季更新任何自动的服务器选择模式之前, . . ..
+- [https://vk.com/wall-2677092_1161484?reply=1161513](https://vk.com/wall-2677092_1161484?reply=1161513) | type=server_connection_failure | conf=0.36
+  - 摘要: У Арсена сервер упал. Постоял у него минут 5 и теперь войти в игру не могу 💀
+  - 中文: Arsene的服务器坏了 我和他呆了5分钟,
+- [https://vk.com/wall-2677092_1161143?reply=1161599](https://vk.com/wall-2677092_1161143?reply=1161599) | type=server_connection_failure | conf=0.32
+  - 摘要: Опять сломали обновлением регу урона, красный человечек вернулся
+  - 中文: 红衣人又被损坏了
+- [https://vk.com/wall-122458500_1408653?reply=1408709](https://vk.com/wall-122458500_1408653?reply=1408709) | type=login_failure | conf=0.3
+  - 摘要: Кто может помочь ? В шоке и не знаю что делать, не могу зайти уже который день после выхода обновы :(
+  - 中文: 谁能帮忙? 我无法在更新后的一天内去:
+- [https://vk.com/wall-2677092_1160860?reply=1161316](https://vk.com/wall-2677092_1160860?reply=1161316) | type=server_connection_failure | conf=0.3
+  - 摘要: За сценку с ИИ ооочень смешно и грустно :) С такой продуктивностью ИИ многие юзвери решат что можно без прогеров обходиться полностью.
+  - 中文: 与AI的场景非常有趣和悲伤: 由于AI的这种生产力,许多用户会决定,没有完全的progers是可能的.
+- [https://vk.com/wall-2677092_1161143?reply=1161344](https://vk.com/wall-2677092_1161143?reply=1161344) | type=server_connection_failure | conf=0.3
+  - 摘要: Мое уважение разрабам. Перевод на директ 12 это что с чем- то. Ни статеров, ни фризов на максималка. Вылетов вообще нет. Отдельная история елка и кейсы. Был я недавно в игре где танки ездят. Её еще отжали. Так вот, та...
+  - 中文: 向建筑师致敬 转到Direct 12是件好事 没有口吃,没有皱纹在上面。 没有航班。 树与案例的单独历史. 最近我参加了一场坦克驾驶的比赛 被挤出. 那个...
+- [https://vk.com/wall-2677092_1161431?reply=1161565](https://vk.com/wall-2677092_1161431?reply=1161565) | type=login_failure,server_connection_failure | conf=0.3
+  - 摘要: опять в игру не заходит изза анти чита)) сделали тех работы))
+  - 中文: 因为抗热,
+- [https://vk.com/wall-2677092_1161431?reply=1161575](https://vk.com/wall-2677092_1161431?reply=1161575) | type=server_connection_failure | conf=0.3
+  - 摘要: Ваши техработы ничего не исправили а сделали только хуже. Зайти не могу нормально. Запускает и через 2 минуты вылет с критическими ошибками
+  - 中文: 你的工作没有修复任何东西, 它只是使它更糟。 我不能正常地进来 发射和2分钟后有重大出错
+- [https://vk.com/wall-89771130_1726493?reply=1726560](https://vk.com/wall-89771130_1726493?reply=1726560) | type=server_connection_failure | conf=0.3
+  - 摘要: Запустите кампанию по исправлению багов и вылетов из игры
+  - 中文: 启动修复游戏错误和离开的运动
+- [https://vk.com/wall-15413538_2944994?reply=2945503](https://vk.com/wall-15413538_2944994?reply=2945503) | type=server_connection_failure | conf=0.26
+  - 摘要: Блять, после обновы с боггом запустил катку, лаги до невозможного были, пришлось ливнуть, так меня в ЛП закинуло с 12К порядой...
+  - 中文: 与"bog"的升级后开始了花样滑冰的滑冰场,落后是不可能的,我不得不去洗澡,所以被以12K的订单扔入了LP. . . ..
+- [https://vk.com/wall-2677092_1161143?reply=1161287](https://vk.com/wall-2677092_1161143?reply=1161287) | type=server_connection_failure | conf=0.26
+  - 摘要: Неееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееет
+  - 中文: 不,不,没有。 没有,没有。 没有,没有。 没有,没有。 没有,没有。 没有,没有。 没有,没有。 没有,没有。 没有,没有。 出自"后汉书",出自"后汉书".
+- [https://vk.com/wall-89771130_1725996?reply=1726487](https://vk.com/wall-89771130_1725996?reply=1726487) | type=server_connection_failure | conf=0.26
+  - 摘要: Виталий, ну тогда ок) я то думаю почему мне пве не заходит)) надо просто не скучать.
+  - 中文: 维塔利,那么,我不知道我为什么不进来) 只是不要感到无聊。
+- [https://vk.com/wall-89771130_1726504?reply=1726587](https://vk.com/wall-89771130_1726504?reply=1726587) | type=server_connection_failure | conf=0.26
+  - 摘要: у всех лагает?
+  - 中文: 大家都在叫吗?
+
+## 抓取样本（原文+中文）
+- [Post](https://vk.com/wall-111837455_1343686)
+  - 原文: Ну давай, самый имбовый оперативник 💥 #Memes@r6club
+  - 中文: 来吧,大多数Imb特工 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1343691)
+  - 原文: Macie Jay получил дубликат 3D-скина Glacier на T-5 SMG Грустно и весело одновременно... 👾 #Other@r6club
+  - 中文: Macie Jay在T-5 SMG #Other@r6club上得到了冰川3D皮肤的复制品
+- [Post](https://vk.com/wall-111837455_1343693)
+  - 原文: Всё оценили новые возможности магазина? 💥 #Memes@r6club
+  - 中文: 大家都很欣赏店里的新能力吗? # 音乐@r6club
+- [Post](https://vk.com/wall-111837455_1343695)
+  - 原文: Жиза, ребята 💥 #Memes@r6club
+  - 中文: (笑声) Giza,
+- [Post](https://vk.com/wall-111837455_1343697)
+  - 原文: В интернете задаются вопросом, почему два 3D-скина на T-5 SMG вышли почти одновременно... ваши мысли? 👾 #Other@r6club
+  - 中文: T-5 SMG上的两张3D相片为何几乎同时出道... # 其他@r6俱乐部
+- [Post](https://vk.com/wall-111837455_1343698)
+  - 原文: ■ TENCENT ВЛОЖАТ ЕЩЁ 448 МИЛЛИОНОВ ЕВРО В UBISOFT ■ Ubisoft подписали соглашение с Tencent об инвестициях на 448 миллионов евро. Сделку планируют закрыть в ближайшие месяцы после проверки регуляторами В 2025 году Tenc...
+  - 中文: TENT在UBISOFT中再投资4.48亿欧元 Ubisoft与Tencent签订了4.48亿欧元投资协议. 这项交易预定在2025年监管机构检查滕克后,在未来几个月内结束. 。 。 。 。
+- [Post](https://vk.com/wall-111837455_1343701)
+  - 原文: ■ НАГРАДА #9 ЗА ЕЖЕДНЕВНЫЙ ВХОД В SIEGE ■ С 1 декабря по 15 января можно будет получать награды за ежедневный вход в игру. Всего будет 20 наград. Отсчёт для получения наград начинается с момента первого вашего захода ...
+  - 中文: ^ Daily Sign-in to SIEGE 第9奖 ^ 从12月1日到1月15日,将有可能获得每日登录的奖励. 共有20个奖项。 获得奖项的倒计时从你第一次访问开始。
+- [Post](https://vk.com/wall-111837455_1343704)
+  - 原文: Сиджеры на школьном фото 🫨 🎩 #Cosplay@r6club
+  - 中文: @cosplay@r6俱乐部
+- [Post](https://vk.com/wall-111837455_1343705)
+  - 原文: ■ В EGS РАЗДАЮТ ЛУЧШУЮ ИГРУ ОТ UBISOFT ■ Бесплатно получить Skull and Bones можно до 17 декабря 📰 #UbiNews@r6club | 📰 #News@r6club
+  - 中文: #UbiNews@r6club #####News@r6club ######################################################################################################################################################################################
+- [Post](https://vk.com/wall-111837455_1343709)
+  - 原文: Ммм, пресс 🥴 🎨 #Arts@r6club
+  - 中文: 按#艺术@r6club
+- [Post](https://vk.com/wall-122458500_1408697)
+  - 原文: #news@deadbydaylight_ru #video@deadbydaylight_ru Ну что, ребята, похоже, нас ждет испытание! Коллекция «Скуби-Ду!» уже в продаже. #DeadbyDaylight #DBD #ScoobyDoo
+  - 中文: #新闻@ deadbydaylight_ru#video @deadbydaylight_ru #新闻#新闻#死-日光_鲁 好了,伙计们,它看起来像我们在等待一个测试! 斯可比道所收现出售. {\fn方正粗倩简体\fs12\an8\1cHFFFF00\b0}日出日出 # 斯科比道 #
+- [Post](https://vk.com/wall-122458500_1408701)
+  - 原文: Оу, хей, сурвы и маны! Ну что, скучали по серверу DBD в LOLKE? Это русская платформа типа ДИСКОРД! Где не нужно вставлять костыли. 🔗 Не знаете, что это такое? Ну и зря! Регистрируйся легко и просто и вступай в наши ря...
+  - 中文: 哦,嘿,监视和玛纳斯! 你错过了LOLKE的DBD服务器吗? 这是像Discord这样的俄罗斯平台! 不必把拐杖放入何处. 你知道那是什么吗? 不会吧! 简单登记,加入我们的天堂 。 。 。 。
+- [Post](https://vk.com/wall-122458500_1408708)
+  - 原文: #news@deadbydaylight_ru Успейте погасить код до 11 января, чтобы получить Амулеты! 🦴 SCOOBY #DeadbyDaylight #DBD #ScoobyDoo
+  - 中文: #新闻 @ deadbydaylight_ru 一定要在1月11日之前赎回密码 拿到阿穆莱特! {\fn黑体\fs22\bord1\shad0\3aHBE\4aH00\fscx67\fscy66\2cHFFFFFF\3cH808080}"天亮了" {\fn黑体\fs22\bord1\shad0\3aHBE\4aH00\fscx67\fscy66\2cHFFFFFF\3cH808080}我... # 斯科比道 #
+- [Post](https://vk.com/wall-13666684_3980259)
+  - 原文: В BF6 стартовал х4 опыт на все оружие до понедельника
+  - 中文: BF6从所有武器的X4经验开始到星期一
+- [Post](https://vk.com/wall-148211806_904039)
+  - 原文: 🏆🤩 Внимание! Только что стартовало главное киберспортивное событие PUBG в 2026 году! Сегодня смотрим первый день Гранд-Финала PGC в приятной компании: Николай (odesskin), Михаил (yarrmosh) и Роман (ADOUZ1E). 🎙️ #PUBG ...
+  - 中文: 请注意! 2026年主要的PUBG eSports活动才刚刚开始! 今天我们将在愉快的陪伴下观看PGC大决赛的第一天:Nikolai (odeskin),Mikhail (yarmosh)和Roman (ADOUZ1E).
+- [Post](https://vk.com/wall-15413538_2945423)
+  - 原文: 😃 Стало известно, какие герои самые сильные в «Балагане безумия» Largo стал сильнейшим персонажем в событии «Балаган безумия» в Dota 2. В топ-3 по винрейту также вошли Legion Commander и Venomancer. Меньше всего в иве...
+  - 中文: 在"疯狂的巴拉干"(The Balagan of Madness)中,哪些角色是最强的人物,在"疯狂的巴拉干"(The Balagan of Madness)2中成为最强的人物. vinrate上的前3名还包括军团司令和威诺曼彻. 尤以柳为最. 。 。 。 。
+- [Post](https://vk.com/wall-15413538_2945453)
+  - 原文: 🤔 NS о Bex &amp; Bogg Ярослав Кузнецов высказался о новом герое в Dota 2. Контент-мейкер отметил, что персонаж обладает сильными способностями 🙄
+  - 中文: 雅罗斯拉夫·库兹涅佐夫谈到多塔2的新英雄. 内容制作者指出,角色具有很强的能力.
+- [Post](https://vk.com/wall-15413538_2945474)
+  - 原文: 💪 Kataomi стал обладетелем 10 тысяч MMR. Владислав Семенов, экс-пятерка BB TEAM и действующий саппорт пятой позиции Do Konca, поделился в своих социальных сетях, что преодолел порог в 10 тысяч MMR «10k🥳» – написал киб...
+  - 中文: Kataomi赢得了10,000名MMR. Vladislav Semenov,前5名BB TEAM和目前的第5名支持Do Konca的职位,他在他的社交网络中分享到,他超越了10,000名MMR“10k-X”的门槛。 。 。 。 。
+- [Post](https://vk.com/wall-15413538_2945502)
+  - 原文: 🙈 Что это если не жиза
+  - 中文: 如果不是Jiza怎么办?
+- [Post](https://vk.com/wall-15413538_2945516)
+  - 原文: 👀 Bex напоминает невыпущенную героиню Deadlock После появления нового персонажа в Dota 2 игроки вспомнили про Boho из другой игры Valve Многие заметили, что у героинь довольно похожий образ
+  - 中文: , Bex 类似"死锁"的未放出女主角 在Dota 2中出现新角色后,玩家从另一个Valve游戏中想起了博荷. 许多人注意到了女主角有相当相像的形象.
+- [Post](https://vk.com/wall-15413538_2945532)
+  - 原文: 🐵 MK захватил DreamLeague Monkey King уверенно закрепился среди главных керри турнира: 60% винрейта за 46 игр и второе место по банам Игроки всё чаще выбирают сборку через Radiance, Aghanim's Scepter, Eye of Skadi и P...
+  - 中文: MK抓获了"梦幻猴" 国王自信地扎根于联赛的主要球员中:在46场比赛中60%的胜利率和禁赛中第二名的玩家越来越多地选择通过拉迪昂斯(Radiance),阿加尼姆的权杖,斯卡迪之眼和P来建设. .
+- [Post](https://vk.com/wall-15413538_2945550)
+  - 原文: 💅 Новый образ Beastmaster от NamiNetsu Ведущая официального каста показала женскую версию героя
+  - 中文: 来自NamiNetsu的新野兽大师形象 领头的演员展现出女版英雄
+- [Post](https://vk.com/wall-169653940_649287)
+  - 原文: Магазин предметов и алерты в PVE от 11.12.2026 ВБ нет 💛 Буду всем безмерно благодарен за покупку с тегом: FARTN1TE
+  - 中文: 2026年12月11日WB将物品和过敏物存放在PVE,
+- [Post](https://vk.com/wall-169653940_649289)
+  - 原文: BLEACH TMNT ВОЗВРАЩАЮТСЯ ЗАВТРА!
+  - 中文: BLEACH TANT明天会回来!
+- [Post](https://vk.com/wall-169653940_649290)
+  - 原文: Fortnite проиграл в номинации «Лучшая онгоинг игра на Game Awards ❌ Победителем стала The Witcher 3: Wild Hunt
+  - 中文: Fortnite在Game Awards上赢得了最佳持续游戏 QQ 巫师3:野猎取胜
+- [Post](https://vk.com/wall-169653940_649293)
+  - 原文: ОФ. АНОНС PALWORLD x FORTNITE: «Приобретите Palworld в Epic Games Store с 15 декабря, чтобы разблокировать костюм Depresso и эмоцию, начиная с 17 декабря». Мда, лучше бы Сехмет залили
+  - 中文: UF(UF).  UF. PALWORLD x FORTNITET:"从12月15日起从Epic Games Store获得Palworld,以解锁从12月17日开始的Depresso服和情感". 是啊,我希望Sekhmet被淹没。
+- [Post](https://vk.com/wall-169653940_649294)
+  - 原文: FINAL FANTASY VII x FORTNITE - ТРЕЙЛЕР
+  - 中文: 最终幻想VII x 堡垒-拖车
+- [Post](https://vk.com/wall-169653940_649299)
+  - 原文: ВСЕ КОЛЛАБОРАЦИИ, КОТОРЫЕ ПОКАЗАЛИ СЕГОДНЯ НА GAME AWARDS: STRAY FINAL FANTASY VII HELLO NEIGHBOR PALWORLD REANIMAL
+  - 中文: 在游戏奖项上显示的所有协作: Stray Final 最终幻想VII 你好 隔壁的PALWORLD REANIMAL
+- [Post](https://vk.com/wall-169653940_649351)
+  - 原文: .FARTNITE
+  - 中文: 。 。 。 。 卢旺达
+- [Post](https://vk.com/wall-169653940_649357)
+  - 原文: ⚡⚡⚡ 24 ЧАСА ДВОЙНОГО ОПЫТА В РЕЖИМЕ ОТ 1 ЛИЦА УЖЕ НАЧАЛИСЬ За каждое убийство, помощь в убийстве, сундук и ящик с патронами начисляется 2x опыта Вечное оружие можно найти в сундуках
+  - 中文: 24小时的双人经验,从1个人开始,每起谋杀、协助谋杀、胸口和安莫累积2x永久武器箱都可以在胸口找到
+- [Comment](https://vk.com/wall-111837455_1343521?reply=1343685)
+  - 原文: Дмитрий, киберспортсмены схавают и скажут, что разницы не чувствуют
+  - 中文: 德米特里,电子体育员们 说他们没有感觉区别
+- [Comment](https://vk.com/wall-111837455_1343521?reply=1343687)
+  - 原文: Влад, Они и бронзу за изумруд могут принять как мы выяснили 🤙
+  - 中文: 佛莱德 他们和青铜器会被误认为翡翠,因为我们发现
+- [Comment](https://vk.com/wall-111837455_1343592?reply=1343675)
+  - 原文: А есть варианты бесплатные, для консоли?
+  - 中文: 控制台是否有免费的选择?
+- [Comment](https://vk.com/wall-111837455_1343592?reply=1343702)
+  - 原文: Андрей, для консолей нет
+  - 中文: 安德鲁,没有控制台
+- [Comment](https://vk.com/wall-111837455_1343592?reply=1343703)
+  - 原文: Андрей, либо ставить на роутер запрет, если роутер позволяет
+  - 中文: 安德烈,或者在路由器允许的情况下禁止路由器
+- [Comment](https://vk.com/wall-111837455_1343594?reply=1343678)
+  - 原文: У меня нет пакетика не справа внизу, и даже в магазине "покано" тоже нет и что посоветуете мне делать ?
+  - 中文: 我右下方没有袋子,店里连个波卡诺都没有,你建议我怎么做?
+- [Comment](https://vk.com/wall-111837455_1343646?reply=1343689)
+  - 原文: Так макросня так и играет)))))
+  - 中文: 这就是宏观游戏的方式).
+- [Comment](https://vk.com/wall-111837455_1343651?reply=1343680)
+  - 原文: этот тир лист точно пойдет в тир F— моего тир листа тир листов
+  - 中文: 这张破折叠单绝对会进入仪表板F 我的破折叠单
+- [Comment](https://vk.com/wall-111837455_1343651?reply=1343683)
+  - 原文: Андрей, кроме Super 90
+  - 中文: 安德烈,除了超级90
+- [Comment](https://vk.com/wall-111837455_1343653?reply=1343684)
+  - 原文: Дмитрий, может она лучше бы искажала всю команду пока работает прибор? За каждого на камере ускоряет расход, ну и конечно с переключением на соло режим
+  - 中文: 迪米特里,也许她宁愿在全队运行时 歪曲事实? 对于相机上的每一个都加速了流量,当然还有切换到独奏模式.
+- [Comment](https://vk.com/wall-111837455_1343664?reply=1343690)
+  - 原文: Сколько ещё эта контора Лунтиков юбисОФф будет выпускать оперов для читарья
+  - 中文: 这个Luntik YubisOFF的办公室 还要制作多久的歌剧
+- [Comment](https://vk.com/wall-111837455_1343673?reply=1343681)
+  - 原文: Найс команда, из одного человека
+  - 中文: Nuys是一个单人团队。
+- [Comment](https://vk.com/wall-111837455_1343673?reply=1343696)
+  - 原文: Думаю тут игра слов, типа дельта как мышца
+  - 中文: 我觉得这是关于三角洲肌肉等词的剧本.
+- [Comment](https://vk.com/wall-111837455_1343686?reply=1343688)
+  - 原文: ехил делает бжух
+  - 中文: Echil做个bjoh
+- [Comment](https://vk.com/wall-111837455_1343693?reply=1343694)
+  - 原文: Я так и не нашёл бесплатный пакет. Это всё израильские проделки Мазуткина. Фотошоп!
+  - 中文: 我没找到免费包裹 这些都是马祖特金的以色列花招 摄影店!
+- [Comment](https://vk.com/wall-111837455_1343697?reply=1343711)
+  - 原文: По рофлу
+  - 中文: 罗弗拉.
+- [Comment](https://vk.com/wall-111837455_1343705?reply=1343706)
+  - 原文: Недоступно в вашем регионе 🤷‍♂️
+  - 中文: 无法进入您所在的地区 {}
+- [Comment](https://vk.com/wall-111837455_1343705?reply=1343707)
+  - 原文: Знаменитый аааа гейминг
+  - 中文: 名人游戏
+- [Comment](https://vk.com/wall-111837455_1343705?reply=1343708)
+  - 原文: Павел, тогда нужно сменить регион аккаунта
+  - 中文: 保罗,那你需要改变帐户的区域。
+- [Comment](https://vk.com/wall-1171627_8402598?reply=8402939)
+  - 原文: Виктор, целую ваши пяточки Спасибо огромное❤️
+  - 中文: 维克多,亲吻你的后跟 谢谢
+- [Comment](https://vk.com/wall-1171627_8402598?reply=8402942)
+  - 原文: Георгий, лучший мувмент
+  - 中文: 格奥尔基,最好的修饰
+- [Comment](https://vk.com/wall-1171627_8402598?reply=8402948)
+  - 原文: Народ у всех невозможно отправить запрос в тех.поддержку активижен нажимаю отправить ошибка упс ошибка попробуйте сначала 3 раза одно и тоже
+  - 中文: 人们都不可能向技术部门提出要求。 支持当前按键发送出错 ops 出错, 请先尝试三次相同的操作
+- [Comment](https://vk.com/wall-1171627_8402675?reply=8402940)
+  - 原文: А ведь на данной карте есть вот такие интересные надписи 💀
+  - 中文: 但这张地图上有这么有趣的铭文
+- [Comment](https://vk.com/wall-1171627_8402729?reply=8402936)
+  - 原文: Никита, ps3/x360/xone
+  - 中文: 尼基塔,第3/x360/xone页
+- [Comment](https://vk.com/wall-1171627_8402867?reply=8402925)
+  - 原文: Евгений, согласен, все очень быстро, быстро интерес упал к игре к сожалению. Я помню в колд вар играл, не оттащить от джойстика было 😢
+  - 中文: Evgeniy,我同意,所有非常快, 迅速的兴趣掉到了比赛中, 不幸的是。 我记得在巫术战争中, 不是从乐棍上拉起是... ...
+- [Comment](https://vk.com/wall-1171627_8402867?reply=8402931)
+  - 原文: Звук ага,да,да!!!
+  - 中文: 对,对,对!
+- [Comment](https://vk.com/wall-1171627_8402911?reply=8402929)
+  - 原文: Да да , а потом в этой локации можно будет найти где Прайс дрался с Лучником , и бац труп лучника есть а труп Прайса пропал и разрабы такие -ГЫ
+  - 中文: 是的,是的,然后在这个地方你可以找到 普莱斯与阿契尔战斗的地方, 并敲弓手的尸体是, 普莱斯的尸体不见了,弓箭手们就像...
+- [Comment](https://vk.com/wall-1171627_8402911?reply=8402938)
+  - 原文: Верхний Ларс ?
+  - 中文: 上拉尔斯?
+- [Comment](https://vk.com/wall-1171627_8402911?reply=8402950)
+  - 原文: Вылеты из DMZ когда пофиксят
+  - 中文: 固定后离开DMZ
+- [Comment](https://vk.com/wall-1171627_8402923?reply=8402926)
+  - 原文: Мне этой ночью снилось как я в CSS играю.
+  - 中文: 我昨晚梦想玩CSS</pre>
+    </div>
+  </div>
+</body>
+</html>
