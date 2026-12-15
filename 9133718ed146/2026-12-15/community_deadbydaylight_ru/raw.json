@@ -1,0 +1,21 @@
+{
+  "run_at": "2026-12-15T02:53:52.869419+00:00",
+  "community_url": "https://vk.com/deadbydaylight_ru",
+  "derived_from": "/home/runner/work/vk/vk/data/runs/2026-12-15/global/global_run.json",
+  "posts": [
+    {
+      "post_id": "wall-122458500_1408748",
+      "url": "https://vk.com/wall-122458500_1408748",
+      "text": "#news@deadbydaylight_ru \n \nСобытие «Пробирающий холод» привозит в Туман целые сани праздничных нарядов — для Витторио Тоскано, Неведомого и других персонажей. \n \n#DeadbyDaylight #DBD",
+      "author": "Dead by Daylight",
+      "published_at": "2026-12-14 16:07:09+00:00",
+      "collected_at": "2026-12-15 02:37:22.884032+00:00",
+      "source_query": "https://vk.com/deadbydaylight_ru",
+      "author_uid": "-122458500"
+    }
+  ],
+  "comments": [],
+  "matched_posts": [],
+  "matched_comments": [],
+  "report_html": "/home/runner/work/vk/vk/reports/2026-12-15/community_deadbydaylight_ru/community_test.html"
+}
