@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VK 游戏网络故障监控汇报</title>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --line: #e5e7eb;
+      --accent: #0f766e;
+    }
+    body { margin: 0; font-family: "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { max-width: 1200px; margin: 24px auto; padding: 0 16px; }
+    .hero { background: linear-gradient(135deg, #0f766e, #0ea5a4); color: #fff; border-radius: 14px; padding: 20px; }
+    .meta { margin-top: 8px; color: #d1fae5; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin: 16px 0; }
+    .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+    .kpi .v { font-size: 24px; font-weight: 700; }
+    .kpi .k { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px; vertical-align: top; text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
+    h2 { margin: 4px 0 10px; font-size: 18px; }
+    h3 { margin: 16px 0 10px; font-size: 16px; }
+    pre { white-space: pre-wrap; font-size: 12px; color: #334155; }
+    .alert { background: #fef2f2; border: 1px solid #fecaca; border-left: 4px solid #dc2626; border-radius: 10px; padding: 14px 16px; margin: 12px 0; color: #7f1d1d; }
+    .alert-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+    .alert-desc { font-size: 13px; color: #991b1b; margin-bottom: 6px; }
+    .alert ul { margin: 6px 0 0 18px; padding: 0; font-size: 13px; }
+    .alert a { color: #b91c1c; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>VK 游戏网络故障监控汇报</h1>
+      <div class="meta">生成时间：2026-12-17 02:37:22 GMT</div>
+      <div class="meta">报告输出时间：2026-12-17 02:51:57 GMT</div>
+    </div>
+    
+
+    <div class="grid">
+      <div class="kpi"><div class="v">26</div><div class="k">总命中数</div></div>
+      <div class="kpi"><div class="v">9</div><div class="k">命中游戏数</div></div>
+      <div class="kpi"><div class="v">24</div><div class="k">服务器连接失败</div></div>
+      <div class="kpi"><div class="v">2</div><div class="k">匹配失败</div></div>
+    </div>
+
+    <div class="panel">
+      <h2>游戏维度汇总</h2>
+      <table>
+        <thead><tr><th>游戏</th><th>总命中</th><th>登录失败</th><th>匹配失败</th><th>服务器连接失败</th></tr></thead>
+        <tbody><tr><td>STALZONE</td><td>11</td><td>3</td><td>1</td><td>11</td></tr><tr><td>Escape from Tarkov</td><td>7</td><td>2</td><td>0</td><td>5</td></tr><tr><td>PUBG: BATTLEGROUNDS</td><td>2</td><td>0</td><td>0</td><td>2</td></tr><tr><td>ARC Raiders</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Dead by Daylight</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>FARTNITE | Сливы Fortnite | Новости Фортнайт</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>League of Legends</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Throne and Liberty</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>社区: r6club</td><td>1</td><td>0</td><td>1</td><td>1</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>按游戏的故障明细（原文+中文）</h2>
+      <h3>STALZONE（12）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-2677092_1162637?reply=1162797' target='_blank'>link</a></td><td>login_failure, server_connection_failure, matchmaking_failure</td><td>0.99</td><td>Заходит!</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1162369?reply=1162555' target='_blank'>link</a></td><td>login_failure, server_connection_failure</td><td>0.82</td><td>Не заходит в игру не под одним из движков, даже в класик, что делать</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1162369?reply=1162604' target='_blank'>link</a></td><td>login_failure, server_connection_failure</td><td>0.72</td><td>Влад, походу, даже в игру не заходит, керитическая ошибка</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1162637?reply=1162696' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Игра перестала запускаться на directx 12 и вулкане. Попросту вылетает.</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1162637?reply=1162721' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Дима, тоже вылетает,толко в опен джл открывает</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1162808?reply=1163140' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>больше не работает, печально</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1162992?reply=1163045' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>У меня при открытии стал зона в твиче выдает ошибку что канал не существует</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1162369?reply=1162545' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Олег, че ущемился что тебя на них не пускает?))</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1162369?reply=1162597' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Матвей, Щас тех работы, ни у кого не заходит</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1162369?reply=1162605' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Почему не заходит</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1162637?reply=1162675' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Ура CUMпенсация ! Вангую после открытия хомячки положат сервера дудосом, сегодня можно не заходить.</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1162891?reply=1162986' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Почта лагает в бурю очереди по 12 к</td><td></td></tr></tbody></table><h3>Escape from Tarkov（7）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-89771130_1729705?reply=1729891' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Gg, у меня была схожая проблема, оперативы не хватало (32гб) совет такой - поставь галочку &quot;игра на серверах бсг&quot;, вылеты закончились (правда потери пакетов бывают временами, но все же лучше)</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1729973?reply=1729996' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>К сожалению как вылетала игра через раз при загрузки в пати, так и вылетает. Иногда так-же зависает на пуле лута. Загрузки не поченили 😞</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1729973?reply=1730100' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.58</td><td>Тоже в ПВЕ не пришла компенсация, в ПВП пришла, нажал забрать все, принять. Вылезла ошибка 228 итем мувинг ерр, в схроне остался 1 ящик БД и все. Письмо получено... Хотел написать в поддержку, а там только запросы по ...</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1729973?reply=1730002' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Рома, расскажу секрет как вернуться без вылета, у тебя сначала выскакивает ошибка инвалида, ты ждёшь пока она сменится на ошибку на русском языке и нажимаешь ок</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1729313?reply=1729950' target='_blank'>link</a></td><td>login_failure</td><td>0.3</td><td>Сейчас уже пол часа не могу зайти на свой профиль.. интернет в норме</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1729973?reply=1730018' target='_blank'>link</a></td><td>login_failure</td><td>0.3</td><td>было ли у кого то ? не могу зайти в игру, сносил игру полностью но проблема не решилась</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1729973?reply=1729975' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>бсг опять начудили что аж в пве не пускает в рейд</td><td></td></tr></tbody></table><h3>社区: r6club（3）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-111837455_1343798' target='_blank'>link</a></td><td>server_connection_failure, matchmaking_failure</td><td>0.5</td><td>■ БЕСПЛАТНО ФИКСИМ ПОИСК МАТЧА И ОШИБКИ СОЕДИНЕНИЯ В SIEGE НА КОНСОЛЯХ ■ Играете в Siege на PlayStation или Xbox, а дома стоит Keenetic или Netcraze? [ выпустили для них бесплатный плагин, который ставится на роутер и...</td><td></td></tr><tr><td><a href='https://vk.com/wall-111837455_1343798?reply=1343806' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Сергей, какому-то плагину пароль давать не нужно, но с GearUP проблем он будет, так что можно не переживать</td><td></td></tr><tr><td><a href='https://vk.com/wall-111837455_1343798?reply=1343809' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Сергей, это GearUP, а не какая-то левая прога</td><td></td></tr></tbody></table><h3>PUBG: BATTLEGROUNDS（2）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-148211806_904152?reply=904175' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>Хотел с ним сделать ачивку в стим. Не работает!</td><td></td></tr><tr><td><a href='https://vk.com/wall-148211806_903718?reply=904181' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>что за тех работы ночью были??? в игру совсем не заходит</td><td></td></tr></tbody></table><h3>ARC Raiders（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-23051891_48236?reply=48246' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.56</td><td>Александр, это не они закапывают, а роскомнадзор своими блокировками</td><td></td></tr></tbody></table><h3>Dead by Daylight（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-122458500_1408771?reply=1408790' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>С герапом жесть висело</td><td></td></tr></tbody></table><h3>FARTNITE | Сливы Fortnite | Новости Фортнайт（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-169653940_649715?reply=649734' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Олег, увидимся в феврале .С учётом того , что щас мне подписка обходится без посредников ₽150 , а будет 700 , твои 300 в 1000 превратятся</td><td></td></tr></tbody></table><h3>League of Legends（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-49423435_2963611?reply=2963619' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Что опять такого обновили, что теперь вангуард вылетает 24/7, даже если каким-то чудом зашел в игру ?</td><td></td></tr></tbody></table><h3>Throne and Liberty（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-234512887_94946?reply=97133' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.62</td><td>Что опять с игрой каждые 5 минут дисконект а сейчас вообще зайти нельзя</td><td></td></tr></tbody></table>
+    </div>
+
+    <div class="panel">
+      <h2>运行日志摘要</h2>
+      <pre># VK 全局游戏网络故障监控日报
+
+- 执行时间: 2026-12-17 02:37:22 GMT
+- 报告输出时间: 2026-12-17 02:51:57 GMT
+- 查询词数量: 185
+- 必查社群数量(配置): 21
+- 必查社群抓取帖子: 51
+- 必查社群抓取评论: 1031
+- 全局查询词数量: 185
+- 全局抓取帖子数: 0
+- 合并帖子数: 51
+- 故障命中帖子: 1
+- 全局下钻评论数: 0
+- 合并评论数: 1023
+- 故障命中评论: 28
+- 评论采集告警数(显示&gt;0但抓取=0): 0
+
+## 故障命中帖子
+- [https://vk.com/wall-111837455_1343798](https://vk.com/wall-111837455_1343798) | type=server_connection_failure,matchmaking_failure | conf=0.5
+  - 摘要: ■ БЕСПЛАТНО ФИКСИМ ПОИСК МАТЧА И ОШИБКИ СОЕДИНЕНИЯ В SIEGE НА КОНСОЛЯХ ■ Играете в Siege на PlayStation или Xbox, а дома стоит Keenetic или Netcraze? [ выпустили для них бесплатный плагин, который ставится на роутер и...
+
+## 故障命中评论
+- [https://vk.com/wall-2677092_1162637?reply=1162797](https://vk.com/wall-2677092_1162637?reply=1162797) | type=login_failure,server_connection_failure,matchmaking_failure | conf=0.99
+  - 摘要: Заходит!
+- [https://vk.com/wall-2677092_1162369?reply=1162555](https://vk.com/wall-2677092_1162369?reply=1162555) | type=login_failure,server_connection_failure | conf=0.82
+  - 摘要: Не заходит в игру не под одним из движков, даже в класик, что делать
+- [https://vk.com/wall-2677092_1162369?reply=1162604](https://vk.com/wall-2677092_1162369?reply=1162604) | type=login_failure,server_connection_failure | conf=0.72
+  - 摘要: Влад, походу, даже в игру не заходит, керитическая ошибка
+- [https://vk.com/wall-234512887_94946?reply=97133](https://vk.com/wall-234512887_94946?reply=97133) | type=server_connection_failure | conf=0.62
+  - 摘要: Что опять с игрой каждые 5 минут дисконект а сейчас вообще зайти нельзя
+- [https://vk.com/wall-2677092_1162637?reply=1162696](https://vk.com/wall-2677092_1162637?reply=1162696) | type=server_connection_failure | conf=0.6
+  - 摘要: Игра перестала запускаться на directx 12 и вулкане. Попросту вылетает.
+- [https://vk.com/wall-2677092_1162637?reply=1162721](https://vk.com/wall-2677092_1162637?reply=1162721) | type=server_connection_failure | conf=0.6
+  - 摘要: Дима, тоже вылетает,толко в опен джл открывает
+- [https://vk.com/wall-49423435_2963611?reply=2963619](https://vk.com/wall-49423435_2963611?reply=2963619) | type=server_connection_failure | conf=0.6
+  - 摘要: Что опять такого обновили, что теперь вангуард вылетает 24/7, даже если каким-то чудом зашел в игру ?
+- [https://vk.com/wall-89771130_1729705?reply=1729891](https://vk.com/wall-89771130_1729705?reply=1729891) | type=server_connection_failure | conf=0.6
+  - 摘要: Gg, у меня была схожая проблема, оперативы не хватало (32гб) совет такой - поставь галочку "игра на серверах бсг", вылеты закончились (правда потери пакетов бывают временами, но все же лучше)
+- [https://vk.com/wall-89771130_1729973?reply=1729996](https://vk.com/wall-89771130_1729973?reply=1729996) | type=server_connection_failure | conf=0.6
+  - 摘要: К сожалению как вылетала игра через раз при загрузки в пати, так и вылетает. Иногда так-же зависает на пуле лута. Загрузки не поченили 😞
+- [https://vk.com/wall-89771130_1729973?reply=1730100](https://vk.com/wall-89771130_1729973?reply=1730100) | type=server_connection_failure | conf=0.58
+  - 摘要: Тоже в ПВЕ не пришла компенсация, в ПВП пришла, нажал забрать все, принять. Вылезла ошибка 228 итем мувинг ерр, в схроне остался 1 ящик БД и все. Письмо получено... Хотел написать в поддержку, а там только запросы по ...
+- [https://vk.com/wall-23051891_48236?reply=48246](https://vk.com/wall-23051891_48236?reply=48246) | type=server_connection_failure | conf=0.56
+  - 摘要: Александр, это не они закапывают, а роскомнадзор своими блокировками
+- [https://vk.com/wall-111837455_1343798?reply=1343806](https://vk.com/wall-111837455_1343798?reply=1343806) | type=server_connection_failure | conf=0.5
+  - 摘要: Сергей, какому-то плагину пароль давать не нужно, но с GearUP проблем он будет, так что можно не переживать
+- [https://vk.com/wall-111837455_1343798?reply=1343809](https://vk.com/wall-111837455_1343798?reply=1343809) | type=server_connection_failure | conf=0.5
+  - 摘要: Сергей, это GearUP, а не какая-то левая прога
+- [https://vk.com/wall-122458500_1408771?reply=1408790](https://vk.com/wall-122458500_1408771?reply=1408790) | type=server_connection_failure | conf=0.5
+  - 摘要: С герапом жесть висело
+- [https://vk.com/wall-148211806_904152?reply=904175](https://vk.com/wall-148211806_904152?reply=904175) | type=server_connection_failure | conf=0.42
+  - 摘要: Хотел с ним сделать ачивку в стим. Не работает!
+- [https://vk.com/wall-2677092_1162808?reply=1163140](https://vk.com/wall-2677092_1162808?reply=1163140) | type=server_connection_failure | conf=0.42
+  - 摘要: больше не работает, печально
+- [https://vk.com/wall-89771130_1729973?reply=1730002](https://vk.com/wall-89771130_1729973?reply=1730002) | type=server_connection_failure | conf=0.38
+  - 摘要: Рома, расскажу секрет как вернуться без вылета, у тебя сначала выскакивает ошибка инвалида, ты ждёшь пока она сменится на ошибку на русском языке и нажимаешь ок
+- [https://vk.com/wall-169653940_649715?reply=649734](https://vk.com/wall-169653940_649715?reply=649734) | type=server_connection_failure | conf=0.3
+  - 摘要: Олег, увидимся в феврале .С учётом того , что щас мне подписка обходится без посредников ₽150 , а будет 700 , твои 300 в 1000 превратятся
+- [https://vk.com/wall-2677092_1162992?reply=1163045](https://vk.com/wall-2677092_1162992?reply=1163045) | type=server_connection_failure | conf=0.3
+  - 摘要: У меня при открытии стал зона в твиче выдает ошибку что канал не существует
+- [https://vk.com/wall-89771130_1729313?reply=1729950](https://vk.com/wall-89771130_1729313?reply=1729950) | type=login_failure | conf=0.3
+  - 摘要: Сейчас уже пол часа не могу зайти на свой профиль.. интернет в норме
+- [https://vk.com/wall-89771130_1729973?reply=1730018](https://vk.com/wall-89771130_1729973?reply=1730018) | type=login_failure | conf=0.3
+  - 摘要: было ли у кого то ? не могу зайти в игру, сносил игру полностью но проблема не решилась
+- [https://vk.com/wall-148211806_903718?reply=904181](https://vk.com/wall-148211806_903718?reply=904181) | type=server_connection_failure | conf=0.26
+  - 摘要: что за тех работы ночью были??? в игру совсем не заходит
+- [https://vk.com/wall-2677092_1162369?reply=1162545](https://vk.com/wall-2677092_1162369?reply=1162545) | type=server_connection_failure | conf=0.26
+  - 摘要: Олег, че ущемился что тебя на них не пускает?))
+- [https://vk.com/wall-2677092_1162369?reply=1162597](https://vk.com/wall-2677092_1162369?reply=1162597) | type=server_connection_failure | conf=0.26
+  - 摘要: Матвей, Щас тех работы, ни у кого не заходит
+- [https://vk.com/wall-2677092_1162369?reply=1162605](https://vk.com/wall-2677092_1162369?reply=1162605) | type=server_connection_failure | conf=0.26
+  - 摘要: Почему не заходит
+- [https://vk.com/wall-2677092_1162637?reply=1162675](https://vk.com/wall-2677092_1162637?reply=1162675) | type=server_connection_failure | conf=0.26
+  - 摘要: Ура CUMпенсация ! Вангую после открытия хомячки положат сервера дудосом, сегодня можно не заходить.
+- [https://vk.com/wall-2677092_1162891?reply=1162986](https://vk.com/wall-2677092_1162891?reply=1162986) | type=server_connection_failure | conf=0.26
+  - 摘要: Почта лагает в бурю очереди по 12 к
+- [https://vk.com/wall-89771130_1729973?reply=1729975](https://vk.com/wall-89771130_1729973?reply=1729975) | type=server_connection_failure | conf=0.26
+  - 摘要: бсг опять начудили что аж в пве не пускает в рейд
+
+## 抓取样本（原文+中文）
+- [Post](https://vk.com/wall-111837455_1343798)
+  - 原文: ■ БЕСПЛАТНО ФИКСИМ ПОИСК МАТЧА И ОШИБКИ СОЕДИНЕНИЯ В SIEGE НА КОНСОЛЯХ ■ Играете в Siege на PlayStation или Xbox, а дома стоит Keenetic или Netcraze? [ выпустили для них бесплатный плагин, который ставится на роутер и...
+- [Post](https://vk.com/wall-111837455_1343800)
+  - 原文: Через нас можно купить кредиты R6, подписку R6 Membership, Discord Nitro, отвязать забаненный аккаунт Xbox, привязать номер телефона к Ubisoft или приобрести другие цифровые наборы в Siege и не только 🖤 Подходит для л...
+- [Post](https://vk.com/wall-111837455_1343804)
+  - 原文: Ubisoft скрывали это, но настоящей личностью Noor является… 💥 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1343807)
+  - 原文: Филе щитовика на кости 💥 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1343812)
+  - 原文: Он вылечит тебе всё, что ты захочешь. Через блютуз 💥 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1343814)
+  - 原文: ■ UBISOFT РАЗРЕШИЛИ НАМ ДОНАТИТЬ ■ Наборы с пакетами Celebration теперь доступны для покупки, даже если все скины из набора уже есть в коллекции Раньше у владельцев Spellbound не отображалась кнопка покупки набора со ...
+- [Post](https://vk.com/wall-111837455_1343815)
+  - 原文: ■ НАГРАДА #13 ЗА ЕЖЕДНЕВНЫЙ ВХОД В SIEGE ■ С 1 декабря по 15 января можно будет получать награды за ежедневный вход в игру. Всего будет 20 наград. Отсчёт для получения наград начинается с момента первого вашего захода...
+- [Post](https://vk.com/wall-111837455_1343818)
+  - 原文: ■ RAINBOW SIX SIEGE ЗАКРОЮТ В Y12S1 ■ В Y12S1 на PS4 и Xbox One уберут рейтинговые режимы, внутриигровой магазин и кроссплей с PS5, Xbox Series X|S и ПК При этом игрокам на PS4 и Xbox One откроют доступ ко всем операт...
+- [Post](https://vk.com/wall-111837455_1343821)
+  - 原文: ■ ДРУГИЕ ИЗМЕНЕНИЯ И НОВОВВЕДЕНИЯ В Y12S1 ■ Возвращение ивентов Showdown и Rengoku В Testing Grounds планируют протестировать переработанный режим «Заложник» Переработка Battle Pass. Карту с ячейками заменят главы, ко...
+- [Post](https://vk.com/wall-111837455_1343823)
+  - 原文: ■ ЧТО УМЕЕТ НОВЫЙ ОПЕРАТИВНИК Y12S1 — BISHOP ■ К атаке присоединится Bishop под кодовым именем Netrunner. Его гаджет EP-6-Communicator позволит дронам и взломанным камерам автоматически предупреждать о противниках поб...
+- [Post](https://vk.com/wall-111837455_1343826)
+  - 原文: ■ В R6M МОЖНО ПРОТЕСТИРОВАТЬ ВЕСЬ КОНТЕНТ БЕСПЛАТНО ■ Напоминаем, что вы можете бесплатно опробовать весь доступный контент Rainbow Six Mobile. Для этого откройте внутриигровую почту и заберите валюту, которую разрабо...
+- [Post](https://vk.com/wall-111837455_1343828)
+  - 原文: ■ ДО 5 ЯНВАРЯ МОЖНО ПОЛУЧИТЬ НОВЫЙ DROPS ■ Бесплатный скин для ARX200 (Nomad и Iana) можно получить за 3 часа просмотра стримов по Siege на Twitch 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1343830)
+  - 原文: ■ КАК РАБОТАЕТ ГАДЖЕТ EP-6-COMMUNICATOR У BISHOP ■ Bishop видит все заранее расставленные дроны на карте и взломанные камеры — примерно так же, как Fenrir видит свои F-NATT. Чтобы управлять устройствами наблюдения, Bi...
+- [Post](https://vk.com/wall-111837455_1343832)
+  - 原文: ■ ОБНОВЛЕНИЕ МАГАЗИНА SIEGE ОТ 15 ДЕКАБРЯ ■ 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1343833)
+  - 原文: ■ ОБНОВЛЕНИЕ МАГАЗИНА SIEGE ОТ 15 ДЕКАБРЯ #2 ■ 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1343834)
+  - 原文: ■ ОБНОВЛЕНИЕ МАГАЗИНА SIEGE ОТ 17 ДЕКАБРЯ ■ 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1343835)
+  - 原文: ■ R6 MARKETPLACE НА КОНСОЛЯХ — ПОСЛЕДНИЙ ВЗГЛЯД ■ В сети показали сохранившуюся сборку R6 Marketplace для консолей, которая так и не выйдет, поскольку работу над R6 Marketplace прекратили 📰 #SiegeNews@r6club | 📰 #News...
+- [Post](https://vk.com/wall-111837455_1343838)
+  - 原文: Похождения Aruni часть 3 🚶 🎩 #Cosplay@r6club
+- [Post](https://vk.com/wall-111837455_1343840)
+  - 原文: Чистая мужская дружба 💪 🎨 #Arts@r6club
+- [Post](https://vk.com/wall-111837455_1343841)
+  - 原文: ■ НАБОР MEMENTO ЗА 100$ ПОЯВИЛСЯ В ЦИФРОВОМ МАГАЗИНЕ ■ Сет включает в себя 7200 кредитов R6, скин Memento (реколор) и бустер очков славы на 7 дней. Набор вернулся в честь запуска ивента Freeze for All 📰 #SiegeNews@r6c...
+- [Post](https://vk.com/wall-1171627_8403073)
+  - 原文: Всегда в моем сердце…
+- [Post](https://vk.com/wall-1171627_8403092)
+  - 原文: Мистер Бист опять сделал что-то крутое за кучу денег: известный ютубер воссоздал аутентичный Nuketown в масштабе 1:1 и провел там страйкбольный матч с живыми людьми — Хорошо, что ядерку настоящую в конце не скинул
+- [Post](https://vk.com/wall-148211806_904185)
+  - 原文: 💫 Продолжаем путешествие по прошедшему турниру PUBG Global Championship 2026 вместе с iBakhmet! 📹 Подробное знакомство с ареной PGC в Стамбуле, море интерактива и потрясные выступления перед началом битв за кубок: #PU...
+- [Post](https://vk.com/wall-15413538_2946249)
+  - 原文: 😃 Три года назад патч 7.35 принёс в Доту целую волну новинок Среди них — знаковый Баннер Рошана, который сразу стал предметом жарких споров и тактических споров в пабликах. Вместе с ним в игру добавили Тиару, Ханду и ...
+- [Post](https://vk.com/wall-15413538_2946260)
+  - 原文: 😁 РАБОТЯГИ В ДЕЙСТВИИ Несколько патчей для Dota 2, вышедшие 14 декабря, заблокировали возможности, которые ранее работали в стандартном режиме и «Балагане безумия». Кроме того, разработчики усилили сувенир Flintlocks ...
+- [Post](https://vk.com/wall-15413538_2946281)
+  - 原文: Понятно, что птс маленький, но какие безумные цифры урона, я считаю это каким то безумием и рекордом, когда 1х9 играешь. У кого какие максимальные цифры урона были, интересно __________________________ Да видали и поб...
+- [Post](https://vk.com/wall-15413538_2946301)
+  - 原文: 😂 СОСЕТ СО ЗНАКОМ ОТЛИЧИЯ Malr1ne достиг максимального 30-го уровня Dota Plus на Пугне. Это 13-й герой с максимальным уровнем Dota Plus в портфолио Малрина 😏
+- [Post](https://vk.com/wall-15413538_2946315)
+  - 原文: 🏆 Как получить все достижения Балагана безумия? Игроки уже показывают свои результаты: некоторым удалось пройти PvE-событие на 100% и получить заветный трофей перфекциониста Удалось закрыть ивент полностью?
+- [Post](https://vk.com/wall-15413538_2946350)
+  - 原文: 🎉 Steam подвёл игровые итоги 2026 года Теперь можно посмотреть свою статистику за прошедший год, вспомнить любимые игры и забрать специальный значок
+- [Post](https://vk.com/wall-15413538_2946362)
+  - 原文: 💀 Аммар не упустил возможность подколоть Malr1ne В своем канале киберспортсмен заявил, что он лучший игрок в истории Доты, и добавил, что ненавидит Стаса
+- [Comment](https://vk.com/wall-111837455_1343765?reply=1343802)
+  - 原文: Вторая причина почему игроки не любят глушитель и удлинитель
+- [Comment](https://vk.com/wall-111837455_1343784?reply=1343810)
+  - 原文: Эмм, это обновление весило 2гб?
+- [Comment](https://vk.com/wall-111837455_1343787?reply=1343803)
+  - 原文: В Стим не завезут этот бандл?
+- [Comment](https://vk.com/wall-111837455_1343798?reply=1343799)
+  - 原文: Дать какому-то плагину пароль от роутера... что же может пойти не так
+- [Comment](https://vk.com/wall-111837455_1343798?reply=1343801)
+  - 原文: Сергей, лучше так не делать да? Я уже собирался...
+- [Comment](https://vk.com/wall-111837455_1343798?reply=1343806)
+  - 原文: Сергей, какому-то плагину пароль давать не нужно, но с GearUP проблем он будет, так что можно не переживать
+- [Comment](https://vk.com/wall-111837455_1343798?reply=1343808)
+  - 原文: Rainbow Six Club, мамой клянёшься?
+- [Comment](https://vk.com/wall-111837455_1343798?reply=1343809)
+  - 原文: Сергей, это GearUP, а не какая-то левая прога
+- [Comment](https://vk.com/wall-111837455_1343798?reply=1343811)
+  - 原文: Rainbow Six Club, а ХерАП правая?)
+- [Comment](https://vk.com/wall-111837455_1343798?reply=1343813)
+  - 原文: Сергей, )
+- [Comment](https://vk.com/wall-111837455_1343812?reply=1343816)
+  - 原文: Сигнал Витали
+- [Comment](https://vk.com/wall-111837455_1343818?reply=1343819)
+  - 原文: норм байт 😆
+- [Comment](https://vk.com/wall-111837455_1343818?reply=1343820)
+  - 原文: Хах
+- [Comment](https://vk.com/wall-111837455_1343818?reply=1343822)
+  - 原文: Думал уж на совсем закроют, даж обрадовался
+- [Comment](https://vk.com/wall-111837455_1343818?reply=1343824)
+  - 原文: Андрей, чему?)
+- [Comment](https://vk.com/wall-111837455_1343818?reply=1343827)
+  - 原文: Олег, чел спать спокойно не может из-за того что есть на свете игра какая-то, бедняжка
+- [Comment](https://vk.com/wall-111837455_1343823?reply=1343825)
+  - 原文: Очередной мусор
+- [Comment](https://vk.com/wall-111837455_1343823?reply=1343829)
+  - 原文: Очередной топ
+- [Comment](https://vk.com/wall-111837455_1343823?reply=1343831)
+  - 原文: Есть только два гендера 👆🏼
+- [Comment](https://vk.com/wall-1171627_8403033?reply=8403072)
+  - 原文: Максим, что нет ?людям нужен праздник 🍾
+- [Comment](https://vk.com/wall-1171627_8403035?reply=8403079)
+  - 原文: Вчера так же было
+- [Comment](https://vk.com/wall-1171627_8403059?reply=8403083)
+  - 原文: Там реддит так развонялся что у них выбора не было😁 нищая инди студия
+- [Comment](https://vk.com/wall-1171627_8403059?reply=8403086)
+  - 原文: Разрабы раздули скандал на пустом месте, на 1000 лишних ничего особо и не купишь
+- [Comment](https://vk.com/wall-1171627_8403065?reply=8403078)
+  - 原文: Да да типы потратили свои деньги чтоб весь год играть на одной ьлять нах#уй карте
+- [Comment](https://vk.com/wall-1171627_8403065?reply=8403081)
+  - 原文: Лучше бы добавили stash house
+- [Comment](https://vk.com/wall-1171627_8403068?reply=8403076)
+  - 原文: Отличная новость.
+- [Comment](https://vk.com/wall-1171627_8403073?reply=8403074)
+  - 原文: В 1 части Black ops карты лучше были (имхо)
+- [Comment](https://vk.com/wall-1171627_8403073?reply=8403075)
+  - 原文: Не , мое сердце память детство , осталось в линейке MW
+- [Comment](https://vk.com/wall-1171627_8403073?reply=8403087)
+  - 原文: Ну да, хороший скин)
+- [Comment](https://vk.com/wall-1171627_8403080?reply=8403084)
+  - 原文: а потом еще снова вечная загрузка обновление и ты ищешь в группе выход из этой ситуаций</pre>
+    </div>
+  </div>
+</body>
+</html>
