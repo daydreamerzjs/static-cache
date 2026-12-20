@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VK 游戏网络故障监控汇报</title>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --line: #e5e7eb;
+      --accent: #0f766e;
+    }
+    body { margin: 0; font-family: "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { max-width: 1200px; margin: 24px auto; padding: 0 16px; }
+    .hero { background: linear-gradient(135deg, #0f766e, #0ea5a4); color: #fff; border-radius: 14px; padding: 20px; }
+    .meta { margin-top: 8px; color: #d1fae5; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin: 16px 0; }
+    .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+    .kpi .v { font-size: 24px; font-weight: 700; }
+    .kpi .k { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px; vertical-align: top; text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
+    h2 { margin: 4px 0 10px; font-size: 18px; }
+    h3 { margin: 16px 0 10px; font-size: 16px; }
+    pre { white-space: pre-wrap; font-size: 12px; color: #334155; }
+    .alert { background: #fef2f2; border: 1px solid #fecaca; border-left: 4px solid #dc2626; border-radius: 10px; padding: 14px 16px; margin: 12px 0; color: #7f1d1d; }
+    .alert-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+    .alert-desc { font-size: 13px; color: #991b1b; margin-bottom: 6px; }
+    .alert ul { margin: 6px 0 0 18px; padding: 0; font-size: 13px; }
+    .alert a { color: #b91c1c; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>VK 游戏网络故障监控汇报</h1>
+      <div class="meta">生成时间：2026-12-20 02:38:25 GMT</div>
+      <div class="meta">报告输出时间：2026-12-20 02:51:12 GMT</div>
+    </div>
+    
+
+    <div class="grid">
+      <div class="kpi"><div class="v">14</div><div class="k">总命中数</div></div>
+      <div class="kpi"><div class="v">7</div><div class="k">命中游戏数</div></div>
+      <div class="kpi"><div class="v">14</div><div class="k">服务器连接失败</div></div>
+      <div class="kpi"><div class="v">0</div><div class="k">匹配失败</div></div>
+    </div>
+
+    <div class="panel">
+      <h2>游戏维度汇总</h2>
+      <table>
+        <thead><tr><th>游戏</th><th>总命中</th><th>登录失败</th><th>匹配失败</th><th>服务器连接失败</th></tr></thead>
+        <tbody><tr><td>Escape from Tarkov</td><td>5</td><td>0</td><td>0</td><td>5</td></tr><tr><td>FARTNITE | Сливы Fortnite | Новости Фортнайт</td><td>3</td><td>0</td><td>0</td><td>3</td></tr><tr><td>Escape from Tarkov: Arena</td><td>2</td><td>0</td><td>0</td><td>2</td></tr><tr><td>Call of Duty: Warzone</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Dead by Daylight</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Dota 2</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>STALZONE</td><td>1</td><td>0</td><td>0</td><td>1</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>按游戏的故障明细（原文+中文）</h2>
+      <h3>Escape from Tarkov（5）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-89771130_1730671?reply=1730754' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.82</td><td>Денис, да. А что ты хотел? Чтобы игра не вылетала? Или чтобы твой персонаж становился неуязвимым для урона если произошёл разрыв соединения с сервером?</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1730519?reply=1730685' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Maxim, драйвера проверь на видеокарте, у меня при загрузках такие же траблы были, как оказалось драйвера на видюхе криво установлены были. Можешь еще файл подкачки поставить если на пк меньше 32гб ОЗУ, помогает при за...</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1730415?reply=1730706' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>новая система подбора игроков не работает, как и старая, как кидало к котлетам, которые вашу тиму инвалидов на куски рвут, так и осталось</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1729313?reply=1730650' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Ошибки с вылетом как были, так и остались, с первого же рейда и каждый рейд. Раньше же работало, как сезон внедрили, так начались проблемы.</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1730671?reply=1730780' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Александр, послушай звук! Не кого рядом не было! Загрузился за секунду обратно. Как бот так быстро прибежал? А так да. Хотелось бы чтоб игра на ровном месте не вылетела. Потому что это уже не плохо так подзадолбало )))</td><td></td></tr></tbody></table><h3>Escape from Tarkov: Arena（4）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-218983927_56325?reply=56427' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>новая система подбора игроков не работает, как и старая, как кидало к котлетам, которые вашу тиму инвалидов на куски рвут, так и осталось</td><td></td></tr><tr><td><a href='https://vk.com/wall-218983927_56325?reply=56428' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>Escape from Tarkov: Arena, новая система подбора игроков не работает, как и старая, как кидало к котлетам, которые вашу тиму инвалидов на куски рвут, так и осталось</td><td></td></tr><tr><td><a href='https://vk.com/wall-218983927_56385?reply=56426' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>новая система подбора игроков не работает, как и старая, как кидало к котлетам, которые вашу тиму инвалидов на куски рвут, так и осталось</td><td></td></tr><tr><td><a href='https://vk.com/wall-218983927_56325?reply=56423' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.36</td><td>Сергей, просто выбор серверов слетел)</td><td></td></tr></tbody></table><h3>FARTNITE | Сливы Fortnite | Новости Фортнайт（3）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-169653940_649782?reply=650071' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.66</td><td>Народ, у кого ещё после обновы выдаёт ошибку #5?не возможно загрузить игру, смена региона не помогает, скорость норм..</td><td></td></tr><tr><td><a href='https://vk.com/wall-169653940_649782?reply=650053' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.46</td><td>Меняем регион и без впн с нормальным пингом все работает 💨</td><td></td></tr><tr><td><a href='https://vk.com/wall-169653940_649515?reply=650060' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>Не работает фортнайт</td><td></td></tr></tbody></table><h3>Call of Duty: Warzone（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-194535641_200403' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>В сообществе активно обсуждают текущее состояние DMZ и необходимость доработки как PvP-, так и PvE-режимов. Проблемы PvP на текущем этапе по мнению игроков: Слишком низкий TTK. Завышенную стоимость оперативников и ору...</td><td></td></tr></tbody></table><h3>Dead by Daylight（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-122458500_1408795?reply=1408813' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Valeria, РКН</td><td></td></tr></tbody></table><h3>Dota 2（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-15413538_2946671?reply=2946697' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Нет</td><td></td></tr></tbody></table><h3>STALZONE（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-2677092_1163312?reply=1163451' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>Александр, твой тейк вообще не работает против любого Б тир игрока, он тебе скажет &quot;дядя иди слюни пускай&quot; и всё... много времени на нытье только уходит</td><td></td></tr></tbody></table>
+    </div>
+
+    <div class="panel">
+      <h2>运行日志摘要</h2>
+      <pre># VK 全局游戏网络故障监控日报
+
+- 执行时间: 2026-12-20 02:38:25 GMT
+- 报告输出时间: 2026-12-20 02:51:12 GMT
+- 查询词数量: 185
+- 必查社群数量(配置): 21
+- 必查社群抓取帖子: 39
+- 必查社群抓取评论: 446
+- 全局查询词数量: 185
+- 全局抓取帖子数: 0
+- 合并帖子数: 39
+- 故障命中帖子: 1
+- 全局下钻评论数: 0
+- 合并评论数: 438
+- 故障命中评论: 15
+- 评论采集告警数(显示&gt;0但抓取=0): 0
+
+## 故障命中帖子
+- [https://vk.com/wall-194535641_200403](https://vk.com/wall-194535641_200403) | type=server_connection_failure | conf=0.3
+  - 摘要: В сообществе активно обсуждают текущее состояние DMZ и необходимость доработки как PvP-, так и PvE-режимов. Проблемы PvP на текущем этапе по мнению игроков: Слишком низкий TTK. Завышенную стоимость оперативников и ору...
+
+## 故障命中评论
+- [https://vk.com/wall-89771130_1730671?reply=1730754](https://vk.com/wall-89771130_1730671?reply=1730754) | type=server_connection_failure | conf=0.82
+  - 摘要: Денис, да. А что ты хотел? Чтобы игра не вылетала? Или чтобы твой персонаж становился неуязвимым для урона если произошёл разрыв соединения с сервером?
+- [https://vk.com/wall-169653940_649782?reply=650071](https://vk.com/wall-169653940_649782?reply=650071) | type=server_connection_failure | conf=0.66
+  - 摘要: Народ, у кого ещё после обновы выдаёт ошибку #5?не возможно загрузить игру, смена региона не помогает, скорость норм..
+- [https://vk.com/wall-89771130_1730519?reply=1730685](https://vk.com/wall-89771130_1730519?reply=1730685) | type=server_connection_failure | conf=0.6
+  - 摘要: Maxim, драйвера проверь на видеокарте, у меня при загрузках такие же траблы были, как оказалось драйвера на видюхе криво установлены были. Можешь еще файл подкачки поставить если на пк меньше 32гб ОЗУ, помогает при за...
+- [https://vk.com/wall-169653940_649782?reply=650053](https://vk.com/wall-169653940_649782?reply=650053) | type=server_connection_failure | conf=0.46
+  - 摘要: Меняем регион и без впн с нормальным пингом все работает 💨
+- [https://vk.com/wall-169653940_649515?reply=650060](https://vk.com/wall-169653940_649515?reply=650060) | type=server_connection_failure | conf=0.42
+  - 摘要: Не работает фортнайт
+- [https://vk.com/wall-218983927_56325?reply=56427](https://vk.com/wall-218983927_56325?reply=56427) | type=server_connection_failure | conf=0.42
+  - 摘要: новая система подбора игроков не работает, как и старая, как кидало к котлетам, которые вашу тиму инвалидов на куски рвут, так и осталось
+- [https://vk.com/wall-218983927_56325?reply=56428](https://vk.com/wall-218983927_56325?reply=56428) | type=server_connection_failure | conf=0.42
+  - 摘要: Escape from Tarkov: Arena, новая система подбора игроков не работает, как и старая, как кидало к котлетам, которые вашу тиму инвалидов на куски рвут, так и осталось
+- [https://vk.com/wall-218983927_56385?reply=56426](https://vk.com/wall-218983927_56385?reply=56426) | type=server_connection_failure | conf=0.42
+  - 摘要: новая система подбора игроков не работает, как и старая, как кидало к котлетам, которые вашу тиму инвалидов на куски рвут, так и осталось
+- [https://vk.com/wall-2677092_1163312?reply=1163451](https://vk.com/wall-2677092_1163312?reply=1163451) | type=server_connection_failure | conf=0.42
+  - 摘要: Александр, твой тейк вообще не работает против любого Б тир игрока, он тебе скажет "дядя иди слюни пускай" и всё... много времени на нытье только уходит
+- [https://vk.com/wall-89771130_1730415?reply=1730706](https://vk.com/wall-89771130_1730415?reply=1730706) | type=server_connection_failure | conf=0.42
+  - 摘要: новая система подбора игроков не работает, как и старая, как кидало к котлетам, которые вашу тиму инвалидов на куски рвут, так и осталось
+- [https://vk.com/wall-122458500_1408795?reply=1408813](https://vk.com/wall-122458500_1408795?reply=1408813) | type=server_connection_failure | conf=0.38
+  - 摘要: Valeria, РКН
+- [https://vk.com/wall-218983927_56325?reply=56423](https://vk.com/wall-218983927_56325?reply=56423) | type=server_connection_failure | conf=0.36
+  - 摘要: Сергей, просто выбор серверов слетел)
+- [https://vk.com/wall-89771130_1729313?reply=1730650](https://vk.com/wall-89771130_1729313?reply=1730650) | type=server_connection_failure | conf=0.3
+  - 摘要: Ошибки с вылетом как были, так и остались, с первого же рейда и каждый рейд. Раньше же работало, как сезон внедрили, так начались проблемы.
+- [https://vk.com/wall-89771130_1730671?reply=1730780](https://vk.com/wall-89771130_1730671?reply=1730780) | type=server_connection_failure | conf=0.3
+  - 摘要: Александр, послушай звук! Не кого рядом не было! Загрузился за секунду обратно. Как бот так быстро прибежал? А так да. Хотелось бы чтоб игра на ровном месте не вылетела. Потому что это уже не плохо так подзадолбало )))
+- [https://vk.com/wall-15413538_2946671?reply=2946697](https://vk.com/wall-15413538_2946671?reply=2946697) | type=server_connection_failure | conf=0.26
+  - 摘要: Нет
+
+## 抓取样本（原文+中文）
+- [Post](https://vk.com/wall-111837455_1343906)
+  - 原文: А где [ 💥 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1343910)
+  - 原文: Kudos про ивент Freeze for All «Думаю, пора перестать возвращать ивент Freeze for All Событие просто неудачное. По сути, это Kill Confirmed с ограниченным выбором паршивого снаряжения и коллекцией скинов в духе Doktor...
+- [Post](https://vk.com/wall-111837455_1343918)
+  - 原文: ■ МСК ПРОЙДЁТ SIEGE CUP ■ Регистрация начинается за 30 минут до старта турнира — Мы создали чат для поиска тиммейтов: vk.cc/cINdsx 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1343921)
+  - 原文: ■ ОБНОВЛЕНИЕ МАГАЗИНА SIEGE ОТ 18 ДЕКАБРЯ ■ 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1343922)
+  - 原文: ■ ОБНОВЛЕНИЕ МАГАЗИНА SIEGE ОТ 18 ДЕКАБРЯ #2 ■ 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1343923)
+  - 原文: ■ МЕЖСЕЗОННЫЙ ПАТЧ ВЫЙДЕТ В ПЕРВОЙ ПОЛОВИНЕ ЯНВАРЯ ■ Zero — камеры Argus станут тише, а их лазер будет заряжаться быстрее. У камер также появятся тепловизор и режим скрытности, который позволит их спрятать Vigil — гад...
+- [Post](https://vk.com/wall-111837455_1343924)
+  - 原文: ■ НАГРАДА #16 ЗА ЕЖЕДНЕВНЫЙ ВХОД В SIEGE ■ С 1 декабря по 15 января можно будет получать награды за ежедневный вход в игру. Всего будет 20 наград. Отсчёт для получения наград начинается с момента первого вашего захода...
+- [Post](https://vk.com/wall-111837455_1343926)
+  - 原文: Великое противостояние 😮 🎩 #Cosplay@r6club
+- [Post](https://vk.com/wall-111837455_1343927)
+  - 原文: ■ КАК СЦЕНА ОТРЕАГИРОВАЛА НА СОКРАЩЕНИЯ В КИБЕРСПОРТЕ SIEGE ■ Недавно мы рассказывали, что Ubisoft сокращают призовые фонды и количество слотов на 2027 год. Если коротко: на мейджорах будет 16 команд вместо 20, каждый...
+- [Post](https://vk.com/wall-111837455_1343932)
+  - 原文: Портрет в багряных тонах 🌹 🎨 #Arts@r6club
+- [Post](https://vk.com/wall-1171627_8403170)
+  - 原文: ДЕЛА ПЛОХИ: MW4 получила первую большую скидку на праздничных распродажах
+- [Post](https://vk.com/wall-1171627_8403171)
+  - 原文: ПОПОЛНЕНИЕ В СПИСКЕ ПОТЕНЦИАЛЬНЫХ ХИТОВ НА 6/10: Skydance вязала в разработку сериалы по Halo и Warcraft. Итого список экранизаций IP XBOX на данный момент — Новый фильм по Halo — Новый сериал по Warcraft — Продолжени...
+- [Post](https://vk.com/wall-1171627_8403179)
+  - 原文: Начиная с второго сезона MW4, разработчики внедрят ручную проверку ТОП-250 игроков для Ранговых Игр — Ранкед возвращается и вместе с ним вводится ручная проверка каждого попавшего в топ. «Место в Топ-250 должно быть з...
+- [Post](https://vk.com/wall-122458500_1408811)
+  - 原文: 🤨 Игры дешевле 500 рублей на зимней распродаже Steam На распродаже, благодаря нашему любимому Гейбу, можно забрать целую кучу игр за очень демократичный прайс. А IGMGG все собрали в одном посте, так что забирайте и ка...
+- [Post](https://vk.com/wall-122458500_1408817)
+  - 原文: #news@deadbydaylight_ru Зима готовит сюрпризы! 🎁 Получите скидку до 60% на базовую игру и до 50% на отдельные наборы и главы в Steam, Epic Games, Xbox, Switch и PlayStation! Загляните в магазин вашей платформы, чтобы ...
+- [Post](https://vk.com/wall-148211806_904246)
+  - 原文: ⚔ Не время сбавлять темп. Играйте в режиме «Разрушение» и получайте BP. 📆 Событие «Ветеран "Разрушения"» проходит до 30 декабря. #PUBG #BATTLEGROUNDS #battleroyale
+- [Post](https://vk.com/wall-15413538_2946700)
+  - 原文: 😉 Андаингу придумали необычный сет В Steam Workshop появился новый косметический набор, где зомби стал королем крыс Хотели бы увидеть этот сет в игре?
+- [Post](https://vk.com/wall-15413538_2946713)
+  - 原文: 👀 Лизок дифает за Авичи на стримерском турнире
+- [Post](https://vk.com/wall-15413538_2946733)
+  - 原文: 😬 То, чего опасается каждый Дотер
+- [Post](https://vk.com/wall-15413538_2946738)
+  - 原文: 💀 Дотеры хотят добавить ещё 70 уровней Dota+ Игроки предложили увеличить максимальный уровень подписки до 100-го Что думаете?
+- [Post](https://vk.com/wall-15413538_2946756)
+  - 原文: 😍 НАСТОЯЩИЙ ПОКЛОННИК ДОТЫ Стример Андрей AndreyIMMERSION Панин провел более 45 тыс. матчей в Dota 2. Статистика доступна на портале Dotabuff На счету AndreyIMMERSION матчей — на 6 тыс. больше ближайшего конкурента. З...
+- [Post](https://vk.com/wall-15413538_2946775)
+  - 原文: 🔥 Энтузиасты прошли «Балаган безумия» на 50-м уровне сложности — это рекорд Дотеры поставили рекорд по сложности, завершив PvE-ивент «Балаган безумия» на 50-м уровне. Геймеры использовали персонажей Kunkka, Legion Com...
+- [Post](https://vk.com/wall-15413538_2946796)
+  - 原文: 💁‍♂ Все еще бета Был найден очередной баг, из-за которого крашатся серверы игры. Это происходит в результате некорректного взаимодействия клиента с косметическими предметами. На это обратил внимание аналитик Team Spir...
+- [Post](https://vk.com/wall-194535641_200400)
+  - 原文: Возвращение Верданска перенесли на старт второго сезона. До конца первого сезона основной картой королевской битвы останется Хаджин, а со вторым сезоном вернётся ротация карт. Точную дату Raven Software пока не назвала.
+- [Post](https://vk.com/wall-194535641_200403)
+  - 原文: В сообществе активно обсуждают текущее состояние DMZ и необходимость доработки как PvP-, так и PvE-режимов. Проблемы PvP на текущем этапе по мнению игроков: Слишком низкий TTK. Завышенную стоимость оперативников и ору...
+- [Post](https://vk.com/wall-194535641_200423)
+  - 原文: "Если миссия начинается с покупки снеков в магазине, у вас есть примерно пять минут, прежде чем всё пойдёт к чертям." Activision напоминает, что до 21 декабря игроки могут бесплатно пройти первые две миссии сюжетной к...
+- [Post](https://vk.com/wall-22744303_291721)
+  - 原文: 🤨 Игры дешевле 500 рублей на зимней распродаже Steam На распродаже, благодаря нашему любимому Гейбу, можно забрать целую кучу игр за очень демократичный прайс. А IGMGG все собрали в одном посте, так что забирайте и ка...
+- [Post](https://vk.com/wall-234512887_97267)
+  - 原文: С установкой обновления «Буря Солизиума» в игру была добавлена экипировка 3-го ранга. Поделитесь в ях: вы уже собрали новое снаряжение? Мы видим ваши вопросы о сроках выхода дополнительных комплектов 3-го ранга, шабло...
+- [Post](https://vk.com/wall-31685665_1038265)
+  - 原文: 🇧🇷 RAPHINHA | FC27
+- [Comment](https://vk.com/wall-111837455_1343592?reply=1343909)
+  - 原文: на дробовики не работает
+- [Comment](https://vk.com/wall-111837455_1343592?reply=1343931)
+  - 原文: Андрей, теперь вариант появился, но ограниченный
+- [Comment](https://vk.com/wall-111837455_1343765?reply=1343904)
+  - 原文: Дмитрий, на счет удлинителя не знаю, но болванчиков с глушаком вижу часто
+- [Comment](https://vk.com/wall-111837455_1343765?reply=1343908)
+  - 原文: Дмитрий, Когда выпадает испытание на 10 фрагов такие появляются. Да и теперь глушитель не уменьшает урон вроде как, поэтому на Нове и жакане вполне себе играбелен.
+- [Comment](https://vk.com/wall-111837455_1343830?reply=1343915)
+  - 原文: Александр, Штурмовки у атакеров это наверное один из фундаментов играбельности. Пока у дефендеров арсенал ПП состоит из "так себе урон/точность/скорострельность", у атаки благодать, хотя бы по урону, потому что меньше...
+- [Comment](https://vk.com/wall-111837455_1343895?reply=1343914)
+  - 原文: Иван, а разница? Даже если ты день пропустил, можешь забрать. За это плюс разраьам
+- [Comment](https://vk.com/wall-111837455_1343896?reply=1343905)
+  - 原文: По стопам Valve
+- [Comment](https://vk.com/wall-111837455_1343910?reply=1343911)
+  - 原文: Чет он про ренгоку, мьют протокол и доктор кюрс не трындел ничего, хотя они не лучше
+- [Comment](https://vk.com/wall-111837455_1343910?reply=1343912)
+  - 原文: Семён, Более оригинальные и не надоедающие, это скорее (1)The Grand Larceny, (2) Doktor's Curse, (3) Assault on Hereford и (4) Snow Brawl. Снежки даже какой-то более фановый режим, чем данная ачивка на 40 убийств в Fr...
+- [Comment](https://vk.com/wall-111837455_1343910?reply=1343913)
+  - 原文: Владислав, со всем соглашусь, кроме 2 ивента. Каждый год в него играть уже надоело. Да, добавляют новых оперов. Да, поменяли карту с парка на клуб обрезанный. Но все равно надоело. Особенно, когда пул ограничен из за ...
+- [Comment](https://vk.com/wall-111837455_1343910?reply=1343916)
+  - 原文: Че ноет про этот ивент, в него только киборги играют чтобы оказаться в топ 3
+- [Comment](https://vk.com/wall-111837455_1343910?reply=1343917)
+  - 原文: Ну этот ивент хотя бы играется легко в отличии от Doktor's Curse вот тот уже порядком надоел и душный слишком, а скины что в этом, что в том - говно.
+- [Comment](https://vk.com/wall-111837455_1343923?reply=1343925)
+  - 原文: Nomad, Sens и Valkyrie получат TACIT 45. Зачем?! И тема с P10 RONI тоже смешная, как они его хвалили и всем советовали, но видимо, недостаточно хороший был, увеличили боезапас. Дерьмом был и дерьмом останется. Единств...
+- [Comment](https://vk.com/wall-111837455_1343923?reply=1343929)
+  - 原文: Ярик, на самом деле рони не плох (как оказалось), но 15 патронов это ужас особенно для основного ствола.
+- [Comment](https://vk.com/wall-111837455_1343923?reply=1343930)
+  - 原文: Дать пистолет созданный для стелса и тихой работы максимально подхлдящему оперативнику Нокк, да неее бред какой то. Сенсу лучше бы шорти дали или Baliff 410.
+- [Comment](https://vk.com/wall-111837455_1343923?reply=1343933)
+  - 原文: Забавный патч
+- [Comment](https://vk.com/wall-111837455_1343927?reply=1343928)
+  - 原文: Юбисофт отнеслись к про-игрокам как к королям.
+- [Comment](https://vk.com/wall-1171627_8403065?reply=8403167)
+  - 原文: 24/7 Шипмент и транзит И то зимняя локализация шипмента мне не особо заходит
+- [Comment](https://vk.com/wall-1171627_8403157?reply=8403169)
+  - 原文: ... в очереди к кассе ... на остановке ... и ждёшь когда пол подсохнет
+- [Comment](https://vk.com/wall-1171627_8403166?reply=8403168)
+  - 原文: Без Прайса , игры не будет 😉
+- [Comment](https://vk.com/wall-1171627_8403170?reply=8403178)
+  - 原文: даже с 90% скидкой в этом году мимо
+- [Comment](https://vk.com/wall-1171627_8403170?reply=8403182)
+  - 原文: Виталий, так ищи деньги тогда
+- [Comment](https://vk.com/wall-1171627_8403179?reply=8403180)
+  - 原文: Да ладно, спустя столько лет и игр серии додумались, пока онлайн чуть не в ноль не упал.
+- [Comment](https://vk.com/wall-122458500_1408748?reply=1408812)
+  - 原文: Sol, неважно просто улыбаемся и машем
+- [Comment](https://vk.com/wall-122458500_1408763?reply=1408821)
+  - 原文: Найс, Реа заберу
+- [Comment](https://vk.com/wall-122458500_1408795?reply=1408813)
+  - 原文: Valeria, РКН
+- [Comment](https://vk.com/wall-122458500_1408795?reply=1408814)
+  - 原文: Святослав, оказалось все проще)) помогла перезагрузка.
+- [Comment](https://vk.com/wall-122458500_1408795?reply=1408818)
+  - 原文: Руслан, На очень сильно, они буквально сделали мана около не играбельным от его абилки, тебе не было смысла изгонять сурвов ради 2-3 более сильных прокидок лучей, там аж билды от повесов появились на мане который их и...
+- [Comment](https://vk.com/wall-122458500_1408795?reply=1408819)
+  - 原文: Кирилл, да судья хотя бы не так сильно зависит от положения генов ,на ведьме если на карте не будет треугольника можно будет надеется лишь на Кемп.
+- [Comment](https://vk.com/wall-122458500_1408808?reply=1408810)
+  - 原文: нет соединения с сетью, запрет не помогаеь. У всех так?</pre>
+    </div>
+  </div>
+</body>
+</html>
