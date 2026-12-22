@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VK 游戏网络故障监控汇报</title>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --line: #e5e7eb;
+      --accent: #0f766e;
+    }
+    body { margin: 0; font-family: "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { max-width: 1200px; margin: 24px auto; padding: 0 16px; }
+    .hero { background: linear-gradient(135deg, #0f766e, #0ea5a4); color: #fff; border-radius: 14px; padding: 20px; }
+    .meta { margin-top: 8px; color: #d1fae5; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin: 16px 0; }
+    .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+    .kpi .v { font-size: 24px; font-weight: 700; }
+    .kpi .k { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px; vertical-align: top; text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
+    h2 { margin: 4px 0 10px; font-size: 18px; }
+    h3 { margin: 16px 0 10px; font-size: 16px; }
+    pre { white-space: pre-wrap; font-size: 12px; color: #334155; }
+    .alert { background: #fef2f2; border: 1px solid #fecaca; border-left: 4px solid #dc2626; border-radius: 10px; padding: 14px 16px; margin: 12px 0; color: #7f1d1d; }
+    .alert-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+    .alert-desc { font-size: 13px; color: #991b1b; margin-bottom: 6px; }
+    .alert ul { margin: 6px 0 0 18px; padding: 0; font-size: 13px; }
+    .alert a { color: #b91c1c; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>VK 游戏网络故障监控汇报</h1>
+      <div class="meta">生成时间：2026-12-22 02:38:47 GMT</div>
+      <div class="meta">报告输出时间：2026-12-22 02:52:31 GMT</div>
+    </div>
+    
+
+    <div class="grid">
+      <div class="kpi"><div class="v">8</div><div class="k">总命中数</div></div>
+      <div class="kpi"><div class="v">7</div><div class="k">命中游戏数</div></div>
+      <div class="kpi"><div class="v">8</div><div class="k">服务器连接失败</div></div>
+      <div class="kpi"><div class="v">0</div><div class="k">匹配失败</div></div>
+    </div>
+
+    <div class="panel">
+      <h2>游戏维度汇总</h2>
+      <table>
+        <thead><tr><th>游戏</th><th>总命中</th><th>登录失败</th><th>匹配失败</th><th>服务器连接失败</th></tr></thead>
+        <tbody><tr><td>Dota 2</td><td>2</td><td>0</td><td>0</td><td>2</td></tr><tr><td>Dead by Daylight</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Escape from Tarkov</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>FARTNITE | Сливы Fortnite | Новости Фортнайт</td><td>1</td><td>1</td><td>0</td><td>1</td></tr><tr><td>PUBG: BATTLEGROUNDS</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>STALZONE</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Throne and Liberty</td><td>1</td><td>0</td><td>0</td><td>1</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>按游戏的故障明细（原文+中文）</h2>
+      <h3>Dota 2（2）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-15413538_2946917?reply=2947051' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Сергей,да вылетый гирокоптер с скином осы.</td><td></td></tr><tr><td><a href='https://vk.com/wall-15413538_2946738?reply=2947013' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Да только пора бы уже вводить условие получение очивки ( к примеру для получения 40 тира героя вам необходимо иметь процент побед не ниже 55%) вот это будет круто А так просто спам героя и он сам по себе тир качает тупо</td><td></td></tr></tbody></table><h3>Dead by Daylight（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-122458500_1408817?reply=1408830' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>я игра под впном впн платный хороший. В других играх проблем нет. И я уже не знаю в последние дни стало постоянно зависать либо при входе и в игру либо после матча. И иногда вот так крашится даже. толи ромкомнацики то...</td><td></td></tr></tbody></table><h3>Escape from Tarkov（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-89771130_1730937?reply=1730962' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>ВЫ МОЖЕТЕ ПОЧИНИТЬ ДОЛГИЕ ЗАГРУЗКИ В МЕНЮ ? ВЫ МОЖЕТЕ ПОЧИНИТЬ ОШИБКИ В ПАТИ КОГДА ЛИДЕР ВЫГРУЖАЕТСЯ В КАРТУ А У ТЕБЯ 5 ОШИБОК С ВЫЛЕТОМ ИЗ ИГРЫ И 10 МИНУТ ВХОДА В РЕЙД ОБРАТНО ?</td><td></td></tr></tbody></table><h3>FARTNITE | Сливы Fortnite | Новости Фортнайт（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-169653940_649782?reply=650193' target='_blank'>link</a></td><td>login_failure, server_connection_failure</td><td>0.3</td><td>Как в пс настроить фортнайт,уже второй день Глюк ,в игру не заходит</td><td></td></tr></tbody></table><h3>PUBG: BATTLEGROUNDS（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-148211806_903718?reply=904285' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.82</td><td>Не загружается обновление. Пишет сервера недоступны. Роскомнадзор заблочил стим? всё?</td><td></td></tr></tbody></table><h3>STALZONE（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-2677092_1163607?reply=1163796' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Алексей, Мне выпадал глушак на АШ и 4 разных магазина, уже собирался кресло менять на другое с антипригарным покрытием. И тут на тебе, повылетали пушки</td><td></td></tr></tbody></table><h3>Throne and Liberty（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-234512887_97397?reply=97399' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.62</td><td>Дисконект пофиксят ?</td><td></td></tr></tbody></table>
+    </div>
+
+    <div class="panel">
+      <h2>运行日志摘要</h2>
+      <pre># VK 全局游戏网络故障监控日报
+
+- 执行时间: 2026-12-22 02:38:47 GMT
+- 报告输出时间: 2026-12-22 02:52:31 GMT
+- 查询词数量: 185
+- 必查社群数量(配置): 21
+- 必查社群抓取帖子: 44
+- 必查社群抓取评论: 435
+- 全局查询词数量: 185
+- 全局抓取帖子数: 0
+- 合并帖子数: 44
+- 故障命中帖子: 0
+- 全局下钻评论数: 0
+- 合并评论数: 433
+- 故障命中评论: 8
+- 评论采集告警数(显示&gt;0但抓取=0): 0
+
+## 故障命中帖子
+
+## 故障命中评论
+- [https://vk.com/wall-148211806_903718?reply=904285](https://vk.com/wall-148211806_903718?reply=904285) | type=server_connection_failure | conf=0.82
+  - 摘要: Не загружается обновление. Пишет сервера недоступны. Роскомнадзор заблочил стим? всё?
+- [https://vk.com/wall-234512887_97397?reply=97399](https://vk.com/wall-234512887_97397?reply=97399) | type=server_connection_failure | conf=0.62
+  - 摘要: Дисконект пофиксят ?
+- [https://vk.com/wall-15413538_2946917?reply=2947051](https://vk.com/wall-15413538_2946917?reply=2947051) | type=server_connection_failure | conf=0.6
+  - 摘要: Сергей,да вылетый гирокоптер с скином осы.
+- [https://vk.com/wall-122458500_1408817?reply=1408830](https://vk.com/wall-122458500_1408817?reply=1408830) | type=server_connection_failure | conf=0.38
+  - 摘要: я игра под впном впн платный хороший. В других играх проблем нет. И я уже не знаю в последние дни стало постоянно зависать либо при входе и в игру либо после матча. И иногда вот так крашится даже. толи ромкомнацики то...
+- [https://vk.com/wall-15413538_2946738?reply=2947013](https://vk.com/wall-15413538_2946738?reply=2947013) | type=server_connection_failure | conf=0.3
+  - 摘要: Да только пора бы уже вводить условие получение очивки ( к примеру для получения 40 тира героя вам необходимо иметь процент побед не ниже 55%) вот это будет круто А так просто спам героя и он сам по себе тир качает тупо
+- [https://vk.com/wall-169653940_649782?reply=650193](https://vk.com/wall-169653940_649782?reply=650193) | type=login_failure,server_connection_failure | conf=0.3
+  - 摘要: Как в пс настроить фортнайт,уже второй день Глюк ,в игру не заходит
+- [https://vk.com/wall-2677092_1163607?reply=1163796](https://vk.com/wall-2677092_1163607?reply=1163796) | type=server_connection_failure | conf=0.3
+  - 摘要: Алексей, Мне выпадал глушак на АШ и 4 разных магазина, уже собирался кресло менять на другое с антипригарным покрытием. И тут на тебе, повылетали пушки
+- [https://vk.com/wall-89771130_1730937?reply=1730962](https://vk.com/wall-89771130_1730937?reply=1730962) | type=server_connection_failure | conf=0.3
+  - 摘要: ВЫ МОЖЕТЕ ПОЧИНИТЬ ДОЛГИЕ ЗАГРУЗКИ В МЕНЮ ? ВЫ МОЖЕТЕ ПОЧИНИТЬ ОШИБКИ В ПАТИ КОГДА ЛИДЕР ВЫГРУЖАЕТСЯ В КАРТУ А У ТЕБЯ 5 ОШИБОК С ВЫЛЕТОМ ИЗ ИГРЫ И 10 МИНУТ ВХОДА В РЕЙД ОБРАТНО ?
+
+## 抓取样本（原文+中文）
+- [Post](https://vk.com/wall-111837455_1343966)
+  - 原文: Наше любимое комьюнити 💥 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1343967)
+  - 原文: Зато мы самые самостоятельные... 💥 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1343968)
+  - 原文: Вторая номинация R6CLUB Awards 2026 — лучший оперативник или ремастер года Весь декабрь вспоминаем, чем нас радовал и бесил Siege в Year 11. Каждый день — новая номинация, а в начале января подведём итоги 🚂 #BlitzTrai...
+- [Post](https://vk.com/wall-111837455_1343972)
+  - 原文: Он сертифицированный врач 🌞 🎩 #Cosplay@r6club
+- [Post](https://vk.com/wall-111837455_1343973)
+  - 原文: Теперь после баффа дрон Флореса уничтожает даже те объекты, которые должны оставаться целыми 👾 #Other@r6club
+- [Post](https://vk.com/wall-111837455_1343974)
+  - 原文: ■ ПОЛНОЦЕННЫЙ ТРЕЙЛЕР КОЛЛАБОРАЦИИ SIEGE И DOOM ■ Сет появится в игре вечером 22 декабря 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1343977)
+  - 原文: Отличное лого 💙 🎨 #Arts@r6club
+- [Post](https://vk.com/wall-1171627_8403231)
+  - 原文: Легкого понедельника, друзья
+- [Post](https://vk.com/wall-1171627_8403237)
+  - 原文: 😭❤️
+- [Post](https://vk.com/wall-1171627_8403247)
+  - 原文: На 86 году из жизни ушел актер Лэнс Хенриксен Он исполнил роли Карла Манфреда в Detroit: Become Human, адмирала Стивена Хакетта в серии Mass Effect и многих других, но для фанатов Call of Duty он известен по роли гене...
+- [Post](https://vk.com/wall-1171627_8403252)
+  - 原文: Потенциальный список карт в WZ в втором сезоне MW4 Возрождение 💥 Vondel (Возвращение) 💥 Rebirth Island 💥 Zodiac Королевска Битва 💥 Verdansk (Возвращение) 💥 Hajin
+- [Post](https://vk.com/wall-1171627_8403254)
+  - 原文: Игроки обнаружили в DMZ крутую пасхалку В лагере можно найти секретное радио в стиле Call of Duty, которое транслирует саундтреки из ВСЕХ старых игр Modern Warfare: от оригинальной MW до самых новых с музыкой Сары Шах...
+- [Post](https://vk.com/wall-1171627_8403257)
+  - 原文: Когда сынишка вырос нехорошим человеком
+- [Post](https://vk.com/wall-148211806_904276)
+  - 原文: 🤟 Заключительный эпизод влога PUBG Global Championship 2026 от iBakhmet! 📹 Тернистый путь к чемпионству и заслуженный куриный обед: #PUBG #BATTLEGROUNDS #PGC2026 #iBakhmet #КиберспортPUBG
+- [Post](https://vk.com/wall-148211806_904286)
+  - 原文: Посмотрите полное выступление группы IVE на церемонии открытия гранд-финала PUBG UNITED 2026 в Стамбуле! В программу вошли эксклюзивные мэшапы песен «BANG BANG» и «LOVE DIVE» в стиле PUBG, а также трек «Looks Can Kill...
+- [Post](https://vk.com/wall-15413538_2946966)
+  - 原文: 😝 D2PT обновили тир-листы героев ​ Популярный статистический сервис составил рейтинги героев для каждой позиции ​ Берите на замет
+- [Post](https://vk.com/wall-15413538_2946976)
+  - 原文: 😈 Void Spirit стал одной из главных имб на керри Игроки всё чаще берут героя на первую позицию, и эксперимент явно себя оправдывает, его винрейт достиг 53% по данным Dotabuff Будете пробовать?
+- [Post](https://vk.com/wall-15413538_2946989)
+  - 原文: 🤣 Бэтрайдеру нашли необычную замену летучей мыши В Steam Workshop появился новый сет, в котором вместо привычного летающего зверька герой использует осу Добавили бы такое в игру?
+- [Post](https://vk.com/wall-15413538_2946995)
+  - 原文: 😍 Каким должен быть новый образ Bex &amp; Bogg? Игрокам предлагают выбрать самый интересный вариант скина для ведьмочки и её напарника За какой сет отдали бы голос?
+- [Post](https://vk.com/wall-15413538_2947009)
+  - 原文: не сложно, скорее душно) Когда у тебя нет друзей, ачивка на Аганим выглядит сложнее, чем это) __________________________ Теперь будешь гнаться за новой ачивкой? 😏 Ваша любимая рубрика: пост от подписчиков
+- [Post](https://vk.com/wall-15413538_2947025)
+  - 原文: 😂 ТЕПЕРЬ ДБ МОЖЕТ ОГРЕТЬ ТЕБЯ ФОНАРЕМ Свежий сет на Даунбрейкерн из мастерской стим, прибыл для вашей оценки. Автор явно решил сделать акцент на ее фо...ой оружии. Админу , а вам? Хотели бы увидеть в игре — ❤
+- [Post](https://vk.com/wall-15413538_2947040)
+  - 原文: 🤣 Кто тиммейта потерял?
+- [Post](https://vk.com/wall-169653940_650175)
+  - 原文: Магазин предметов и алерты в PVE от 21.12.2026 (ВБ НЕТ) Берите с тегом: FARTN1TE 🫶
+- [Post](https://vk.com/wall-169653940_650176)
+  - 原文: ГРИФФИНЫ x FORTNITE - ТРЕЙЛЕР
+- [Post](https://vk.com/wall-169653940_650180)
+  - 原文: FORTNITE X SMILING FRIENDS - ТРЕЙЛЕР - Скины Аллана и Чарли - У обоих только по 1 стилю - Скин «Пим» (Pim) с 2 стилями - Украшение на спину «Глеп» (Glep): иногда плюется, а при устранении противников проигрывает анима...
+- [Post](https://vk.com/wall-169653940_650181)
+  - 原文: 🔥🔥🔥 ОФ. АНОНС ЗИМНИХ СКИНОВ TEEN TITANS x FORTNITE ‼ "Даже героям нужен отпуск. ❄ Заглянем к вам позже на этой неделе."
+- [Post](https://vk.com/wall-169653940_650198)
+  - 原文: Во-время я решил чекнуть Твиттер, минута в минуту (буквально встал с кровати перед сном вспомнил про ежедневку в PVE)
+- [Post](https://vk.com/wall-169653940_650199)
+  - 原文: 🔞 Трейлер 2 скина Ким Кардашьян x Fortnite Праздничный спецвыпуск. В главной роли Ким Кардашьян. Сегодня вечером в Fortnite.🌲
+- [Post](https://vk.com/wall-169653940_650200)
+  - 原文: 🔞 Ким Кардашьян получила свой 2-ой скин в честь Fortnite Winterfest Выйдет уже утром
+- [Post](https://vk.com/wall-218983927_56437)
+  - 原文: SniperPoint закончится 26 декабря В связи с выходом обновления 0.7.0 мы завершаем событие SniperPoint 26 декабря, на два дня раньше запланированного. Успейте выполнить цепочку заданий и получить достижение, пока режим...
+- [Comment](https://vk.com/wall-1171627_8403065?reply=8403233)
+  - 原文: лучше бы античит улучшили
+- [Comment](https://vk.com/wall-1171627_8403156?reply=8403258)
+  - 原文: Алексей, да
+- [Comment](https://vk.com/wall-1171627_8403170?reply=8403232)
+  - 原文: Богдан, она продалась хуже чем бо6 при том что бо6 была в геймпассе
+- [Comment](https://vk.com/wall-1171627_8403170?reply=8403241)
+  - 原文: Александр, смотря кто это если это кодер то да,вот белкопсеры мвэшников например не любят.Другое дело если это залетный батлфилдпитух
+- [Comment](https://vk.com/wall-1171627_8403170?reply=8403246)
+  - 原文: Виталий, типо угарнул что ли? Давно ли основная масса аудитории CoD на боксе😳Не упоминай вообще этот гейпас. (Не в обиду боксерам, просто история есть история. Геймпас был ошибкой как и майкрософт в свое время) 400к т...
+- [Comment](https://vk.com/wall-1171627_8403170?reply=8403248)
+  - 原文: ничо что у них каждый год перед праздником первая скидка на новую часть? Также как и у баттлы
+- [Comment](https://vk.com/wall-1171627_8403179?reply=8403236)
+  - 原文: Кого проверять то будут гейпадеров безруких😂
+- [Comment](https://vk.com/wall-1171627_8403179?reply=8403240)
+  - 原文: Константин, лобби сохраняется между матчами как в старые времена
+- [Comment](https://vk.com/wall-1171627_8403179?reply=8403242)
+  - 原文: Денис, тоже об этом подумал, тем более у меня только 2 режима стоят.
+- [Comment](https://vk.com/wall-1171627_8403200?reply=8403235)
+  - 原文: Шикарно.
+- [Comment](https://vk.com/wall-1171627_8403200?reply=8403239)
+  - 原文: Жаль я пропустил даже не знаю че это такое , у меня как раз перерыв был 8 лет между бо2 и мв19
+- [Comment](https://vk.com/wall-1171627_8403200?reply=8403244)
+  - 原文: Моя, оч чиловая колда и эвенты класнные были каждый менял штаб
+- [Comment](https://vk.com/wall-1171627_8403237?reply=8403245)
+  - 原文: Лерка🤗❤️
+- [Comment](https://vk.com/wall-1171627_8403254?reply=8403255)
+  - 原文: Ооооо да
+- [Comment](https://vk.com/wall-1171627_8403254?reply=8403260)
+  - 原文: Включал, включал его - одна тишина или шипение.
+- [Comment](https://vk.com/wall-1171627_8403254?reply=8403261)
+  - 原文: Там еще и голос женский на русском языке вещает
+- [Comment](https://vk.com/wall-122458500_1408575?reply=1408826)
+  - 原文: Nazar, нашли решение?
+- [Comment](https://vk.com/wall-122458500_1408715?reply=1408829)
+  - 原文: Александр, каждый новый ивент все сильнее хочется ливнуть из игры. Все мои любимые ивенты испаганили в пользу Сурков. Один ток 2/8 остался все еще играбельным, а все остальное просто убили
+- [Comment](https://vk.com/wall-122458500_1408795?reply=1408827)
+  - 原文: Кирилл, там у судьи вроде аддон, в котором луч отскакивает пару раз от стен более такой интересный, но две проблемы. Если будет очень много мусора, как в школе, то всё. rip тебе. А другая, а мне лень играть с таким ад...
+- [Comment](https://vk.com/wall-122458500_1408795?reply=1408828)
+  - 原文: Сергей, да, только ты тогда свои не очень стабильные хиты абилкой делаешь ещё более рандомные и не зависящими от тебя, перо которое тебя ведет вместе с лучем тоже прикольное но на практике как и зеркало около бесполез...
+- [Comment](https://vk.com/wall-122458500_1408795?reply=1408831)
+  - 原文: Александр, "ставь" как будто бы есть возможность выбирать на каких картах играть хаха хД
+- [Comment](https://vk.com/wall-122458500_1408795?reply=1408832)
+  - 原文: Simbi, да прикинь есть подношения на карты если акью больше хлебушка
+- [Comment](https://vk.com/wall-122458500_1408817?reply=1408830)
+  - 原文: я игра под впном впн платный хороший. В других играх проблем нет. И я уже не знаю в последние дни стало постоянно зависать либо при входе и в игру либо после матча. И иногда вот так крашится даже. толи ромкомнацики то...
+- [Comment](https://vk.com/wall-13666684_3980329?reply=3980352)
+  - 原文: Лучшая часть…
+- [Comment](https://vk.com/wall-13666684_3980329?reply=3980353)
+  - 原文: Как хорошо там лопата работала 🪏
+- [Comment](https://vk.com/wall-13666684_3980341?reply=3980347)
+  - 原文: Да 3йка живая и так Вот только EA в последнем патче вырезали русский язык
+- [Comment](https://vk.com/wall-13666684_3980341?reply=3980348)
+  - 原文: Дмитрий, че, серьезно? Решили играть в политику до последнего?
+- [Comment](https://vk.com/wall-13666684_3980341?reply=3980350)
+  - 原文: Михаил, Твари
+- [Comment](https://vk.com/wall-13666684_3980341?reply=3980351)
+  - 原文: Не русский язык вырезали, а не обновили региональную версия с русским языком. Коммьюнити уже решило эту проблему костылями, вот только не все будут с ними заморачиваться и просто перестанут играть.
+- [Comment](https://vk.com/wall-13666684_3980341?reply=3980354)
+  - 原文: Игорь, это просто игра слов По факту разработчики специально так сделали Я специально проверял на других языках (польский,французский, немецкий) и там все работает А русский язык забыли ,наверно просто совпадение )</pre>
+    </div>
+  </div>
+</body>
+</html>
