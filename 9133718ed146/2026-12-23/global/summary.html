@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VK 游戏网络故障监控汇报</title>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --line: #e5e7eb;
+      --accent: #0f766e;
+    }
+    body { margin: 0; font-family: "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { max-width: 1200px; margin: 24px auto; padding: 0 16px; }
+    .hero { background: linear-gradient(135deg, #0f766e, #0ea5a4); color: #fff; border-radius: 14px; padding: 20px; }
+    .meta { margin-top: 8px; color: #d1fae5; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin: 16px 0; }
+    .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+    .kpi .v { font-size: 24px; font-weight: 700; }
+    .kpi .k { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px; vertical-align: top; text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
+    h2 { margin: 4px 0 10px; font-size: 18px; }
+    h3 { margin: 16px 0 10px; font-size: 16px; }
+    pre { white-space: pre-wrap; font-size: 12px; color: #334155; }
+    .alert { background: #fef2f2; border: 1px solid #fecaca; border-left: 4px solid #dc2626; border-radius: 10px; padding: 14px 16px; margin: 12px 0; color: #7f1d1d; }
+    .alert-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+    .alert-desc { font-size: 13px; color: #991b1b; margin-bottom: 6px; }
+    .alert ul { margin: 6px 0 0 18px; padding: 0; font-size: 13px; }
+    .alert a { color: #b91c1c; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>VK 游戏网络故障监控汇报</h1>
+      <div class="meta">生成时间：2026-12-23 02:37:44 GMT</div>
+      <div class="meta">报告输出时间：2026-12-23 02:50:36 GMT</div>
+    </div>
+    
+
+    <div class="grid">
+      <div class="kpi"><div class="v">14</div><div class="k">总命中数</div></div>
+      <div class="kpi"><div class="v">7</div><div class="k">命中游戏数</div></div>
+      <div class="kpi"><div class="v">14</div><div class="k">服务器连接失败</div></div>
+      <div class="kpi"><div class="v">1</div><div class="k">匹配失败</div></div>
+    </div>
+
+    <div class="panel">
+      <h2>游戏维度汇总</h2>
+      <table>
+        <thead><tr><th>游戏</th><th>总命中</th><th>登录失败</th><th>匹配失败</th><th>服务器连接失败</th></tr></thead>
+        <tbody><tr><td>STALZONE</td><td>5</td><td>0</td><td>0</td><td>5</td></tr><tr><td>Throne and Liberty</td><td>4</td><td>1</td><td>1</td><td>4</td></tr><tr><td>Escape from Tarkov</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Escape from Tarkov: Arena</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>FACEIT</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>FARTNITE | Сливы Fortnite | Новости Фортнайт</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>PUBG: BATTLEGROUNDS</td><td>1</td><td>0</td><td>0</td><td>1</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>按游戏的故障明细（原文+中文）</h2>
+      <h3>STALZONE（5）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-2677092_1163764?reply=1163827' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.68</td><td>Парни,в чем может быть дело? Впн и обходы не включал</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1163764?reply=1163830' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Владимир, тоже самое с утра, хотя без впн сижу и т.п.</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1163840?reply=1163873' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.36</td><td>Владимир, настолько провальный, что: 1. Сервера упали от наплыва игроков 2. Многопоток реализован 3. Награды за лиги стали гарантом для всех желающих. 4. Внедрены и соблюдаются сроки по дорожным картам, ивенты по расп...</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1163840?reply=1163874' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Михаил, вот, все верно. Пока лично Я играю все работает. Я тот самый кокос из тим фортрес. Рад что нашлись люди которые это поняли. А игра плохая потому что моя любимая пушка не убивает всех. Конечно она убивает, но н...</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1163934?reply=1163967' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Егор, пиво разлили, с лаунчера тоже не заходит</td><td></td></tr></tbody></table><h3>Throne and Liberty（4）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-234512887_97444?reply=97476' target='_blank'>link</a></td><td>server_connection_failure, login_failure, matchmaking_failure</td><td>0.99</td><td>Ааа</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97444?reply=97482' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.98</td><td>да что у вас там происходит, почему пинг подскочил аж до 300+, постоянные вылеты, лаги. Играть просто невозможно</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97444?reply=97478' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.76</td><td>Доброго всем вечера. Вот играю я себе с збт по октябрь, спокойно с пингом примерно 30-50, ничего не предвещало беды. После каких то обнов игра у меня сломалась, теперь у меня пинг на пустыре, где кроме меня только тра...</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97475' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Вопрос Админам вы там что делаете? Явно расслабились перед НГ. Вчера всё ОК работало. Сегодня О ЧУДО автовылеты 1-2 минуты и сразу понятно что это отваливается клиент. Так как не требует ожидания для повторного запуска.</td><td></td></tr></tbody></table><h3>Escape from Tarkov（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-89771130_1731015?reply=1731168' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Здравствуйте товарищи, подскажите пожалуйста у меня такая проблема, играем втроём в ПВЕ режим, при запуске игры двое обычно вылетают а хост остаётся дальше загружаться на карту, как решить проблему ?</td><td></td></tr></tbody></table><h3>Escape from Tarkov: Arena（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-218983927_56437?reply=56468' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>У меня эта карта жестко лагает и фризит, единственна в арене. Я тупо не могу этот Режим играть</td><td></td></tr></tbody></table><h3>FACEIT（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-70665401_200361?reply=200364' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Платформа г0вна, поясните, почему меня без всяких прокси и квн закидывает на европейские сервера? Вы же увеличили количество серверов в Москве, но там по прежнему полная загрузка. Или это все был звездёж и просто байт...</td><td></td></tr></tbody></table><h3>FARTNITE | Сливы Fortnite | Новости Фортнайт（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-169653940_649782?reply=650250' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Константин, ага и пинг 200 😂😂😂</td><td></td></tr></tbody></table><h3>PUBG: BATTLEGROUNDS（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-148211806_904289?reply=904297' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>кто нибудь решил проблему с вылетами? жесть как напрегает раньше было хоть через катку а теперь в каждой катке</td><td></td></tr></tbody></table>
+    </div>
+
+    <div class="panel">
+      <h2>运行日志摘要</h2>
+      <pre># VK 全局游戏网络故障监控日报
+
+- 执行时间: 2026-12-23 02:37:44 GMT
+- 报告输出时间: 2026-12-23 02:50:36 GMT
+- 查询词数量: 185
+- 必查社群数量(配置): 21
+- 必查社群抓取帖子: 46
+- 必查社群抓取评论: 578
+- 全局查询词数量: 185
+- 全局抓取帖子数: 0
+- 合并帖子数: 46
+- 故障命中帖子: 0
+- 全局下钻评论数: 0
+- 合并评论数: 574
+- 故障命中评论: 14
+- 评论采集告警数(显示&gt;0但抓取=0): 0
+
+## 故障命中帖子
+
+## 故障命中评论
+- [https://vk.com/wall-234512887_97444?reply=97476](https://vk.com/wall-234512887_97444?reply=97476) | type=server_connection_failure,login_failure,matchmaking_failure | conf=0.99
+  - 摘要: Ааа
+- [https://vk.com/wall-234512887_97444?reply=97482](https://vk.com/wall-234512887_97444?reply=97482) | type=server_connection_failure | conf=0.98
+  - 摘要: да что у вас там происходит, почему пинг подскочил аж до 300+, постоянные вылеты, лаги. Играть просто невозможно
+- [https://vk.com/wall-234512887_97444?reply=97478](https://vk.com/wall-234512887_97444?reply=97478) | type=server_connection_failure | conf=0.76
+  - 摘要: Доброго всем вечера. Вот играю я себе с збт по октябрь, спокойно с пингом примерно 30-50, ничего не предвещало беды. После каких то обнов игра у меня сломалась, теперь у меня пинг на пустыре, где кроме меня только тра...
+- [https://vk.com/wall-2677092_1163764?reply=1163827](https://vk.com/wall-2677092_1163764?reply=1163827) | type=server_connection_failure | conf=0.68
+  - 摘要: Парни,в чем может быть дело? Впн и обходы не включал
+- [https://vk.com/wall-234512887_95396?reply=97475](https://vk.com/wall-234512887_95396?reply=97475) | type=server_connection_failure | conf=0.6
+  - 摘要: Вопрос Админам вы там что делаете? Явно расслабились перед НГ. Вчера всё ОК работало. Сегодня О ЧУДО автовылеты 1-2 минуты и сразу понятно что это отваливается клиент. Так как не требует ожидания для повторного запуска.
+- [https://vk.com/wall-169653940_649782?reply=650250](https://vk.com/wall-169653940_649782?reply=650250) | type=server_connection_failure | conf=0.38
+  - 摘要: Константин, ага и пинг 200 😂😂😂
+- [https://vk.com/wall-2677092_1163764?reply=1163830](https://vk.com/wall-2677092_1163764?reply=1163830) | type=server_connection_failure | conf=0.38
+  - 摘要: Владимир, тоже самое с утра, хотя без впн сижу и т.п.
+- [https://vk.com/wall-70665401_200361?reply=200364](https://vk.com/wall-70665401_200361?reply=200364) | type=server_connection_failure | conf=0.38
+  - 摘要: Платформа г0вна, поясните, почему меня без всяких прокси и квн закидывает на европейские сервера? Вы же увеличили количество серверов в Москве, но там по прежнему полная загрузка. Или это все был звездёж и просто байт...
+- [https://vk.com/wall-2677092_1163840?reply=1163873](https://vk.com/wall-2677092_1163840?reply=1163873) | type=server_connection_failure | conf=0.36
+  - 摘要: Владимир, настолько провальный, что: 1. Сервера упали от наплыва игроков 2. Многопоток реализован 3. Награды за лиги стали гарантом для всех желающих. 4. Внедрены и соблюдаются сроки по дорожным картам, ивенты по расп...
+- [https://vk.com/wall-148211806_904289?reply=904297](https://vk.com/wall-148211806_904289?reply=904297) | type=server_connection_failure | conf=0.3
+  - 摘要: кто нибудь решил проблему с вылетами? жесть как напрегает раньше было хоть через катку а теперь в каждой катке
+- [https://vk.com/wall-89771130_1731015?reply=1731168](https://vk.com/wall-89771130_1731015?reply=1731168) | type=server_connection_failure | conf=0.3
+  - 摘要: Здравствуйте товарищи, подскажите пожалуйста у меня такая проблема, играем втроём в ПВЕ режим, при запуске игры двое обычно вылетают а хост остаётся дальше загружаться на карту, как решить проблему ?
+- [https://vk.com/wall-218983927_56437?reply=56468](https://vk.com/wall-218983927_56437?reply=56468) | type=server_connection_failure | conf=0.26
+  - 摘要: У меня эта карта жестко лагает и фризит, единственна в арене. Я тупо не могу этот Режим играть
+- [https://vk.com/wall-2677092_1163840?reply=1163874](https://vk.com/wall-2677092_1163840?reply=1163874) | type=server_connection_failure | conf=0.26
+  - 摘要: Михаил, вот, все верно. Пока лично Я играю все работает. Я тот самый кокос из тим фортрес. Рад что нашлись люди которые это поняли. А игра плохая потому что моя любимая пушка не убивает всех. Конечно она убивает, но н...
+- [https://vk.com/wall-2677092_1163934?reply=1163967](https://vk.com/wall-2677092_1163934?reply=1163967) | type=server_connection_failure | conf=0.26
+  - 摘要: Егор, пиво разлили, с лаунчера тоже не заходит
+
+## 抓取样本（原文+中文）
+- [Post](https://vk.com/wall-111837455_1343978)
+  - 原文: Доброе утро, оперативники 🖤 Мы работаем не покладая рук с начала 2016 года. Днём и ночью делаем посты для вас, создаём уникальные рубрики, проводим розыгрыши и оперативно выкладываем все новости по вселенной R6 Поэтом...
+- [Post](https://vk.com/wall-111837455_1343982)
+  - 原文: ■ У UBISOFT НАЧАЛСЯ НОВОГОДНИЙ КОРПОРАТИВ ■ Сервера Siege легли на всех платформах — Напоминаем про нашего бота, который пришлёт уведомление, как только серверы снова заработают: 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1343987)
+  - 原文: Третья номинация R6CLUB Awards 2026 — лучшая элитная или Paragon форма года Весь декабрь вспоминаем, чем нас радовал и бесил Siege в Year 11. Каждый день — новая номинация, а в начале января подведём итоги 🚂 #BlitzTra...
+- [Post](https://vk.com/wall-111837455_1343993)
+  - 原文: ■ НАГРАДА #18 ЗА ЕЖЕДНЕВНЫЙ ВХОД В SIEGE ■ С 1 декабря по 15 января можно будет получать награды за ежедневный вход в игру. Всего будет 20 наград. Отсчёт для получения наград начинается с момента первого вашего захода...
+- [Post](https://vk.com/wall-111837455_1343995)
+  - 原文: ■ КОЛЛАБОРАЦИЯ SIEGE И DOOM ПОЯВИЛАСЬ В МАГАЗИНЕ ■ Обычный набор: 2288 кредитов R6 без BP / 2060 кредитов R6 с BP Сет для 3 оружий: 2160 кредитов R6 без BP / 1944 кредита R6 с BP Полный сет со всеми скинами: 4274 кред...
+- [Post](https://vk.com/wall-111837455_1343996)
+  - 原文: ■ УНИКАЛЬНОЕ ЗАДАНИЕ BP В ЧЕСТЬ ВЫХОДА СКИНА DOOM ■ Убейте 15 врагов из ручных пулемётов — брелок Если получить брелок, то сам [ станет дешевле 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1344002)
+  - 原文: Йоу собаки ✌️ 🎩 #Cosplay@r6club
+- [Post](https://vk.com/wall-111837455_1344003)
+  - 原文: 1 января R6Club ❤️‍🩹 🎨 #Arts@r6club
+- [Post](https://vk.com/wall-1171627_8403264)
+  - 原文: Вторник…
+- [Post](https://vk.com/wall-1171627_8403276)
+  - 原文: Новогодняя атмосфера на базе в DMZ 🎄 #COD #ModernWarfare #ModernWarfare4 #MW4
+- [Post](https://vk.com/wall-1171627_8403277)
+  - 原文: ТРЕЙЛЕР СКИДОК 🏷️ Выпустили ролик к началу распродажи MW4 на всех платформах. Можно забрать за 49 баксов Если не играли: 1) Кампания отличная (не обязательно играть в прошлые игры чтобы понять) 2) Мультиплеер +- как в...
+- [Post](https://vk.com/wall-122458500_1408835)
+  - 原文: #news@deadbydaylight_ru В этом году мешок Клоуна Арта полон подарков. 🎅 Загляните в его модифицированный адвент-календарь: до 5 января вас ждут 3х Очки крови в матчах, а также по 500 Радужных осколков ежедневно (24, 2...
+- [Post](https://vk.com/wall-13666684_3980362)
+  - 原文: Стартовал новогодний ивент 🎄 — В течение 12 дней выполняйте ежедневные задания и получайте награды
+- [Post](https://vk.com/wall-148211806_904289)
+  - 原文: 🎁 Завершите год с праздничными подарками! Зайдите в игру, крутаните колесо и получите шанс выиграть до 5000 G-COIN уже с 24 декабря. На следующий день, 25 декабря, вас будет ждать шестичасовой блиц, в котором вы сможе...
+- [Post](https://vk.com/wall-15413538_2947071)
+  - 原文: 😳 Крипы теперь агрятся на героев на ХГ! Игрок sikle заметил новую механику, теперь для того, чтобы крипы побежали за вами, не нужны ни дополнительные тычки, ни вижен
+- [Post](https://vk.com/wall-15413538_2947084)
+  - 原文: 🎅 Для Oracle подготовили новогодний образ Игроки представили праздничный сет для героя Как вам такая косметика?
+- [Post](https://vk.com/wall-15413538_2947097)
+  - 原文: 😅 Могила для твоего кента
+- [Post](https://vk.com/wall-15413538_2947114)
+  - 原文: ❤ У Saksa родилась дочь Игрок поделился радостной новостью и сообщил, что пропустит январь и февраль, чтобы провести время с семьёй Кто заменит Saksa на это время — пока неизвестно
+- [Post](https://vk.com/wall-15413538_2947131)
+  - 原文: ⚡Мартин Саздов решил временно приостановить выступления на профессиональной сцене Об этом сообщил портал Metaratings со ссылкой на собственные источники. Ожидается, что инактив Saksa продлится несколько месяцев, после...
+- [Post](https://vk.com/wall-15413538_2947136)
+  - 原文: 2 аркана дропнулась за эти ивенты, еще и с кастрюли палка на варлока, остается 300+ конфет надеюсь Габен еще подкинет дроп P.S. админу годных примочек __________________________ О, спасибо. Тебе годных аркан в лавке 😏...
+- [Post](https://vk.com/wall-15413538_2947143)
+  - 原文: 🔥 «Балаган Безумия» пройден на 60‑м уровне сложности Китайская команда поставила очередной рекорд — ивент закрыт на 60‑м уровне сложности Это уже выходит за рамки «просто хорошо сыграно»: такой уровень требует не толь...
+- [Post](https://vk.com/wall-15413538_2947152)
+  - 原文: 😁 Здоровье лечится, значит все делаю правильно
+- [Post](https://vk.com/wall-169653940_650220)
+  - 原文: Магазин предметов и алерты в PVE от 22.12.2026 (ВБ НЕТ) Берите с тегом: FARTN1TE 🫶
+- [Post](https://vk.com/wall-169653940_650222)
+  - 原文: 🔥 ДЕТАЛЬНЫЙ ОБЗОР ПРАЗДНИЧНОЙ KIM K В МАГАЗИНЕ ПРЕДМЕТОВ ‼️ 💛 Если хотите поддержать мой труд, перед покупкой просто введите
+- [Post](https://vk.com/wall-169653940_650223)
+  - 原文: "Х*&amp;ТА НЕТУ ЛЕВИ" ДОБРАЛАСЬ В ОФ. СТАТУС FORTNITE 😭 (ВЫ СВОЕЙ ПИСАНИНОЙ В ГРУППЕ - ЗАДОЛБАЛИ ДАЖЕ ИХ) ✅ ЛЕВИ - БЫТЬ, СКИНЫ АТАКИ ТИТАНОВ СКОРО ВЕРНУТСЯ В МАГАЗИН ‼ Оповестите того чела, с которого начался форс, а то о...
+- [Post](https://vk.com/wall-169653940_650258)
+  - 原文: JAM ТРЕКИ ДЛЯ FORTNITE WINTERFEST - Last Christmas (Wham!) - The Four Seasons: Winter (UK Drill Remix) (John Lee) - Feliz Navidad (José Feliciano) - The Zephyr Song (Red Hot Chili Peppers) (ранее добавленный)
+- [Post](https://vk.com/wall-169653940_650259)
+  - 原文: 🔥🔥🔥 КЛЮЧЕВОЙ АРТ TEEN TITANS x FORTNITE WINTERFEST ‼ Инфа: 🔹5 скинов, 5 украшений на спину, 5 кирок, 1 обёртка, 1 пара обуви 🔹 НАБОР 1: Старфайр, Киборг и Робин 🔹НАБОР 2: Рэйвен (в зимнем наряде) и Бист-Бой (в походно...
+- [Post](https://vk.com/wall-194535641_200472)
+  - 原文: Ностальжи: В сообществе разгорелась дискуссия о постоянном возвращении старых карт в Warzone. Одни игроки считают, что разработчикам пора окончательно отпустить Верданск и Остров Возрождения и сосредоточиться на созда...
+- [Post](https://vk.com/wall-22744303_291737)
+  - 原文: Лидеры продаж Steam c 15 по 22 декабря 2026 года На фоне старта зимней распродажи 17 декабря первое место среди платных игр заняла ELDEN RING. Со второй строчки стартовала стратегия в реальном времени Defilade — новин...
+- [Post](https://vk.com/wall-23051891_48304)
+  - 原文: 🌈 Рейдеры! Обновление магазина 2.11.0 уже выходит прямо сейчас с бородой Anchor. Перезапуск не требуется! Мы продолжаем обновлять наши системы, чтобы повысить безопасность аккаунтов и не допускать возвращения наказанн...
+- [Comment](https://vk.com/wall-111837455_1343592?reply=1343983)
+  - 原文: https://x.com/Rainbow6Game/status/2135357199639773279
+- [Comment](https://vk.com/wall-111837455_1343895?reply=1343994)
+  - 原文: Иван, не всегда есть возможность зайти чтобы сделать скрин
+- [Comment](https://vk.com/wall-111837455_1343906?reply=1343980)
+  - 原文: Жесть, семечки дороже сухариков
+- [Comment](https://vk.com/wall-111837455_1343927?reply=1343990)
+  - 原文: да некого уже обманывать игра реально еле дышит
+- [Comment](https://vk.com/wall-111837455_1343974?reply=1343991)
+  - 原文: Все равно нет круче элитной формы с головой единорожкин
+- [Comment](https://vk.com/wall-111837455_1343982?reply=1343984)
+  - 原文: не совсем корпоратив, а время зимних отпусков, которые завершатся после 11 - 15 января 2027
+- [Comment](https://vk.com/wall-111837455_1343982?reply=1343985)
+  - 原文: У юбисофт новогодний корпоратив? Ломайте торговую площадку
+- [Comment](https://vk.com/wall-111837455_1343982?reply=1343986)
+  - 原文: А, ой...
+- [Comment](https://vk.com/wall-111837455_1343982?reply=1343989)
+  - 原文: 🥳🥳🥳
+- [Comment](https://vk.com/wall-111837455_1343982?reply=1343992)
+  - 原文: Наладили?
+- [Comment](https://vk.com/wall-1171627_8403200?reply=8403269)
+  - 原文: Да там возможно и сейчас тоже самое. Вроде неплохой онлайн до сих пор.
+- [Comment](https://vk.com/wall-1171627_8403254?reply=8403265)
+  - 原文: Вячеслав, а озвучку полноценную зажали
+- [Comment](https://vk.com/wall-1171627_8403254?reply=8403266)
+  - 原文: Vlad, Зато когда Россию добавят боты будут на русском орать 🤣
+- [Comment](https://vk.com/wall-1171627_8403254?reply=8403267)
+  - 原文: И типы которые вырубили всю музыку в игре чтоб не отвлекало - ну ради этого момента можно и музыку в настройках выкрутить
+- [Comment](https://vk.com/wall-1171627_8403254?reply=8403275)
+  - 原文: С подключением
+- [Comment](https://vk.com/wall-1171627_8403256?reply=8403262)
+  - 原文: Моделька игрока и оружия из мв3
+- [Comment](https://vk.com/wall-1171627_8403276?reply=8403280)
+  - 原文: Нихренаа - вид у прайса из первой оригинальной мв
+- [Comment](https://vk.com/wall-1171627_8403286?reply=8403287)
+  - 原文: Любимые карты
+- [Comment](https://vk.com/wall-1171627_8403286?reply=8403288)
+  - 原文: Да в МВ2 почти все карты были классные.
+- [Comment](https://vk.com/wall-1171627_8403286?reply=8403290)
+  - 原文: по рио скучаю, плак
+- [Comment](https://vk.com/wall-122458500_1408795?reply=1408833)
+  - 原文: Александр, после их пореза от них толку маловато. 20% шанс прока вроде бы
+- [Comment](https://vk.com/wall-122458500_1408795?reply=1408834)
+  - 原文: В прем разрыве указано, что из скин из премиалки получен, а по факту его нет может кто подсказать как быть?
+- [Comment](https://vk.com/wall-122458500_1408835?reply=1408837)
+  - 原文: В каком часу по МСК обновляется логин по календарю?
+- [Comment](https://vk.com/wall-122458500_1408835?reply=1408838)
+  - 原文: Так он седня стартует
+- [Comment](https://vk.com/wall-122458500_1408835?reply=1408839)
+  - 原文: Виктор, 19 мск
+- [Comment](https://vk.com/wall-13666684_3980318?reply=3980361)
+  - 原文: Почему такая контрастность? (Или как это называется, как будто мультик)
+- [Comment](https://vk.com/wall-13666684_3980318?reply=3980364)
+  - 原文: Консольщик чтоле
+- [Comment](https://vk.com/wall-13666684_3980341?reply=3980356)
+  - 原文: Дмитрий, да, я знаю. Я читал форум. БФ4 у меня с русским и польским языком, на неё пришла обнова. Исходя из этого могли и рус версию БФ3 тоже обновить. Они либо забили/забыли либо ты прав и есть политический подтекст....
+- [Comment](https://vk.com/wall-13666684_3980341?reply=3980357)
+  - 原文: Лучше бы в 4 бф ночной шанхай загнали, который вообще то тестировался
+- [Comment](https://vk.com/wall-13666684_3980341?reply=3980358)
+  - 原文: Там ещё карты были, которые не стали заливать</pre>
+    </div>
+  </div>
+</body>
+</html>

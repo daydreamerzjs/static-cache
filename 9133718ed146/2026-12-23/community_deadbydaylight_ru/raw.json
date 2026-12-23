@@ -1,0 +1,21 @@
+{
+  "run_at": "2026-12-23T02:50:50.435741+00:00",
+  "community_url": "https://vk.com/deadbydaylight_ru",
+  "derived_from": "/home/runner/work/vk/vk/data/runs/2026-12-23/global/global_run.json",
+  "posts": [
+    {
+      "post_id": "wall-122458500_1408835",
+      "url": "https://vk.com/wall-122458500_1408835",
+      "text": "#news@deadbydaylight_ru\n\nВ этом году мешок Клоуна Арта полон подарков. 🎅\nЗагляните в его модифицированный адвент-календарь: до 5 января вас ждут 3х Очки крови в матчах, а также по 500 Радужных осколков ежедневно (24, 25 и 31 декабря — по 1000 осколков).\n\n#DeadbyDaylight #DBD #Terrifier #ArttheClown",
+      "author": "Dead by Daylight",
+      "published_at": "2026-12-22 19:01:07+00:00",
+      "collected_at": "2026-12-23 02:37:44.498890+00:00",
+      "source_query": "https://vk.com/deadbydaylight_ru",
+      "author_uid": "-122458500"
+    }
+  ],
+  "comments": [],
+  "matched_posts": [],
+  "matched_comments": [],
+  "report_html": "/home/runner/work/vk/vk/reports/2026-12-23/community_deadbydaylight_ru/community_test.html"
+}
