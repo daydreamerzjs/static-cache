@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VK 游戏网络故障监控汇报</title>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --line: #e5e7eb;
+      --accent: #0f766e;
+    }
+    body { margin: 0; font-family: "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { max-width: 1200px; margin: 24px auto; padding: 0 16px; }
+    .hero { background: linear-gradient(135deg, #0f766e, #0ea5a4); color: #fff; border-radius: 14px; padding: 20px; }
+    .meta { margin-top: 8px; color: #d1fae5; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin: 16px 0; }
+    .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+    .kpi .v { font-size: 24px; font-weight: 700; }
+    .kpi .k { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px; vertical-align: top; text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
+    h2 { margin: 4px 0 10px; font-size: 18px; }
+    h3 { margin: 16px 0 10px; font-size: 16px; }
+    pre { white-space: pre-wrap; font-size: 12px; color: #334155; }
+    .alert { background: #fef2f2; border: 1px solid #fecaca; border-left: 4px solid #dc2626; border-radius: 10px; padding: 14px 16px; margin: 12px 0; color: #7f1d1d; }
+    .alert-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+    .alert-desc { font-size: 13px; color: #991b1b; margin-bottom: 6px; }
+    .alert ul { margin: 6px 0 0 18px; padding: 0; font-size: 13px; }
+    .alert a { color: #b91c1c; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>VK 游戏网络故障监控汇报</h1>
+      <div class="meta">生成时间：2026-12-24 02:37:38 GMT</div>
+      <div class="meta">报告输出时间：2026-12-24 02:50:20 GMT</div>
+    </div>
+    
+
+    <div class="grid">
+      <div class="kpi"><div class="v">39</div><div class="k">总命中数</div></div>
+      <div class="kpi"><div class="v">7</div><div class="k">命中游戏数</div></div>
+      <div class="kpi"><div class="v">33</div><div class="k">服务器连接失败</div></div>
+      <div class="kpi"><div class="v">1</div><div class="k">匹配失败</div></div>
+    </div>
+
+    <div class="panel">
+      <h2>游戏维度汇总</h2>
+      <table>
+        <thead><tr><th>游戏</th><th>总命中</th><th>登录失败</th><th>匹配失败</th><th>服务器连接失败</th></tr></thead>
+        <tbody><tr><td>Throne and Liberty</td><td>21</td><td>5</td><td>0</td><td>17</td></tr><tr><td>STALZONE</td><td>6</td><td>2</td><td>1</td><td>5</td></tr><tr><td>Escape from Tarkov</td><td>5</td><td>1</td><td>0</td><td>4</td></tr><tr><td>PUBG: BATTLEGROUNDS</td><td>4</td><td>0</td><td>0</td><td>4</td></tr><tr><td>Call of Duty: Warzone</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Dead by Daylight</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>FACEIT</td><td>1</td><td>0</td><td>0</td><td>1</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>按游戏的故障明细（原文+中文）</h2>
+      <h3>Throne and Liberty（30）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97604' target='_blank'>link</a></td><td>login_failure</td><td>0.99</td><td>Добрый день! Не пускает в игру. 100199 ошибка. Логи отправил в сообщения группы. Помогите, пожалуйста.</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97882?reply=97930' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.99</td><td>Вообще ерунда какая-то только с впн входит и то если выбран LTE обход... Пинг 200+</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97893' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.96</td><td>С утра такое, ошибка 100199, что с домашнего интернета, что с мобильного, даже после того, как ввела консольную команду для прямого доступа без прокси сервера. Ничего не помогает. На сайт также не заходит.</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97882?reply=97927' target='_blank'>link</a></td><td>login_failure</td><td>0.82</td><td>ждё-мс. пока не пускает в игру.</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97397?reply=97714' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.76</td><td>Ошибка 100199, что делать то?</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97788' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.68</td><td>Алмаз, какой впн использовали для входа в игру?</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97444?reply=97813' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Вова, дело не в том что с ускорителем вылетает. Если игра локализована в нашей стране, официально, с какой стати я должен играть со сторонним платным софтом?</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97882?reply=97961' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.58</td><td>Тоже ошибка 100199.... Это просто 🤬</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97523?reply=97864' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.52</td><td>Константин, добрый вечер! Если у вас не получается зайти на сайт, пожалуйста, попробуйте воспользоваться советами из этой статьи: Также вам необходимо обратиться в техническую поддержку проекта: Проверьте, сохраняется...</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97783' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Сергей, с exitlagom только зашел я</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97510' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.46</td><td>игра не работает выдает ошибку</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97760' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.46</td><td>Антон, нужно подключить VPN, при выборе страны указать Россию и все заработает</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97673' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>Throne and Liberty, Сайт тоже не работает</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97697' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Ребят, кажется, это не на стороне игры. Есть предположение, что при гипотетическом использовании VPN с указанием страны РФ все заработает. И сайт и игра. Через командную строку (cmd) выполните команду tracert thronean...</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97762' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Апну инфу: кажется, это не на стороне игры. Есть предположение, что при гипотетическом использовании VPN с указанием страны РФ все заработает. И сайт, и игра. Через командную строку (cmd) выполните команду tracert thr...</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97781' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Павел, В общем, выставил ВПН на РФ и зашло. Удивительно.</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97836' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Алмаз, подскажите каким впн вы пользуетесь и платный ли он у вас?</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97845' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>вообщем я нашел временное решение зашел через HAPP режим прокси. После захода в игру отключил соединение и играю. Вся инфа в личку</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97876' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Оксана, в гугл плее найдите этот впн, качайте, работает шустро, и бесплатный.</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97523?reply=97860' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Слушайте, че там по ошибке 100199? На сайт тоже зайти не могу. Ростелеком говорит у них все ок, типа с вашей стороны проблема. Но ведь другие спокойно заходят и играют? В чем проблема? впн я не пользуюсь.</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97523?reply=97865' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Зато европейский сайт игры открывается без всяких впн и танцов с бубном, хотя наш сайт что с впн что без него не открывается, играйте в нашу игру говорят они, ну да, ну да, спасибо, похоже наигрался, жаль только одно ...</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97523?reply=97880' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Сергей, этот впн в гугл плее лежит, устанавливай, сайт с ним норм открывается</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_97882?reply=97925' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Throne and Liberty, о этот момент был сделан сразу, но к сожалению ответ компьютера гласил - прямое соединение прокси нет, а значит и перегружать нечего.</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97705' target='_blank'>link</a></td><td>login_failure</td><td>0.3</td><td>В игру не заходит. Рекомендация по командной строке не помогает</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_95396?reply=97743' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>алло аструм напишите хоть как зайти по обходному пути если такой имеется Вы чос нас напрягаете...</td><td></td></tr></tbody></table><h3>PUBG: BATTLEGROUNDS（6）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-148211806_904289?reply=904299' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Алексей, купи герап, 300 руб месяц, вылетов нет</td><td></td></tr><tr><td><a href='https://vk.com/wall-148211806_904246?reply=904301' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Наталья, программа герап решает проблемы с соединением. Там несколько часов она работает бесплатно, потом 300р за месяц</td><td></td></tr><tr><td><a href='https://vk.com/wall-148211806_904289?reply=904300' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Герап программа решает твою проблему</td><td></td></tr><tr><td><a href='https://vk.com/wall-148211806_904289?reply=904304' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Adam, ваш Герап ничем не помогает</td><td></td></tr><tr><td><a href='https://vk.com/wall-148211806_904289?reply=904316' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Виктор, Герап не помогает..</td><td></td></tr><tr><td><a href='https://vk.com/wall-148211806_904289?reply=904314' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Азат, такая же проблема вылетов все бльше и больше</td><td></td></tr></tbody></table><h3>STALZONE（6）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-2677092_1164497?reply=1164500' target='_blank'>link</a></td><td>server_connection_failure, matchmaking_failure, login_failure</td><td>0.99</td><td>Ммм</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1164094?reply=1164415' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.62</td><td>Нууу</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1164008?reply=1164130' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>А у меня у одного голосовой чат не работает?</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1164008?reply=1164582' target='_blank'>link</a></td><td>login_failure</td><td>0.38</td><td>Сергей, чел, у тебя икру в игре дюпают. Проблемы с заходом в комнаты. Мертвые ганы и арты. И много других проблем. А дойки на донат-наборы все больше и больше. Раньше они даже в обновления не писали про еаборы, а сейч...</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1164516?reply=1164569' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.34</td><td>Просто, она с 9 числа нормально не работает, особенно в бурю и сразу после</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1164516?reply=1164572' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Ни почта ни награду за ежедневный вход не забрать... бесконечная загрузка</td><td></td></tr></tbody></table><h3>Escape from Tarkov（5）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-89771130_1731015?reply=1731329' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.6</td><td>Интересно, а пофиксят ли в новом патче пве, когда лидер группы загружается, а второй вылетает в меню или на рабочий стол.</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1731015?reply=1731251' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.58</td><td>Как в игру зайти-то ???! ОШИБКА 117001</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1731015?reply=1731185' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.42</td><td>Бегать 40 минут, убить кабана, залутать 6 квест айтемов, налететь на челобота у тачки и забагаться намертво с гранатой без возможности что-то сделать - ни дропнуть, ни перетащить и даже тупа не регенится стамина. 11к ...</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1730671?reply=1731211' target='_blank'>link</a></td><td>login_failure</td><td>0.3</td><td>Парни подскажите кто сталкивался с проблемой , не приходит код подтверждения на почту уже несколько месяцев , из-за чего не могу войти в акк</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1731015?reply=1731180' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Николай, либо у вылетающих ПК-картофельные, либо если далеко друг от друга находитесь - сервак подберите где-то между вами.</td><td></td></tr></tbody></table><h3>Call of Duty: Warzone（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-194535641_200472?reply=200503' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>У всех на пс5 в mw2 и 3 не заходит в онлайн?</td><td></td></tr></tbody></table><h3>Dead by Daylight（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-122458500_1408835?reply=1408853' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.38</td><td>Технический, удалять ркн из страны хэх...</td><td></td></tr></tbody></table><h3>FACEIT（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-70665401_200361?reply=200373' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Пётр, я с москвы. У меня пинг либо 1-2, либо 50. С экзитом 3 на таких серверах становится</td><td></td></tr></tbody></table>
+    </div>
+
+    <div class="panel">
+      <h2>运行日志摘要</h2>
+      <pre># VK 全局游戏网络故障监控日报
+
+- 执行时间: 2026-12-24 02:37:38 GMT
+- 报告输出时间: 2026-12-24 02:50:20 GMT
+- 查询词数量: 185
+- 必查社群数量(配置): 21
+- 必查社群抓取帖子: 54
+- 必查社群抓取评论: 1349
+- 全局查询词数量: 185
+- 全局抓取帖子数: 0
+- 合并帖子数: 54
+- 故障命中帖子: 0
+- 全局下钻评论数: 0
+- 合并评论数: 1133
+- 故障命中评论: 50
+- 评论采集告警数(显示&gt;0但抓取=0): 0
+
+## 故障命中帖子
+
+## 故障命中评论
+- [https://vk.com/wall-234512887_95396?reply=97604](https://vk.com/wall-234512887_95396?reply=97604) | type=login_failure | conf=0.99
+  - 摘要: Добрый день! Не пускает в игру. 100199 ошибка. Логи отправил в сообщения группы. Помогите, пожалуйста.
+- [https://vk.com/wall-234512887_97882?reply=97930](https://vk.com/wall-234512887_97882?reply=97930) | type=server_connection_failure | conf=0.99
+  - 摘要: Вообще ерунда какая-то только с впн входит и то если выбран LTE обход... Пинг 200+
+- [https://vk.com/wall-2677092_1164497?reply=1164500](https://vk.com/wall-2677092_1164497?reply=1164500) | type=server_connection_failure,matchmaking_failure,login_failure | conf=0.99
+  - 摘要: Ммм
+- [https://vk.com/wall-234512887_95396?reply=97893](https://vk.com/wall-234512887_95396?reply=97893) | type=server_connection_failure | conf=0.96
+  - 摘要: С утра такое, ошибка 100199, что с домашнего интернета, что с мобильного, даже после того, как ввела консольную команду для прямого доступа без прокси сервера. Ничего не помогает. На сайт также не заходит.
+- [https://vk.com/wall-234512887_97882?reply=97927](https://vk.com/wall-234512887_97882?reply=97927) | type=login_failure | conf=0.82
+  - 摘要: ждё-мс. пока не пускает в игру.
+- [https://vk.com/wall-234512887_97397?reply=97714](https://vk.com/wall-234512887_97397?reply=97714) | type=server_connection_failure | conf=0.76
+  - 摘要: Ошибка 100199, что делать то?
+- [https://vk.com/wall-234512887_95396?reply=97788](https://vk.com/wall-234512887_95396?reply=97788) | type=server_connection_failure | conf=0.68
+  - 摘要: Алмаз, какой впн использовали для входа в игру?
+- [https://vk.com/wall-2677092_1164094?reply=1164415](https://vk.com/wall-2677092_1164094?reply=1164415) | type=server_connection_failure | conf=0.62
+  - 摘要: Нууу
+- [https://vk.com/wall-148211806_904289?reply=904299](https://vk.com/wall-148211806_904289?reply=904299) | type=server_connection_failure | conf=0.6
+  - 摘要: Алексей, купи герап, 300 руб месяц, вылетов нет
+- [https://vk.com/wall-234512887_97444?reply=97813](https://vk.com/wall-234512887_97444?reply=97813) | type=server_connection_failure | conf=0.6
+  - 摘要: Вова, дело не в том что с ускорителем вылетает. Если игра локализована в нашей стране, официально, с какой стати я должен играть со сторонним платным софтом?
+- [https://vk.com/wall-89771130_1731015?reply=1731329](https://vk.com/wall-89771130_1731015?reply=1731329) | type=server_connection_failure | conf=0.6
+  - 摘要: Интересно, а пофиксят ли в новом патче пве, когда лидер группы загружается, а второй вылетает в меню или на рабочий стол.
+- [https://vk.com/wall-234512887_97882?reply=97961](https://vk.com/wall-234512887_97882?reply=97961) | type=server_connection_failure | conf=0.58
+  - 摘要: Тоже ошибка 100199.... Это просто 🤬
+- [https://vk.com/wall-89771130_1731015?reply=1731251](https://vk.com/wall-89771130_1731015?reply=1731251) | type=server_connection_failure | conf=0.58
+  - 摘要: Как в игру зайти-то ???! ОШИБКА 117001
+- [https://vk.com/wall-234512887_97523?reply=97864](https://vk.com/wall-234512887_97523?reply=97864) | type=server_connection_failure | conf=0.52
+  - 摘要: Константин, добрый вечер! Если у вас не получается зайти на сайт, пожалуйста, попробуйте воспользоваться советами из этой статьи: Также вам необходимо обратиться в техническую поддержку проекта: Проверьте, сохраняется...
+- [https://vk.com/wall-148211806_904246?reply=904301](https://vk.com/wall-148211806_904246?reply=904301) | type=server_connection_failure | conf=0.5
+  - 摘要: Наталья, программа герап решает проблемы с соединением. Там несколько часов она работает бесплатно, потом 300р за месяц
+- [https://vk.com/wall-148211806_904289?reply=904300](https://vk.com/wall-148211806_904289?reply=904300) | type=server_connection_failure | conf=0.5
+  - 摘要: Герап программа решает твою проблему
+- [https://vk.com/wall-148211806_904289?reply=904304](https://vk.com/wall-148211806_904289?reply=904304) | type=server_connection_failure | conf=0.5
+  - 摘要: Adam, ваш Герап ничем не помогает
+- [https://vk.com/wall-148211806_904289?reply=904316](https://vk.com/wall-148211806_904289?reply=904316) | type=server_connection_failure | conf=0.5
+  - 摘要: Виктор, Герап не помогает..
+- [https://vk.com/wall-234512887_95396?reply=97783](https://vk.com/wall-234512887_95396?reply=97783) | type=server_connection_failure | conf=0.5
+  - 摘要: Сергей, с exitlagom только зашел я
+- [https://vk.com/wall-70665401_200361?reply=200373](https://vk.com/wall-70665401_200361?reply=200373) | type=server_connection_failure | conf=0.5
+  - 摘要: Пётр, я с москвы. У меня пинг либо 1-2, либо 50. С экзитом 3 на таких серверах становится
+- [https://vk.com/wall-234512887_95396?reply=97510](https://vk.com/wall-234512887_95396?reply=97510) | type=server_connection_failure | conf=0.46
+  - 摘要: игра не работает выдает ошибку
+- [https://vk.com/wall-234512887_95396?reply=97760](https://vk.com/wall-234512887_95396?reply=97760) | type=server_connection_failure | conf=0.46
+  - 摘要: Антон, нужно подключить VPN, при выборе страны указать Россию и все заработает
+- [https://vk.com/wall-234512887_95396?reply=97673](https://vk.com/wall-234512887_95396?reply=97673) | type=server_connection_failure | conf=0.42
+  - 摘要: Throne and Liberty, Сайт тоже не работает
+- [https://vk.com/wall-2677092_1164008?reply=1164130](https://vk.com/wall-2677092_1164008?reply=1164130) | type=server_connection_failure | conf=0.42
+  - 摘要: А у меня у одного голосовой чат не работает?
+- [https://vk.com/wall-89771130_1731015?reply=1731185](https://vk.com/wall-89771130_1731015?reply=1731185) | type=server_connection_failure | conf=0.42
+  - 摘要: Бегать 40 минут, убить кабана, залутать 6 квест айтемов, налететь на челобота у тачки и забагаться намертво с гранатой без возможности что-то сделать - ни дропнуть, ни перетащить и даже тупа не регенится стамина. 11к ...
+- [https://vk.com/wall-122458500_1408835?reply=1408853](https://vk.com/wall-122458500_1408835?reply=1408853) | type=server_connection_failure | conf=0.38
+  - 摘要: Технический, удалять ркн из страны хэх...
+- [https://vk.com/wall-234512887_95396?reply=97697](https://vk.com/wall-234512887_95396?reply=97697) | type=server_connection_failure | conf=0.38
+  - 摘要: Ребят, кажется, это не на стороне игры. Есть предположение, что при гипотетическом использовании VPN с указанием страны РФ все заработает. И сайт и игра. Через командную строку (cmd) выполните команду tracert thronean...
+- [https://vk.com/wall-234512887_95396?reply=97762](https://vk.com/wall-234512887_95396?reply=97762) | type=server_connection_failure | conf=0.38
+  - 摘要: Апну инфу: кажется, это не на стороне игры. Есть предположение, что при гипотетическом использовании VPN с указанием страны РФ все заработает. И сайт, и игра. Через командную строку (cmd) выполните команду tracert thr...
+- [https://vk.com/wall-234512887_95396?reply=97781](https://vk.com/wall-234512887_95396?reply=97781) | type=server_connection_failure | conf=0.38
+  - 摘要: Павел, В общем, выставил ВПН на РФ и зашло. Удивительно.
+- [https://vk.com/wall-234512887_95396?reply=97836](https://vk.com/wall-234512887_95396?reply=97836) | type=server_connection_failure | conf=0.38
+  - 摘要: Алмаз, подскажите каким впн вы пользуетесь и платный ли он у вас?
+- [https://vk.com/wall-234512887_95396?reply=97845](https://vk.com/wall-234512887_95396?reply=97845) | type=server_connection_failure | conf=0.38
+  - 摘要: вообщем я нашел временное решение зашел через HAPP режим прокси. После захода в игру отключил соединение и играю. Вся инфа в личку
+- [https://vk.com/wall-234512887_95396?reply=97876](https://vk.com/wall-234512887_95396?reply=97876) | type=server_connection_failure | conf=0.38
+  - 摘要: Оксана, в гугл плее найдите этот впн, качайте, работает шустро, и бесплатный.
+- [https://vk.com/wall-234512887_97523?reply=97860](https://vk.com/wall-234512887_97523?reply=97860) | type=server_connection_failure | conf=0.38
+  - 摘要: Слушайте, че там по ошибке 100199? На сайт тоже зайти не могу. Ростелеком говорит у них все ок, типа с вашей стороны проблема. Но ведь другие спокойно заходят и играют? В чем проблема? впн я не пользуюсь.
+- [https://vk.com/wall-234512887_97523?reply=97865](https://vk.com/wall-234512887_97523?reply=97865) | type=server_connection_failure | conf=0.38
+  - 摘要: Зато европейский сайт игры открывается без всяких впн и танцов с бубном, хотя наш сайт что с впн что без него не открывается, играйте в нашу игру говорят они, ну да, ну да, спасибо, похоже наигрался, жаль только одно ...
+- [https://vk.com/wall-234512887_97523?reply=97880](https://vk.com/wall-234512887_97523?reply=97880) | type=server_connection_failure | conf=0.38
+  - 摘要: Сергей, этот впн в гугл плее лежит, устанавливай, сайт с ним норм открывается
+- [https://vk.com/wall-234512887_97882?reply=97925](https://vk.com/wall-234512887_97882?reply=97925) | type=server_connection_failure | conf=0.38
+  - 摘要: Throne and Liberty, о этот момент был сделан сразу, но к сожалению ответ компьютера гласил - прямое соединение прокси нет, а значит и перегружать нечего.
+- [https://vk.com/wall-2677092_1164008?reply=1164582](https://vk.com/wall-2677092_1164008?reply=1164582) | type=login_failure | conf=0.38
+  - 摘要: Сергей, чел, у тебя икру в игре дюпают. Проблемы с заходом в комнаты. Мертвые ганы и арты. И много других проблем. А дойки на донат-наборы все больше и больше. Раньше они даже в обновления не писали про еаборы, а сейч...
+- [https://vk.com/wall-2677092_1164516?reply=1164569](https://vk.com/wall-2677092_1164516?reply=1164569) | type=server_connection_failure | conf=0.34
+  - 摘要: Просто, она с 9 числа нормально не работает, особенно в бурю и сразу после
+- [https://vk.com/wall-148211806_904289?reply=904314](https://vk.com/wall-148211806_904289?reply=904314) | type=server_connection_failure | conf=0.3
+  - 摘要: Азат, такая же проблема вылетов все бльше и больше
+- [https://vk.com/wall-234512887_95396?reply=97705](https://vk.com/wall-234512887_95396?reply=97705) | type=login_failure | conf=0.3
+  - 摘要: В игру не заходит. Рекомендация по командной строке не помогает
+- [https://vk.com/wall-234512887_95396?reply=97743](https://vk.com/wall-234512887_95396?reply=97743) | type=server_connection_failure | conf=0.3
+  - 摘要: алло аструм напишите хоть как зайти по обходному пути если такой имеется Вы чос нас напрягаете...
+- [https://vk.com/wall-234512887_95396?reply=97798](https://vk.com/wall-234512887_95396?reply=97798) | type=login_failure | conf=0.3
+  - 摘要: почему опять не входит в игру??? соединение с сервером потеряно - так пишет.
+- [https://vk.com/wall-234512887_97444?reply=97504](https://vk.com/wall-234512887_97444?reply=97504) | type=server_connection_failure | conf=0.3
+  - 摘要: Руслан, Играю с ускорителем с самого старта, все прекрасно работает, иногда конечно с пингом не справляется но лучше чем без него, на счет вылетом вообще такого не было из-за ускорителя. Эт у тебя лично проблемы какие...
+- [https://vk.com/wall-234512887_97444?reply=97508](https://vk.com/wall-234512887_97444?reply=97508) | type=server_connection_failure | conf=0.3
+  - 摘要: А что с игрой? После заставки трон инд либерти выдает ошибку соединения
+- [https://vk.com/wall-234512887_97523?reply=97780](https://vk.com/wall-234512887_97523?reply=97780) | type=login_failure | conf=0.3
+  - 摘要: Lilac, у меня тоже самое с 15ч не могу зайти, хотя все обновил все отлично и на те, первый раз такое
+- [https://vk.com/wall-234512887_97882?reply=97952](https://vk.com/wall-234512887_97882?reply=97952) | type=server_connection_failure | conf=0.3
+  - 摘要: Ограничений со стороны компании Ростелеком нет. В связи с ограничением доступа к ряду интернет-ресурсов, может наблюдаться полная недоступность отдельных сайтов. Просмотреть реестры заблокированных ресурсов можно в се...
+- [https://vk.com/wall-2677092_1164516?reply=1164572](https://vk.com/wall-2677092_1164516?reply=1164572) | type=server_connection_failure | conf=0.3
+  - 摘要: Ни почта ни награду за ежедневный вход не забрать... бесконечная загрузка
+- [https://vk.com/wall-89771130_1730671?reply=1731211](https://vk.com/wall-89771130_1730671?reply=1731211) | type=login_failure | conf=0.3
+  - 摘要: Парни подскажите кто сталкивался с проблемой , не приходит код подтверждения на почту уже несколько месяцев , из-за чего не могу войти в акк
+- [https://vk.com/wall-89771130_1731015?reply=1731180](https://vk.com/wall-89771130_1731015?reply=1731180) | type=server_connection_failure | conf=0.3
+  - 摘要: Николай, либо у вылетающих ПК-картофельные, либо если далеко друг от друга находитесь - сервак подберите где-то между вами.
+- [https://vk.com/wall-194535641_200472?reply=200503](https://vk.com/wall-194535641_200472?reply=200503) | type=server_connection_failure | conf=0.26
+  - 摘要: У всех на пс5 в mw2 и 3 не заходит в онлайн?
+
+## 抓取样本（原文+中文）
+- [Post](https://vk.com/wall-111837455_1344010)
+  - 原文: Через нас можно купить кредиты R6, подписку R6 Membership, Discord Nitro, отвязать забаненный аккаунт Xbox, привязать номер телефона к Ubisoft или приобрести другие цифровые наборы в Siege и не только 🖤 Подходит для л...
+- [Post](https://vk.com/wall-111837455_1344011)
+  - 原文: ■ ИТОГИ SIEGE COMMUNITY CHECKPOINT #7 ■ Ночные карты — «никогда не говори никогда» В 2027 году Siege ждёт больше разных экспериментов Скорость прицеливания была замедленна, чтобы противостоять мете «беги и стреляй» Ра...
+- [Post](https://vk.com/wall-111837455_1344015)
+  - 原文: Действительно знакомое лицо… 💥 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1344016)
+  - 原文: ■ ОНЛАЙН SIEGE ВОССТАНОВИЛСЯ ПОСЛЕ ВЫХОДА GTA VI ■ По данным stats.cc, с началом Vital Signal средний онлайн Rainbow Six Siege на ПК и консолях вернулся к 135.000 игроков. Для сравнения, перед выходом GTA VI он состав...
+- [Post](https://vk.com/wall-111837455_1344017)
+  - 原文: Мейнеры Лорда, восстаньте! 💥 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1344018)
+  - 原文: ■ SIEGE НЕ ПОПАЛ В ТОП-20 ПО ПИКОВОЙ АУДИТОРИИ В 2026 ■ Игра заняла 21 место в рейтинге киберспортивных дисциплин по версии Esports Charts. Самый высокий показатель года Siege зафиксировал 15 февраля на Six Invitation...
+- [Post](https://vk.com/wall-111837455_1344021)
+  - 原文: ■ НОВЫЙ ВЗГЛЯД НА БУДУЩИЙ ИНСТРУМЕНТ R6TV ■ 📰 #SiegeNews@r6club | 📰 #News@r6club | 🏆 #Esports@r6club
+- [Post](https://vk.com/wall-111837455_1344022)
+  - 原文: Мы еще увидимся… 💥 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1344023)
+  - 原文: Четвёртая номинация R6CLUB Awards 2026 — лучший CGI-трейлер оперативника Весь декабрь вспоминаем, чем нас радовал и бесил Siege в Year 11. Каждый день — новая номинация, а в начале января подведём итоги 🚂 #BlitzTrain@...
+- [Post](https://vk.com/wall-111837455_1344027)
+  - 原文: ■ В МАГАЗИНЕ SIEGE ДОСТУПЕН НОВОГОДНИЙ ПОДАРОК ■ Из пакета можно получить рандомно любого оперативника (с Y1S1 по Y11S3), которого у вас нет. Если все персонажи собраны, то новогодний пакет превратится в пакет Celebra...
+- [Post](https://vk.com/wall-111837455_1344030)
+  - 原文: ■ НАГРАДА #19 ЗА ЕЖЕДНЕВНЫЙ ВХОД В SIEGE ■ С 1 декабря по 15 января можно будет получать награды за ежедневный вход в игру. Всего будет 20 наград. Отсчёт для получения наград начинается с момента первого вашего захода...
+- [Post](https://vk.com/wall-111837455_1344031)
+  - 原文: ■ СКИН ДЛЯ R4-C ИЗ [ В ЧЕСТЬ KIXSTAR ■ 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1344034)
+  - 原文: Дружной админкой тусовкой 🤑 🎩 #Cosplay@r6club
+- [Post](https://vk.com/wall-111837455_1344035)
+  - 原文: ■ ОБНОВЛЕНИЕ МАГАЗИНА SIEGE ОТ 23 ДЕКАБРЯ ■ 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1344036)
+  - 原文: ■ ИЗВИНИТЕСЬ — ЭТО ТОЛЬКО ДЛЯ КИТАЙСКОГО РЕГИОНА ■ Скины для 556XI, AR-15.50, Mk 14 EBR (есть объёмные элементы, но анимация отсутствует) и щит Blitz предназначены для CN League, новой региональной лиги R6 Esports 📰 #...
+- [Post](https://vk.com/wall-111837455_1344037)
+  - 原文: ■ АНИМИРОВАННЫЙ 3D-СКИН ДЛЯ C8-SFW ■ 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1344038)
+  - 原文: ■ TITANIUM ROLO — NØKK И IANA ПОЛУЧАТ БАФФЫ В Y12 ■ Автор предлагает следующие варианты: Nøkk — вернуть механику, которую разработчики тестировали несколько лет назад. С активным гаджетом она могла бы проходить мимо г...
+- [Post](https://vk.com/wall-111837455_1344039)
+  - 原文: Дружным строем на обед 🤗 🎨 #Arts@r6club
+- [Post](https://vk.com/wall-1171627_8403293)
+  - 原文: Добрейшего
+- [Post](https://vk.com/wall-1171627_8403298)
+  - 原文: Славные времена…
+- [Post](https://vk.com/wall-1171627_8403303)
+  - 原文: Black Ops 7 год назад 🎄🎉🍾🎊 В MW4 даже ни одной новогодней карты не выпустили…
+- [Post](https://vk.com/wall-1171627_8403309)
+  - 原文: БЕСПЛАТНО 1 месяц Discord Nitro для игроков Call of Duty 👀 — Доступно владельцам Modern Warfare 4 — Предложение действует, если вы НЕ подписывались на Nitro за последние 12 месяцев
+- [Post](https://vk.com/wall-1171627_8403312)
+  - 原文: 4 года на Дваче, и это нифига не смешно…
+- [Post](https://vk.com/wall-15413538_2947188)
+  - 原文: 😏 GpK~ Team встретилась со Stray Team в гранд-финале Streamers League #4 Матч завершился победой команды Олега "Stray" Бочарова со счетом 3:0. Stray Team стала чемпионом турнира и заработала $30 тыс. GpK~ Team за втор...
+- [Post](https://vk.com/wall-15413538_2947196)
+  - 原文: Зашёл в катку случился баг,половина героев нельзя было пикнуть,второе было показано нет улучшения аганима,но когда купил он работал __________________________ Дота была, есть и останется бетой навсегда 💁‍♂ Ваша любима...
+- [Post](https://vk.com/wall-15413538_2947218)
+  - 原文: 🤓 Maelstorm о временном уходе Saksa Владимир Кузьминов оценил временные изменения в составе Team Yandex. Он считает, что команда не сможет демонстрировать такие же результаты без Мартина Саздова. Публикуется с сохране...
+- [Post](https://vk.com/wall-15413538_2947228)
+  - 原文: 😂 А я думал показалось Минутка высокоинтеллектуального юмора 🤓
+- [Post](https://vk.com/wall-15413538_2947233)
+  - 原文: 🤨 Сломанные билды патча Делись с кентом!
+- [Post](https://vk.com/wall-15413538_2947240)
+  - 原文: 👀 Y0nd предложил неожиданную замену Saksa в Team Yandex Комментатор считает, что место игрока могла бы занять Lizok_ssk Как вам такой ростер?
+- [Post](https://vk.com/wall-169653940_650291)
+  - 原文: Магазин предметов и алерты в PVE от 23.12.2026 (ВБ НЕТ) Берите с тегом: FARTN1TE 🫶
+- [Comment](https://vk.com/wall-111837455_1343982?reply=1344014)
+  - 原文: как же они любят под новый год тровнуть сервера
+- [Comment](https://vk.com/wall-111837455_1343995?reply=1344020)
+  - 原文: Да не стоит он 2060 просто с БП (у меня БП куплен), эта цена скорее всего ещё и с учётом активной подписки.
+- [Comment](https://vk.com/wall-111837455_1344003?reply=1344012)
+  - 原文: Тачанка с капканом, фьюзом, глазом и финкой поди в бане откисают😅
+- [Comment](https://vk.com/wall-111837455_1344011?reply=1344013)
+  - 原文: Для чего в принципе что-то мастерить про скорость-броню? Когда речь заходит про баланс, то сами в патчах меняют эти характеристики. Была Зофия мощная, сделали 3-1. Стала никому не нужная, вернули 2-2 и улучшили гаджет...
+- [Comment](https://vk.com/wall-111837455_1344016?reply=1344019)
+  - 原文: Короли вернулись
+- [Comment](https://vk.com/wall-111837455_1344018?reply=1344028)
+  - 原文: Обратились бы к Бустеру. У него, как я слышал, онлайн в 1 лям был 😁
+- [Comment](https://vk.com/wall-111837455_1344018?reply=1344029)
+  - 原文: Бля, Лига-Легенд хотя и прикольная франшиза (особенно после мульта Аркейн), но неужели игруха прям-топ чтобы ее вместе с дотаном до сих пор в ТОПе держать?)
+- [Comment](https://vk.com/wall-111837455_1344018?reply=1344032)
+  - 原文: Владислав, нет, но накрутить циферки никто не мешает.
+- [Comment](https://vk.com/wall-111837455_1344018?reply=1344033)
+  - 原文: Ну я считаю, это дно, ибо ниже только либо ну вообще нисшевые проекты, либо тупо НН. Ну а х.ли они хотели, серьезные турниры раз в полгода (я утрирую), тир 2 и тир 3 турниров либо не существует, либо в них нет никаког...
+- [Comment](https://vk.com/wall-111837455_1344023?reply=1344024)
+  - 原文: Про Снейка без сомнения)
+- [Comment](https://vk.com/wall-111837455_1344036?reply=1344040)
+  - 原文: О нет похуй
+- [Comment](https://vk.com/wall-1171627_8403252?reply=8403297)
+  - 原文: Предположение или прям подтверждение?
+- [Comment](https://vk.com/wall-1171627_8403276?reply=8403292)
+  - 原文: Где вся инфа про второй сезон?
+- [Comment](https://vk.com/wall-1171627_8403276?reply=8403294)
+  - 原文: Ага снег завезли на базу на локацию города забыли , при этом бл варзоне снег есть
+- [Comment](https://vk.com/wall-1171627_8403295?reply=8403296)
+  - 原文: Ну а что он хотел от игры, наводнённой соснольными инвалидами с их легальными читами?
+- [Comment](https://vk.com/wall-1171627_8403295?reply=8403300)
+  - 原文: Взять анвил, снайперку/штурмовку с теплаком, перк инкогнито/призрак или хотя бы аккуратно играть на первых порах ❌ -Страдать по своей глупости и лени ✅✅✅✅✅✅✅✅
+- [Comment](https://vk.com/wall-1171627_8403295?reply=8403302)
+  - 原文: Глеб, он сам на паде играет а на видео база
+- [Comment](https://vk.com/wall-1171627_8403303?reply=8403311)
+  - 原文: Новогодний ивент в мв 4 это худшее что было с Колдой. Просто нулевой.
+- [Comment](https://vk.com/wall-1171627_8403312?reply=8403313)
+  - 原文: Моделька будто таже, ток текстуру заменили
+- [Comment](https://vk.com/wall-1171627_8403312?reply=8403314)
+  - 原文: Подскажите кто в курсе, если есть воли эдишн на хбох, и купить игру на пс5, прогресс в мультиплеере сохранится или все с нуля
+- [Comment](https://vk.com/wall-1171627_8403312?reply=8403316)
+  - 原文: Георгий, сохранится, ты в акк активижн заходишь в игре, все там
+- [Comment](https://vk.com/wall-1171627_8403312?reply=8403317)
+  - 原文: Подскажите с какой пушки лучше выполнять задание 500 раз 5 убийств за одну жизнь
+- [Comment](https://vk.com/wall-1171627_8403312?reply=8403319)
+  - 原文: Надеюсь Алекса из мв19 вернут. Тогда можно и подумать о том, что бы купить мв4...
+- [Comment](https://vk.com/wall-1171627_8403312?reply=8403320)
+  - 原文: Артём, старая версия плечистая более
+- [Comment](https://vk.com/wall-1171627_8403312?reply=8403321)
+  - 原文: Богдан, Да , это явно другая Иззи , а то и вообще другой человек.
+- [Comment](https://vk.com/wall-1171627_8403312?reply=8403322)
+  - 原文: Владимир, что за вопрос) с какой тебе больше заходит гонять, с той и выполняй)
+- [Comment](https://vk.com/wall-122458500_1408771?reply=1408842)
+  - 原文: Игорь, ну ты же на нюрсе, вот и телепортируешься постоянно
+- [Comment](https://vk.com/wall-122458500_1408817?reply=1408846)
+  - 原文: 🤦‍♂
+- [Comment](https://vk.com/wall-122458500_1408817?reply=1408847)
+  - 原文: Джокер, кто виноват то
+- [Comment](https://vk.com/wall-122458500_1408817?reply=1408858)
+  - 原文: Джокер, поделом</pre>
+    </div>
+  </div>
+</body>
+</html>
