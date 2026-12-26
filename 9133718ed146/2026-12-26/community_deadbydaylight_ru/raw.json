@@ -1,0 +1,21 @@
+{
+  "run_at": "2026-12-26T02:49:53.127874+00:00",
+  "community_url": "https://vk.com/deadbydaylight_ru",
+  "derived_from": "/home/runner/work/vk/vk/data/runs/2026-12-26/global/global_run.json",
+  "posts": [
+    {
+      "post_id": "wall-122458500_1408890",
+      "url": "https://vk.com/wall-122458500_1408890",
+      "text": "#news@deadbydaylight_ru\n\nПусть (пробирающий) холод бушует и дальше, а мы позаботимся о том, чтобы костер продолжал гореть. 🎄 Счастливых праздников от всей команды Dead by Daylight!\n\n#DeadbyDaylight #DBD",
+      "author": "Dead by Daylight",
+      "published_at": "2026-12-25 18:56:06+00:00",
+      "collected_at": "2026-12-26 02:37:37.191929+00:00",
+      "source_query": "https://vk.com/deadbydaylight_ru",
+      "author_uid": "-122458500"
+    }
+  ],
+  "comments": [],
+  "matched_posts": [],
+  "matched_comments": [],
+  "report_html": "/home/runner/work/vk/vk/reports/2026-12-26/community_deadbydaylight_ru/community_test.html"
+}

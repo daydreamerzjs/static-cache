@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VK 游戏网络故障监控汇报</title>
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --line: #e5e7eb;
+      --accent: #0f766e;
+    }
+    body { margin: 0; font-family: "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { max-width: 1200px; margin: 24px auto; padding: 0 16px; }
+    .hero { background: linear-gradient(135deg, #0f766e, #0ea5a4); color: #fff; border-radius: 14px; padding: 20px; }
+    .meta { margin-top: 8px; color: #d1fae5; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin: 16px 0; }
+    .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+    .kpi .v { font-size: 24px; font-weight: 700; }
+    .kpi .k { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px; vertical-align: top; text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
+    h2 { margin: 4px 0 10px; font-size: 18px; }
+    h3 { margin: 16px 0 10px; font-size: 16px; }
+    pre { white-space: pre-wrap; font-size: 12px; color: #334155; }
+    .alert { background: #fef2f2; border: 1px solid #fecaca; border-left: 4px solid #dc2626; border-radius: 10px; padding: 14px 16px; margin: 12px 0; color: #7f1d1d; }
+    .alert-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+    .alert-desc { font-size: 13px; color: #991b1b; margin-bottom: 6px; }
+    .alert ul { margin: 6px 0 0 18px; padding: 0; font-size: 13px; }
+    .alert a { color: #b91c1c; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>VK 游戏网络故障监控汇报</h1>
+      <div class="meta">生成时间：2026-12-26 02:37:37 GMT</div>
+      <div class="meta">报告输出时间：2026-12-26 02:49:38 GMT</div>
+    </div>
+    
+
+    <div class="grid">
+      <div class="kpi"><div class="v">23</div><div class="k">总命中数</div></div>
+      <div class="kpi"><div class="v">10</div><div class="k">命中游戏数</div></div>
+      <div class="kpi"><div class="v">23</div><div class="k">服务器连接失败</div></div>
+      <div class="kpi"><div class="v">0</div><div class="k">匹配失败</div></div>
+    </div>
+
+    <div class="panel">
+      <h2>游戏维度汇总</h2>
+      <table>
+        <thead><tr><th>游戏</th><th>总命中</th><th>登录失败</th><th>匹配失败</th><th>服务器连接失败</th></tr></thead>
+        <tbody><tr><td>PUBG: BATTLEGROUNDS</td><td>5</td><td>1</td><td>0</td><td>5</td></tr><tr><td>Escape from Tarkov</td><td>4</td><td>0</td><td>0</td><td>4</td></tr><tr><td>FARTNITE | Сливы Fortnite | Новости Фортнайт</td><td>3</td><td>0</td><td>0</td><td>3</td></tr><tr><td>Throne and Liberty</td><td>3</td><td>0</td><td>0</td><td>3</td></tr><tr><td>Call of Duty</td><td>2</td><td>0</td><td>0</td><td>2</td></tr><tr><td>STALZONE</td><td>2</td><td>0</td><td>0</td><td>2</td></tr><tr><td>Call of Duty: Warzone</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Dota 2</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>FACEIT</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>League of Legends</td><td>1</td><td>0</td><td>0</td><td>1</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>按游戏的故障明细（原文+中文）</h2>
+      <h3>PUBG: BATTLEGROUNDS（6）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-148211806_904289?reply=904380' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.94</td><td>Adam, без герапа пинг 19 , а с ним 50🤝🤨</td><td></td></tr><tr><td><a href='https://vk.com/wall-148211806_904335?reply=904403' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Mark, Так там Ру серверов нет у Крафтона идет весь трафик с Франкфурта ну кроме Корейцев скачай прогу по типу Gear Up оплати и играй на Европейских серверах.</td><td></td></tr><tr><td><a href='https://vk.com/wall-148211806_904335?reply=904411' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Марк, играи на Европе через герап</td><td></td></tr><tr><td><a href='https://vk.com/wall-148211806_904335?reply=904400' target='_blank'>link</a></td><td>server_connection_failure, login_failure</td><td>0.36</td><td>PUBG: BATTLEGROUNDS Здравствуйте,сделайте пожалуйста уже что-то с Ру серверами бесконечные ошибки 2612 FFFFF ну просто ужас,снижает репутацию в нолину из-за того что не входит в матч,отключите вы Ру сервера на время о...</td><td></td></tr><tr><td><a href='https://vk.com/wall-148211806_904335?reply=904350' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Павел, он этот не идёт, весь лагает, процессор нужен какой та невероятный, а ты говоришь новый и что там будет вообще ? на 5090 запускать</td><td></td></tr><tr><td><a href='https://vk.com/wall-148211806_904335?reply=904410' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.26</td><td>Жалко, что я не могу сказать такого же про игру в этом году, столько багов, столько не прикольных приколов, может, поэтому больше не хочется в нее заходить</td><td></td></tr></tbody></table><h3>Escape from Tarkov（4）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-89771130_1731015?reply=1731515' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Аркадий, хороший варик с серваками, если и он не поможет, то гирап юзайте</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1731555?reply=1731595' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.36</td><td>Опять сервы легли?</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1731259?reply=1731473' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Влад, нормальные боты, хоть сколько то интересно играть стало. высокие уровни чвк пушат, обходят, грены кидают. да, бывает лупят через пол карты, но не всё же коту масленица. тем более весь шмот по страховке возвращае...</td><td></td></tr><tr><td><a href='https://vk.com/wall-89771130_1731526' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Завтра, 26 декабря, в 10:00 МСК мы планируем установку обновления 1.4.0.0 для #EscapefromTarkov. Установка займет от 7 до 9 часов, но может быть продлена в случае необходимости. Игра будет недоступна в течение этого в...</td><td></td></tr></tbody></table><h3>FARTNITE | Сливы Fortnite | Новости Фортнайт（3）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-169653940_650390?reply=650453' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.68</td><td>Изабелла, на восточном у меня пинг 150+,а гирап платная фигня.</td><td></td></tr><tr><td><a href='https://vk.com/wall-169653940_650390?reply=650455' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.58</td><td>Появляеться ошибка 5 когда подключаюсь что делать подскажите</td><td></td></tr><tr><td><a href='https://vk.com/wall-169653940_650390?reply=650451' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.5</td><td>Восточный сервер/ГирАп</td><td></td></tr></tbody></table><h3>Throne and Liberty（3）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-234512887_97523?reply=98779' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.36</td><td>1</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_98007?reply=98789' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.36</td><td>1</td><td></td></tr><tr><td><a href='https://vk.com/wall-234512887_98216?reply=98799' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.36</td><td>1</td><td></td></tr></tbody></table><h3>Call of Duty（2）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-1171627_8403381?reply=8403403' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.44</td><td>Вечная загрузка</td><td></td></tr><tr><td><a href='https://vk.com/wall-1171627_8403349?reply=8403382' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Слава, я не говорю, что во всех режимах катка долго находится, нет. Я понимаю, что на том же шипменте играет явно больше народу чем в условный стандартный тдм из быстрой игры, но тем не менее, в прошлых частях можно б...</td><td></td></tr></tbody></table><h3>STALZONE（2）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-2677092_1165034?reply=1165037' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Егор, братанище, у тебя целая куча коммунити, которая не взаимодействует со службой поддержки, но до которую необходимо доводить информацию. Если жалуешься на конкретно какие-то аспекты &quot;политики&quot; службы поддержки - п...</td><td></td></tr><tr><td><a href='https://vk.com/wall-2677092_1165034?reply=1165107' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.3</td><td>Олег, тоже мимо , вернулся с командировки а из акка вылетело в лаунчере , пароль другой , почта для восстановления тоже левая</td><td></td></tr></tbody></table><h3>Call of Duty: Warzone（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-194535641_200510?reply=200522' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.76</td><td>Павел, играю через Battle.net, всё работает нормально. Иногда при входе в игру нужно использовать хороший платный VPN во время обновления. Обычно VPN помогает при входе в Колду (или можно использовать ускоритель для и...</td><td></td></tr></tbody></table><h3>Dota 2（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-15413538_2947476?reply=2947477' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.62</td><td>Как</td><td></td></tr></tbody></table><h3>FACEIT（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-70665401_199990?reply=200397' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.46</td><td>Как зайти на сервер, если все серверы на доступны? С интернетом все нормально, впн не использую.</td><td></td></tr></tbody></table><h3>League of Legends（1）</h3><table><thead><tr><th>链接</th><th>问题类型</th><th>置信度</th><th>原文摘要</th><th>中文翻译</th></tr></thead><tbody><tr><td><a href='https://vk.com/wall-49423435_2963680?reply=2963710' target='_blank'>link</a></td><td>server_connection_failure</td><td>0.82</td><td>Николай, они не могут скорее всего решить проблему, потому что проблема в роскомнадзоровском фильтре (ТСПУ), который провайдер не контролирует, такие фильтры стоят у всех провайдеров. Может быть причина и в другом, но...</td><td></td></tr></tbody></table>
+    </div>
+
+    <div class="panel">
+      <h2>运行日志摘要</h2>
+      <pre># VK 全局游戏网络故障监控日报
+
+- 执行时间: 2026-12-26 02:37:37 GMT
+- 报告输出时间: 2026-12-26 02:49:38 GMT
+- 查询词数量: 185
+- 必查社群数量(配置): 21
+- 必查社群抓取帖子: 42
+- 必查社群抓取评论: 913
+- 全局查询词数量: 185
+- 全局抓取帖子数: 0
+- 合并帖子数: 42
+- 故障命中帖子: 1
+- 全局下钻评论数: 0
+- 合并评论数: 683
+- 故障命中评论: 23
+- 评论采集告警数(显示&gt;0但抓取=0): 0
+
+## 故障命中帖子
+- [https://vk.com/wall-89771130_1731526](https://vk.com/wall-89771130_1731526) | type=server_connection_failure | conf=0.3
+  - 摘要: Завтра, 26 декабря, в 10:00 МСК мы планируем установку обновления 1.4.0.0 для #EscapefromTarkov. Установка займет от 7 до 9 часов, но может быть продлена в случае необходимости. Игра будет недоступна в течение этого в...
+
+## 故障命中评论
+- [https://vk.com/wall-148211806_904289?reply=904380](https://vk.com/wall-148211806_904289?reply=904380) | type=server_connection_failure | conf=0.94
+  - 摘要: Adam, без герапа пинг 19 , а с ним 50🤝🤨
+- [https://vk.com/wall-49423435_2963680?reply=2963710](https://vk.com/wall-49423435_2963680?reply=2963710) | type=server_connection_failure | conf=0.82
+  - 摘要: Николай, они не могут скорее всего решить проблему, потому что проблема в роскомнадзоровском фильтре (ТСПУ), который провайдер не контролирует, такие фильтры стоят у всех провайдеров. Может быть причина и в другом, но...
+- [https://vk.com/wall-194535641_200510?reply=200522](https://vk.com/wall-194535641_200510?reply=200522) | type=server_connection_failure | conf=0.76
+  - 摘要: Павел, играю через Battle.net, всё работает нормально. Иногда при входе в игру нужно использовать хороший платный VPN во время обновления. Обычно VPN помогает при входе в Колду (или можно использовать ускоритель для и...
+- [https://vk.com/wall-169653940_650390?reply=650453](https://vk.com/wall-169653940_650390?reply=650453) | type=server_connection_failure | conf=0.68
+  - 摘要: Изабелла, на восточном у меня пинг 150+,а гирап платная фигня.
+- [https://vk.com/wall-15413538_2947476?reply=2947477](https://vk.com/wall-15413538_2947476?reply=2947477) | type=server_connection_failure | conf=0.62
+  - 摘要: Как
+- [https://vk.com/wall-169653940_650390?reply=650455](https://vk.com/wall-169653940_650390?reply=650455) | type=server_connection_failure | conf=0.58
+  - 摘要: Появляеться ошибка 5 когда подключаюсь что делать подскажите
+- [https://vk.com/wall-148211806_904335?reply=904403](https://vk.com/wall-148211806_904335?reply=904403) | type=server_connection_failure | conf=0.5
+  - 摘要: Mark, Так там Ру серверов нет у Крафтона идет весь трафик с Франкфурта ну кроме Корейцев скачай прогу по типу Gear Up оплати и играй на Европейских серверах.
+- [https://vk.com/wall-148211806_904335?reply=904411](https://vk.com/wall-148211806_904335?reply=904411) | type=server_connection_failure | conf=0.5
+  - 摘要: Марк, играи на Европе через герап
+- [https://vk.com/wall-169653940_650390?reply=650451](https://vk.com/wall-169653940_650390?reply=650451) | type=server_connection_failure | conf=0.5
+  - 摘要: Восточный сервер/ГирАп
+- [https://vk.com/wall-89771130_1731015?reply=1731515](https://vk.com/wall-89771130_1731015?reply=1731515) | type=server_connection_failure | conf=0.5
+  - 摘要: Аркадий, хороший варик с серваками, если и он не поможет, то гирап юзайте
+- [https://vk.com/wall-70665401_199990?reply=200397](https://vk.com/wall-70665401_199990?reply=200397) | type=server_connection_failure | conf=0.46
+  - 摘要: Как зайти на сервер, если все серверы на доступны? С интернетом все нормально, впн не использую.
+- [https://vk.com/wall-1171627_8403381?reply=8403403](https://vk.com/wall-1171627_8403381?reply=8403403) | type=server_connection_failure | conf=0.44
+  - 摘要: Вечная загрузка
+- [https://vk.com/wall-148211806_904335?reply=904400](https://vk.com/wall-148211806_904335?reply=904400) | type=server_connection_failure,login_failure | conf=0.36
+  - 摘要: PUBG: BATTLEGROUNDS Здравствуйте,сделайте пожалуйста уже что-то с Ру серверами бесконечные ошибки 2612 FFFFF ну просто ужас,снижает репутацию в нолину из-за того что не входит в матч,отключите вы Ру сервера на время о...
+- [https://vk.com/wall-234512887_97523?reply=98779](https://vk.com/wall-234512887_97523?reply=98779) | type=server_connection_failure | conf=0.36
+  - 摘要: 1
+- [https://vk.com/wall-234512887_98007?reply=98789](https://vk.com/wall-234512887_98007?reply=98789) | type=server_connection_failure | conf=0.36
+  - 摘要: 1
+- [https://vk.com/wall-234512887_98216?reply=98799](https://vk.com/wall-234512887_98216?reply=98799) | type=server_connection_failure | conf=0.36
+  - 摘要: 1
+- [https://vk.com/wall-89771130_1731555?reply=1731595](https://vk.com/wall-89771130_1731555?reply=1731595) | type=server_connection_failure | conf=0.36
+  - 摘要: Опять сервы легли?
+- [https://vk.com/wall-1171627_8403349?reply=8403382](https://vk.com/wall-1171627_8403349?reply=8403382) | type=server_connection_failure | conf=0.3
+  - 摘要: Слава, я не говорю, что во всех режимах катка долго находится, нет. Я понимаю, что на том же шипменте играет явно больше народу чем в условный стандартный тдм из быстрой игры, но тем не менее, в прошлых частях можно б...
+- [https://vk.com/wall-2677092_1165034?reply=1165037](https://vk.com/wall-2677092_1165034?reply=1165037) | type=server_connection_failure | conf=0.3
+  - 摘要: Егор, братанище, у тебя целая куча коммунити, которая не взаимодействует со службой поддержки, но до которую необходимо доводить информацию. Если жалуешься на конкретно какие-то аспекты "политики" службы поддержки - п...
+- [https://vk.com/wall-2677092_1165034?reply=1165107](https://vk.com/wall-2677092_1165034?reply=1165107) | type=server_connection_failure | conf=0.3
+  - 摘要: Олег, тоже мимо , вернулся с командировки а из акка вылетело в лаунчере , пароль другой , почта для восстановления тоже левая
+- [https://vk.com/wall-89771130_1731259?reply=1731473](https://vk.com/wall-89771130_1731259?reply=1731473) | type=server_connection_failure | conf=0.3
+  - 摘要: Влад, нормальные боты, хоть сколько то интересно играть стало. высокие уровни чвк пушат, обходят, грены кидают. да, бывает лупят через пол карты, но не всё же коту масленица. тем более весь шмот по страховке возвращае...
+- [https://vk.com/wall-148211806_904335?reply=904350](https://vk.com/wall-148211806_904335?reply=904350) | type=server_connection_failure | conf=0.26
+  - 摘要: Павел, он этот не идёт, весь лагает, процессор нужен какой та невероятный, а ты говоришь новый и что там будет вообще ? на 5090 запускать
+- [https://vk.com/wall-148211806_904335?reply=904410](https://vk.com/wall-148211806_904335?reply=904410) | type=server_connection_failure | conf=0.26
+  - 摘要: Жалко, что я не могу сказать такого же про игру в этом году, столько багов, столько не прикольных приколов, может, поэтому больше не хочется в нее заходить
+
+## 抓取样本（原文+中文）
+- [Post](https://vk.com/wall-111837455_1344060)
+  - 原文: Подскажите такой мод на Майнкрафт 💥 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1344061)
+  - 原文: ■ ОБНОВЛЕНИЕ МАГАЗИНА SIEGE ОТ 25 ДЕКАБРЯ ■ 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1344062)
+  - 原文: Блин, интересно, что же произошло дальше 💥 #Memes@r6club
+- [Post](https://vk.com/wall-111837455_1344063)
+  - 原文: Шестая номинация R6CLUB Awards 2026 — лучшая коллаборация Весь декабрь вспоминаем, чем нас радовал и бесил Siege в Year 11. Каждый день — новая номинация, а в начале января подведём итоги 🚂 #BlitzTrain@r6club
+- [Post](https://vk.com/wall-111837455_1344064)
+  - 原文: Мало кто видел первую версию щита Бороды 👾 #Other@r6club
+- [Post](https://vk.com/wall-111837455_1344067)
+  - 原文: Он явно выбрал вилку 🫣 🎩 #Cosplay@r6club
+- [Post](https://vk.com/wall-111837455_1344068)
+  - 原文: Парочка, вдохновлена RE 🌚 🎨 #Arts@r6club
+- [Post](https://vk.com/wall-111837455_1344069)
+  - 原文: ■ МСК ПРОЙДЁТ SIEGE CUP ■ Регистрация начинается за 30 минут до старта турнира — Мы создали чат для поиска тиммейтов: vk.cc/cINdsx 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-111837455_1344070)
+  - 原文: ■ ОБНОВЛЕНИЕ МАГАЗИНА SIEGE ОТ 26 ДЕКАБРЯ ■ 📰 #SiegeNews@r6club | 📰 #News@r6club
+- [Post](https://vk.com/wall-1171627_8403363)
+  - 原文: Что смотрят?
+- [Post](https://vk.com/wall-1171627_8403392)
+  - 原文: Поздравление от Infinity Ward с католическим Рождеством 🎅
+- [Post](https://vk.com/wall-1171627_8403400)
+  - 原文: Забирайте БЕСПЛАТНЫЙ рождественский набор для Modern Warfare 4 прямо сейчас 🎄 — Просто ищете на почте письмо от Call of Duty (внутри по два кода на удвоение опыта ранга оружия и БП на 60 минут)
+- [Post](https://vk.com/wall-122458500_1408890)
+  - 原文: #news@deadbydaylight_ru Пусть (пробирающий) холод бушует и дальше, а мы позаботимся о том, чтобы костер продолжал гореть. 🎄 Счастливых праздников от всей команды Dead by Daylight! #DeadbyDaylight #DBD
+- [Post](https://vk.com/wall-148211806_904335)
+  - 原文: Благодарим вас за невероятный 2026 год! Давайте встретим следующий на высокой ноте — уже в марте 2027 года вас ждет новая карта. #PUBG #BATTLEGROUNDS #battleroyale
+- [Post](https://vk.com/wall-15413538_2947425)
+  - 原文: Не думал, что застану это лично)))) __________________________ Ой, да ничего необычного, у меня каждый второй тиммейт в пабе попадается 😁 Ваша любимая рубрика: пост от подписчиков
+- [Post](https://vk.com/wall-15413538_2947446)
+  - 原文: ⚡ Из PARIVISION может уйти саппорт Эдгар Налтакян Об этом сообщили журналисты Metaratings со ссылкой на собственные источники По данным СМИ, россиянина переведут в запас. Кто может стать новичком команды, не уточнятся...
+- [Post](https://vk.com/wall-15413538_2947452)
+  - 原文: 💪 Бекс обошла Пуджа: топ популярности недели По свежей недельной статистике Бекс удерживает первую строчку: за отчётный период её пикнули в матчах — это больше, чем в каждой четвёртой игре. Пудж идёт следом, отставая ...
+- [Post](https://vk.com/wall-15413538_2947485)
+  - 原文: 👀 Учимся ставить варды как профессионалы Появилась карта с самыми популярными точками установки обзора среди игроков про-сцены
+- [Post](https://vk.com/wall-15413538_2947493)
+  - 原文: ‼ Sikle призвал временно удалить Dota 2 Он считает, что сейчас в игре слишком много уязвимостей и читеров. Он опасается, что Valve могут принять радикальные меры «Эх, нет смысла точечно говорить сейчас про каждую уязв...
+- [Post](https://vk.com/wall-15413538_2947507)
+  - 原文: 💀 Новая мета Dota 2 — играем с читами? Винрейты некоторых героев резко пошли вверх на фоне появления новых уязвимостей и читов. Особенно отличились Meepo, Visage, Naga Siren и Chen
+- [Post](https://vk.com/wall-15413538_2947510)
+  - 原文: 🤣 Новый день — новый рекорд Китайцы снова прошли новый Балаган, на данный момент 80 уровень
+- [Post](https://vk.com/wall-169653940_650456)
+  - 原文: КЛЮЧЕВОЙ АРТ ВЛАСТЕЛИН КОЛЕЦ x FORTNITE 🔥
+- [Post](https://vk.com/wall-169653940_650458)
+  - 原文: 🔥 ВСЕ СКИНЫ ВЛАСТЕЛИНА КОЛЕЦ: - АРАГОРН, - ГЕНДАЛЬФ, - ЛЕГОЛАС, - САУРОН И ПИТОМЕЦ: ГОЛЛУМ
+- [Post](https://vk.com/wall-169653940_650460)
+  - 原文: 🔥 ВЫШЕЛ ТРЕЙЛЕР ВЛАСТЕЛИН КОЛЕЦ x FORTNITE ‼ В РАМКАХ КОЛЛАБОРАЦИИ ДОБАВЯТ СКИНЫ: - "АРАГОРН" - "ГЕНДАЛЬФ (+стиль: Белый) - "ЛЕГОЛАС" - "САУРОН" А ТАКЖЕ ДАЖЕ "ГОЛЛУМА" В ВИДЕ СПУТНИКА ЛЕГЕНДАРНО
+- [Post](https://vk.com/wall-218983927_56606)
+  - 原文: Завтра, 26 декабря, в 10:00 МСК мы планируем установку обновления 0.7.0 для #TarkovArena. Установка обновления займёт приблизительно 8 часов, игра будет недоступна в течение этого времени.
+- [Post](https://vk.com/wall-23051891_48340)
+  - 原文: 🌈 Пока нам раздают «подарки» в Китайской версии появится новый ARC «Тиран выжженной земли» вот-вот появится.
+- [Post](https://vk.com/wall-23051891_48341)
+  - 原文: ℹ️ Читайте Нас в max.ru/arcraiders
+- [Post](https://vk.com/wall-234512887_98632)
+  - 原文: Половина пути пройдена — пришло время определиться с четвертой частью подарка! Выберите предмет с помощью соответствующей реакции. На голосование у вас есть 12 часов с момента публикации. Что хотели бы получить: 🗡 — п...
+- [Post](https://vk.com/wall-234512887_98736)
+  - 原文: Друзья! В конце декабря завершаются несколько Боевых Пропусков, однако также запускаются новые! Подробнее о них мы расскажем в нашей статье: #новости@throneandliberty_game Перейти на сайт: trk.mail.ru/c/igkt26 Все нов...
+- [Post](https://vk.com/wall-2677092_1165009)
+  - 原文: ❄ Время зимних находок Снежные Бури не утихают, а аномальный всплеск только усиливает их ценность. До 27 декабря 05:00 (МСК) после выбросов и во время Снежных Бурь на всех локациях будет появляться на 50% больше артеф...
+- [Comment](https://vk.com/wall-111837455_1344017?reply=1344055)
+  - 原文: Наоборот
+- [Comment](https://vk.com/wall-111837455_1344041?reply=1344056)
+  - 原文: Это ряльно ?
+- [Comment](https://vk.com/wall-111837455_1344041?reply=1344057)
+  - 原文: Дум
+- [Comment](https://vk.com/wall-1171627_8403156?reply=8403389)
+  - 原文: Vlad, бо6 на голову выше. А бо7 на две.
+- [Comment](https://vk.com/wall-1171627_8403156?reply=8403390)
+  - 原文: Иван, смешно
+- [Comment](https://vk.com/wall-1171627_8403291?reply=8403370)
+  - 原文: очень странно что в бо6 саундтрек оказался гивном
+- [Comment](https://vk.com/wall-1171627_8403337?reply=8403362)
+  - 原文: Гоуст мужык 💪
+- [Comment](https://vk.com/wall-1171627_8403343?reply=8403377)
+  - 原文: Весьма не плохой режим, ибо сама игра сидж не особа зашла, с кривой стрельбой, и специалистами
+- [Comment](https://vk.com/wall-1171627_8403343?reply=8403387)
+  - 原文: Ну здорово. Я бы поиграл
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403364)
+  - 原文: Ни слова про усиление дырявого античита и нерфы соснольных геев. Ладно, с этой колдой всё ясно.
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403366)
+  - 原文: Реми, антошке чумоданы уже лет 10 не шлют
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403372)
+  - 原文: Кирилл, ну игра слабоватая на самом деле
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403374)
+  - 原文: Кирилл, настолько хорошо продаётся, что цифры не раскрывают (как это делали со всеми частями, до бо7). Чувак, у неё продажи на 60% меньше, чем у бо7 (а бо7 выходила в геймпассе, из-за чего продажи очень сильно просели...
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403375)
+  - 原文: Заметный рост в чём, в усилении сбмма, в количестве донатных наборов, или может быть в количестве багов? О каких положительных отзывах эти клоуны говорят, о кампании? Колду уже лет 18 покупают в основном ради мультипл...
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403376)
+  - 原文: Да ну мультиплеер бо 7 мне понравился больше мв 4...зачем убрали онли мувмент не понятно, могли бы и бег в сторону оставить и стрельбу в прыжке...
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403378)
+  - 原文: Иван, со всем согласен, но с 5-10мин ты явно переборщил, все катки ищутся секунд 30 максимум
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403379)
+  - 原文: Слава, я видел в твиттере клип, где чел 7 минут искал катку.
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403380)
+  - 原文: Иван, ну🤷‍♂️
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403382)
+  - 原文: Слава, я не говорю, что во всех режимах катка долго находится, нет. Я понимаю, что на том же шипменте играет явно больше народу чем в условный стандартный тдм из быстрой игры, но тем не менее, в прошлых частях можно б...
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403383)
+  - 原文: Иван, сбмм это конечно тихий ужас, одну катку играешь 50-20 а потом 4 катки 1.0кд делаешь и уже счастлив😅
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403384)
+  - 原文: Слава, я сам не играю в мв4. Но у меня есть друг, который практически во всех частях колды (начиная с бо3) имеет кд 2+. В мв4 же у него 0,98. В итоге он просто дропнул игру и уже месяц туда не заходил. Учитывая, что о...
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403385)
+  - 原文: Иван, я его прекрасно понимаю🫩
+- [Comment](https://vk.com/wall-1171627_8403349?reply=8403388)
+  - 原文: Рад за людей которым до сих пор данная серия.
+- [Comment](https://vk.com/wall-1171627_8403356?reply=8403369)
+  - 原文: Менендез,Макаров(не перезапуск) и Айронс единственные норм злодеи в коде
+- [Comment](https://vk.com/wall-1171627_8403363?reply=8403367)
+  - 原文: Футбол.
+- [Comment](https://vk.com/wall-1171627_8403381?reply=8403403)
+  - 原文: Вечная загрузка
+- [Comment](https://vk.com/wall-122458500_1408575?reply=1408886)
+  - 原文: Darkvigil, не нашел, но вчера два раза заходил в игру и все два раза загружалось нормально 🙂
+- [Comment](https://vk.com/wall-122458500_1408575?reply=1408887)
+  - 原文: Elijah, открой лс
+- [Comment](https://vk.com/wall-122458500_1408817?reply=1408888)
+  - 原文: Simbi, так потом ещё и блок кидают, якобы за "оставление" игры 🤬
+- [Comment](https://vk.com/wall-122458500_1408817?reply=1408889)
+  - 原文: Анатолий, Ага, ну тут они не виноваты они же не могут определить сама я вышла из игры выключив инет или проблемы какие с инетом в заправду.</pre>
+    </div>
+  </div>
+</body>
+</html>
